@@ -20,3 +20,4 @@ Based on https://github.com/TrinityCore/TrinityCore
 * DB: https://github.com/samik3k/mu_online_lgnd/wiki/DB
 * Connect to server: https://github.com/samik3k/mu_online_lgnd/wiki/Connect-to-server
 * Server config: https://github.com/samik3k/mu_online_lgnd/wiki/Server-config
+* DB progress: https://github.com/samik3k/mu_online_lgnd/wiki/DB-progress
