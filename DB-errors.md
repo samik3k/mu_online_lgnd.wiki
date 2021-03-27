@@ -1,0 +1,1 @@
+If something dont work, maybe you getting DB error, just open folder with logs and find Database_x.log
