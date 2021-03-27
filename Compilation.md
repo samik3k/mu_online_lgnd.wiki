@@ -10,5 +10,7 @@ You can read https://boostorg.github.io/build/manual/master/index.html and set o
 
 # vs2019 + boost 1.75
 Same as vs2013 + boost 1.55
+
 But you need to install **ATL** from **vs installer**.
+
 And add libs and include to project Game.
