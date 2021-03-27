@@ -35,3 +35,7 @@ Create account:
 `INSERT INTO mu_online_login.accounts`
 `(account, password, email, security_code, register, golden_channel, secured)`
 `VALUES ('user2', SHA2(CONCAT("user2", ":", "123456"), 256), 'user2@email.com', '12digitsphra', NOW(), 1500434821, 1);`
+
+# Data in DB
+I didnt delete test account or test characters.
+Current test account: user 123456
