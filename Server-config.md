@@ -1,4 +1,3 @@
-# Server config
 Dont change ip in server configs.
 
 0.0.0.0 is listen servers on every ip on system.
