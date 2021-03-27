@@ -26,7 +26,4 @@ Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 # Game DB info
 * https://www.guiamuonline.com/
 * http://muonlinefanz.com/
-
-# Webzen
 * https://en.wikipedia.org/wiki/Mu_Online
-* Official server http://muonline.webzen.com/
