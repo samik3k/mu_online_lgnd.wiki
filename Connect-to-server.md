@@ -12,3 +12,18 @@ Use any local ip on your system.
 Update serverlist.bmd in client, add line with serverId = 0.
 
 Coz first server in serverlist form server have id = 0.
+
+# Serial and version
+Current game version and serial in db:
+
+static const char ClientVersion[8] = "1.07.17";
+
+static const char ClientSerial[17] = "jw45af7xf4wxj198";
+
+Dont change for now, it's pointless coz server unplayble
+
+Gameserver part stored in games.settings:
+
+0,GameServer.Serial,jw45af7xf4wxj198
+
+0,GameServer.Version,1.07.17
