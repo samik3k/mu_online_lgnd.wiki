@@ -23,7 +23,7 @@ static const char ClientVersion[8] = "1.07.17";
 
 static const char ClientSerial[17] = "jw45af7xf4wxj198";
 
-Dont change for now, it's pointless coz server unplayble
+Dont change for now, it's pointless coz server unplayble.
 
 Gameserver part stored in games.settings:
 
