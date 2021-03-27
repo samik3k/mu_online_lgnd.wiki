@@ -4,7 +4,7 @@ I made schemas and started to fill it. Many contributors from discord are fillin
 
 Our DB dont have foreign keys for now and some primary keys are wrong.
 
-My current DB: https://github.com/samik3k/mu_online_lgnd/tree/main/Database
+[My current DB](https://github.com/samik3k/mu_online_lgnd/tree/main/Database)
 
 Periodically i update dump when something work and maybe tested.
 
