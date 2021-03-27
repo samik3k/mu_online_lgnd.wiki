@@ -4,5 +4,4 @@ Mostly all crashes now from poor data in DB.
 
 You can use debug with second purpose to find out "wtf i need this value in table X".
 
-
-Crashlog didnt working
+Crashlog didnt working.
