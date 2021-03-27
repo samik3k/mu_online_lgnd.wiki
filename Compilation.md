@@ -9,7 +9,8 @@ You can read https://boostorg.github.io/build/manual/master/index.html and set o
 7. Now you can compile the project
 
 # vs2019 + boost 1.75
-Same as vs2013 + boost 1.55
+Same as vs2013 + boost 1.55.
+But i didnt run bjam.exe.
 
 But you need to install **ATL** from **vs installer**.
 
