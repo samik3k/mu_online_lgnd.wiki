@@ -8,7 +8,7 @@ Original source: https://github.com/DimensionGamers/Lgd-Server
 DB contributors on community discord https://discord.gg/Anxh2MAW
 
 # Authors
-Mu Legend https://www.mulgd.com
+Mu Legend (and working server on this emulator) https://www.mulgd.com
 
 [@mesosa](http://forum.ragezone.com/members/842032.html),
 [@Mulegend](http://forum.ragezone.com/members/216381.html)
