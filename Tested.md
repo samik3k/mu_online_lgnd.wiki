@@ -7,6 +7,9 @@ What i tested with my DB:
 6. Warehouse
 7. NPC (not all, i only tested shops)
 8. Mobs (didnt test monster skills, filled yesterday)
+9. Equip items
+10. Skill items
+11. ...
 
 # Current bugs
 1. Cant switch character = client crash
