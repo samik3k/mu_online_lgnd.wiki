@@ -20,14 +20,12 @@ I added some new columns in tables:
 Maybe i missed some additions, dont remember :D
 
 # Structure
-About dbs:
-
-characters => this for players data, items, skill, guild and other player stuff
+**characters** => this for players data, items, skill, guild and other player stuff
 
 So, if you change something with player or run event, all data get in this db.
 
-game => this have probably full data folder from webzen server (mostly static)
+**game** => this have probably full data folder from webzen server (mostly static)
 
-log => all logs
+**log** => all logs
 
-login => accounts, security and serverlist data
+**login** => accounts, security and serverlist data
