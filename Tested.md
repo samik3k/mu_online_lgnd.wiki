@@ -9,7 +9,10 @@ What i tested with my DB:
 8. Mobs (didnt test monster skills, filled yesterday)
 9. Equip items
 10. Skill items
-11. ...
+11. Buy|sell items
+12. Drop items on ground
+13. Loot items from ground
+x. ...
 
 # Current bugs
 1. Cant switch character = client crash
