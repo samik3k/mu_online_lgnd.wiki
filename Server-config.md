@@ -9,7 +9,7 @@ So all settings stored in game.settings.
 
 ServerId = -1 is default servers config.
 
-So if you need to add new setting to serverId = 2 => add new row in table:
+So if you need to add new setting to serverId = 2 just add new row in table:
 
 insert into settings values (serverId, "key", "value");
 
