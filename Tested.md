@@ -15,3 +15,4 @@ What i tested with my DB:
 
 # Current bugs
 1. Cant switch character = client crash
+2. Cant switch login = client crash
