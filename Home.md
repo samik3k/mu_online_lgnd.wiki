@@ -10,8 +10,7 @@ DB contributors on community discord https://discord.gg/Anxh2MAW
 # Authors
 Mu Legend https://www.mulgd.com
 
-[mesosa](http://forum.ragezone.com/members/842032.html)
-
+[mesosa](http://forum.ragezone.com/members/842032.html),
 [Mulegend](http://forum.ragezone.com/members/216381.html)
 
 Based on https://github.com/TrinityCore/TrinityCore
