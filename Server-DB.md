@@ -16,4 +16,5 @@ I added some new columns in tables:
 * exp columns in monster_template
 * quantity in monster
 * scope_angel and delay in skill_special
+
 Maybe i missed some additions, dont remember :D
