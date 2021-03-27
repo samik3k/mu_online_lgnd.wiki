@@ -16,7 +16,9 @@ But you need to install **ATL** from **vs installer**.
 
 And add libs + include to project Game.
 
-P.S. include path for me atl was: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\include;
+P.S. ATL path
+
+include: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\include;
 
 libs: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\lib\x86;
 
