@@ -4,7 +4,7 @@ You need to add rows in DB **game** table **settings**
 (0, "Account.ConnectCheckTime", 180) time to login
 (0, "Network.MaxConnectionPerIP", 10) max connections from ip
 
-#Client side
+# Client side
 Do not use 127.0.0.1 ip in main, main will close every time.
 
 Use any local ip on your system.
