@@ -11,6 +11,8 @@ mesosa http://forum.ragezone.com/members/842032.html
 
 Mulegend http://forum.ragezone.com/members/216381.html
 
+Based on https://github.com/TrinityCore/TrinityCore
+
 # Index
 * Compilation guide: https://github.com/samik3k/mu_online_lgnd/wiki/Compilation
 * DB: https://github.com/samik3k/mu_online_lgnd/wiki/Server-DB
