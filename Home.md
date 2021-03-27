@@ -23,6 +23,10 @@ Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 * [DB progress](https://github.com/samik3k/mu_online_lgnd/wiki/DB-progress)
 * [Tested](https://github.com/samik3k/mu_online_lgnd/wiki/Tested)
 
-# Game DB
+# Game DB info
 * https://www.guiamuonline.com/
 * http://muonlinefanz.com/
+
+# Webzen
+* https://en.wikipedia.org/wiki/Mu_Online
+* Official server http://muonline.webzen.com/
