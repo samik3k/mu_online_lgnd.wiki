@@ -1,1 +1,1 @@
-So, left start.
+So, lets start.
