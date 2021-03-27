@@ -41,7 +41,7 @@ https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reload
 
 You can add lines in game.server_signal to ask server to do something, but it slow, faster to reload gameserver for now.
 
-Anyway didnt checked with admin commands
+Anyway didnt checked with admin commands.
 
 # Data in DB
 I didnt delete test account or test characters.
