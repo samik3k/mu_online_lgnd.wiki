@@ -1,5 +1,5 @@
 # Settings
-You need to add rows in DB **game** table **settings**
+You need to add rows in DB **game** table **settings**.
 
 (0, "GameServer.Active", 1) turn on gameserver
 
