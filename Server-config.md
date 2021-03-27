@@ -13,5 +13,7 @@ So if you need to add new setting to serverId = 2 just add new row in table:
 
 insert into settings values (serverId, "key", "value");
 
+I didnt add every settings some value, just that i need for now.
+
 # DB
 Just edit in all config files your DB creditionals
