@@ -1,7 +1,10 @@
 # Settings
 You need to add rows in DB **game** table **settings**
+
 (0, "GameServer.Active", 1) turn on gameserver
+
 (0, "Account.ConnectCheckTime", 180) time to login
+
 (0, "Network.MaxConnectionPerIP", 10) max connections from ip
 
 # Client side
