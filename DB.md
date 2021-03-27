@@ -36,6 +36,13 @@ Create account:
 `(account, password, email, security_code, register, golden_channel, secured)`
 `VALUES ('user2', SHA2(CONCAT("user2", ":", "123456"), 256), 'user2@email.com', '12digitsphra', NOW(), 1500434821, 1);`
 
+Server signal:
+https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reloads-examples.sql
+
+You can add lines in game.server_signal to ask server to do something, but it slow, faster to reload gameserver for now.
+
+Anyway didnt checked with admin commands
+
 # Data in DB
 I didnt delete test account or test characters.
 
