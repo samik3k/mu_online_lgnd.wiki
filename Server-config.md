@@ -16,4 +16,4 @@ insert into settings values (serverId, "key", "value");
 I didnt add every setting some value, just that i need for now.
 
 # DB
-Just edit in all config files your DB creditionals
+Just edit all config files your DB creditionals.
