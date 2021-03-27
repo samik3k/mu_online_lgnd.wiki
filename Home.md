@@ -1,7 +1,17 @@
 So, lets start.
 
+Release thread http://forum.ragezone.com/f197/release-legend-mu-client-server-1195391/
+
+Original source: https://github.com/DimensionGamers/Lgd-Server
+
+# Authors:
+Mu Legend https://www.mulgd.com
+
+mesosa http://forum.ragezone.com/members/842032.html
+
+Mulegend http://forum.ragezone.com/members/216381.html
+
 # Index
-* Original source: https://github.com/DimensionGamers/Lgd-Server
 * Compilation guide: https://github.com/samik3k/mu_online_lgnd/wiki/Compilation
 * DB: https://github.com/samik3k/mu_online_lgnd/wiki/Server-DB
 * Connect to server: https://github.com/samik3k/mu_online_lgnd/wiki/Connect-to-server
