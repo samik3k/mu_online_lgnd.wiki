@@ -1,6 +1,6 @@
 We dont have filled DB.
 
-I made schemas and started to fill db. Many contributors from discord are filling db now.
+I made schemas and started to fill it. Many contributors from discord are filling now.
 
 Our DB dont have foreign keys for now and some primary keys are wrong.
 
