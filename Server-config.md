@@ -3,3 +3,12 @@ Dont change ip in server configs.
 0.0.0.0 is listen servers on every ip on system.
 
 Dont change 127.0.0.1 in server configs, if only you have separate VPS or any other machine for each server. Need for connect gs to other servers.
+
+# Server variables
+So all settings stored in game.settings.
+
+ServerId = -1 is default servers config.
+
+So if you need to add new setting to serverId = 2 => add new row in table:
+
+insert into settings values (serverId, "key", "value");
