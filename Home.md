@@ -22,3 +22,7 @@ Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 * [Connect to server](https://github.com/samik3k/mu_online_lgnd/wiki/Connect-to-server)
 * [DB progress](https://github.com/samik3k/mu_online_lgnd/wiki/DB-progress)
 * [Tested](https://github.com/samik3k/mu_online_lgnd/wiki/Tested)
+
+# Game DB
+* https://www.guiamuonline.com/
+* http://muonlinefanz.com/
