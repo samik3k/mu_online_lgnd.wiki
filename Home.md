@@ -4,7 +4,7 @@ Release thread http://forum.ragezone.com/f197/release-legend-mu-client-server-11
 
 Original source: https://github.com/DimensionGamers/Lgd-Server
 
-# Authors:
+# Authors
 Mu Legend https://www.mulgd.com
 
 mesosa http://forum.ragezone.com/members/842032.html
