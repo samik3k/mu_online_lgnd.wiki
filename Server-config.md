@@ -11,7 +11,7 @@ ServerId = -1 is default servers config.
 
 So if you need to add new setting to serverId = 2 just add new row in table:
 
-insert into settings values (serverId, "key", "value");
+`insert into settings values (serverId, "key", "value");`
 
 I didnt add every setting some value, just that i need for now.
 
