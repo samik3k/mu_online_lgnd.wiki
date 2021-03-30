@@ -12,6 +12,7 @@ I dont use latest memosa commit from https://github.com/DimensionGamers/Lgd-Serv
 
 So if you want to test my DB with latest original commit, you just need to drop tables monster, monster_template, quest_mu and rename monster_orig, monster_template_orig, quest_mu_orig.
 
+# My additions to DB
 I added some new columns in tables:
 * exp columns in monster_template
 * quantity in monster
