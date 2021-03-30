@@ -24,6 +24,7 @@ Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 * [Tested](https://github.com/samik3k/mu_online_lgnd/wiki/Tested)
 * [Debug server](https://github.com/samik3k/mu_online_lgnd/wiki/Debug-server)
 * [DB errors](https://github.com/samik3k/mu_online_lgnd/wiki/DB-errors)
+* [Packets](https://github.com/samik3k/mu_online_lgnd/wiki/Packets)
 
 # Game DB info
 * https://www.guiamuonline.com/
