@@ -13,6 +13,6 @@ What i tested with my DB:
 12. Drop items on ground
 13. Loot items from ground
 
-# Current bugs
+# Current bugs (for me)
 1. Cant switch character = client crash
 2. Cant switch login = client crash
