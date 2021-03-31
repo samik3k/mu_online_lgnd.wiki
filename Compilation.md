@@ -26,4 +26,4 @@ After, you cant build porject, you will get errors and warnings. They easy to fi
 https://github.com/samik3k/mu_online_lgnd/commit/b5ba65fb0572b74850ef88e6582869e93d567b8c
 
 ## Common.lib
-If you have error on compilation, just buiild Common first, then other 3 project
+If you have error on compilation, just buiild Common first, then other 4 project
