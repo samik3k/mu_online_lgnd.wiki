@@ -28,6 +28,7 @@ Dont change for now, it's pointless coz server unplayble.
 Gameserver part stored in games.settings:
 
 `0,GameServer.Serial,jw45af7xf4wxj198`
+
 `0,GameServer.Version,1.07.17`
 
 # EndDec encryption
@@ -35,12 +36,12 @@ If you downloaded (or git clone) server sources from memosa's git you need to ad
 
 Look in client source for:
 
-**static const BYTE key_1**
+`static const BYTE key_1`
 
-**static const BYTE key_2**
+`static const BYTE key_2`
 
-**static const BYTE key_final**
+`static const BYTE key_final`
 
-Find same (example **static const uint8 key_1**) in server source, replace.
+Find same (example `static const uint8 key_1`) in server source, replace.
 
 **EncDec.h** file in both sources.
