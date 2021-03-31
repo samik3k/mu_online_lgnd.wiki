@@ -17,3 +17,9 @@ I didnt add every setting some value, just that i need for now.
 
 # DB
 Just edit in all config files your DB creditionals.
+
+In files: connectserver.conf, game_common.conf, loginserver.conf, serverlink.conf
+
+When you install mysql it ask to set root password.
+
+Just open config files with notepad and change password to password you set.
