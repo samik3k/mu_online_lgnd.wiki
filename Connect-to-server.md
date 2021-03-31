@@ -31,6 +31,8 @@ Gameserver part stored in games.settings:
 
 `0,GameServer.Version,1.07.17`
 
+_Without this part gs will crash_
+
 # EndDec encryption
 If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.
 
