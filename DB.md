@@ -6,6 +6,9 @@ Periodically i update dump when something work and maybe tested.
 
 I dont use latest [@mesosa](https://github.com/DimensionGamers) commit from https://github.com/DimensionGamers/Lgd-Server
 
+Mesosa upload some times DB parts, when we learn how to fill something and can compare with his\
+You can check them in this [directory](https://github.com/DimensionGamers/Lgd-Server/tree/main/Databases/Game).
+
 # Different table variants
 So if you want to test my DB with latest original commit, you just need to drop tables\
 monster, monster_template, quest_mu and rename (delete _orig form name) monster_orig, monster_template_orig, quest_mu_orig.
