@@ -76,8 +76,8 @@ WHERE `char_id` = 'your_character_id';
 
 | Command | Usage | Description |
 | --- | --- | --- |
-| char | .ban char <name> | |
-| acc | .ban acc <account> | |
+| char | .ban char &lt;name> | |
+| acc | .ban acc &lt;account> | |
 
 </p>
 </details>
