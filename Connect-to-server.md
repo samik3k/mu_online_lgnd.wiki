@@ -15,23 +15,19 @@ Coz first server in serverlist form server have id = 0.
 Current game version and serial in db:\
 `static const char ClientVersion[8] = "1.07.17";`\
 `static const char ClientSerial[17] = "jw45af7xf4wxj198";`\
-Dont change for now, it's pointless coz server unplayble.\
+Dont change for now, it's pointless coz server unplayble.
+
 Gameserver part stored in games.settings:\
 `0,GameServer.Serial,jw45af7xf4wxj198`\
 `0,GameServer.Version,1.07.17`\
-_Without this part gs will crash_\
+_Without this part gs will crash_
 
 # EndDec encryption
-If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.
-
-Look in client source for:
-
-`static const BYTE key_1`
-
-`static const BYTE key_2`
-
+If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.\
+Look in client source for:\
+`static const BYTE key_1`\
+`static const BYTE key_2`\
 `static const BYTE key_final`
 
-Find same (example `static const uint8 key_1`) in server source, replace.
-
+Find same (example `static const uint8 key_1`) in server source, replace.\
 **EncDec.h** file in both sources.
