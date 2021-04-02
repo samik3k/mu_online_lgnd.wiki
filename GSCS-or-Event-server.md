@@ -12,7 +12,7 @@ So just copy GameServer.exe to GameServer_CastleSiege.exe
 1. Just copy gameserver.conf to gameserver_castlesiege.conf
 2. Change in config GameServer.Code = your_new_server_id.
 3. GameServer.ServerType:
-> SERVER_TYPE_NORMAL = 0,
-> SERVER_TYPE_CASTLE_SIEGE = 1,
-> SERVER_TYPE_EVENT = 2,
+> SERVER_TYPE_NORMAL = 0,\
+> SERVER_TYPE_CASTLE_SIEGE = 1,\
+> SERVER_TYPE_EVENT = 2,\
 > SERVER_TYPE_ARKA_WAR = 3
