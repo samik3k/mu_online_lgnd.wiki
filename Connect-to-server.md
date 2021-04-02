@@ -25,7 +25,7 @@ INSERT INTO mu_online_game.settings VALUES
 ```
 
 # Serial and version
-Current game version and serial in db:\
+Current game version and serial in DB:\
 `static const char ClientVersion[8] = "1.07.17";`\
 `static const char ClientSerial[17] = "jw45af7xf4wxj198";`\
 Dont change for now, it's pointless coz server unplayble.
