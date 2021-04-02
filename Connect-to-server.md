@@ -30,7 +30,9 @@ _Without this part gs will crash_
 # EndDec encryption
 If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.\
 Look in client source for:
-* `static const BYTE key_1`
+```c++
+static const BYTE key_1
+```
 * `static const BYTE key_2`
 * `static const BYTE key_final`
 
