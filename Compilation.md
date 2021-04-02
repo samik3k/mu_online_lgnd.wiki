@@ -11,7 +11,7 @@ the C:\Boost folder and in Additinal Library Directories add the C:\Boost\Stage\
 7. Now you can compile the project
 
 # vs2019 + boost 1.75
-Same as vs2013 + boost 1.55.\
+Same as [vs2013 + boost 1.55](#vs2013--boost-155).\
 _But i didnt run bjam.exe._\
 But you need to install **ATL** from **vs installer**.\
 And add libs + include to project Game.
