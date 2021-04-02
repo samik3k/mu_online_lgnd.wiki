@@ -10,7 +10,7 @@ WHERE `char_id` = 'your_character_id';
 <summary>Reload</summary>
 <p>
 
-| Command | Usage | Desciprtion |
+| Command | Usage | Description |
 | --- | --- | --- |
 | shop | | |
 | quest | | |
@@ -32,7 +32,7 @@ WHERE `char_id` = 'your_character_id';
 <summary>Item</summary>
 <p>
 
-| Command | Usage | Desciprtion |
+| Command | Usage | Description |
 | --- | --- | --- |
 | normal | .item normal #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
 | add | .item add #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
