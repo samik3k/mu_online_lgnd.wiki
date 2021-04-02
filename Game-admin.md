@@ -109,7 +109,32 @@ WHERE `char_id` = 'your_character_id';
 
 | Command | Usage | Description |
 | --- | --- | --- |
-| kill| .misc kill &lt;name> | |
+| kill | .misc kill &lt;name> | |
+
+</p>
+</details>
+<details>
+<summary>Change</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| guild | .change guild &lt;name> #guild | |
+| alliance | .change alliance #guild #alliance | |
+| hostil | .change hostil #guild #hostil | |
+| csowner | .change csowner #owner | |
+| crywolf | .change crywolf #state | |
+
+</p>
+</details>
+<details>
+<summary>Skill</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| add | .skill add #skill_id | |
+| remove | .skill remove #skill_id | |
 
 </p>
 </details>
