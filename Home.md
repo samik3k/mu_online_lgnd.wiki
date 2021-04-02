@@ -32,3 +32,7 @@ Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 * https://www.guiamuonline.com/
 * http://muonlinefanz.com/
 * https://en.wikipedia.org/wiki/Mu_Online
+
+# Other community repos
+* https://github.com/huesoamz/Lgd-Server
+* https://github.com/Dudusiao/Lgd-Server
