@@ -15,6 +15,6 @@ In files:
 * _connectserver.conf_
 * _game_common.conf_
 * _loginserver.conf_
-* _serverlink.conf_
+* _serverlink.conf_\
 When you install mysql it ask to set root password.\
 Just open config files with notepad and change password to password you set.
