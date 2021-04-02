@@ -1,3 +1,7 @@
 Guys from [MUnique - OpenMU](https://github.com/MUnique/OpenMU) have good list with packets and their structure with comments.
 
-You can check them here: https://github.com/MUnique/OpenMU/tree/master/docs/Packets
+You can check them here:
+* [Full list](https://github.com/MUnique/OpenMU/tree/master/docs/Packets)
+* [From client](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ClientToServer.md)
+* [From server](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ServerToClient.md)
+
