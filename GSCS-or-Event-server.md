@@ -54,7 +54,7 @@ FROM mu_online_game.monster WHERE 1 AND your_awesome_where_expression;
 your_awesome_where_expression - is like `type = 0 AND world = 1` to select needed rows to copy or update
 
 # Step 6: server settings
-To copy all settings from some server:
+To copy all settings from some server (this is one query):
 ```sql
 INSERT INTO mu_online_game.settings
 SELECT `your_new_server_id`, `key`, `value` FROM mu_online_game.settings WHERE `server` = 'server_id';
