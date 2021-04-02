@@ -1,5 +1,5 @@
 # Settings
-You need to add rows in DB **game** table **settings**.
+You need to add rows in DB:
 ```sql
 INSERT INTO mu_online_game.settings VALUES
 (0, "GameServer.Active", 1), # turn on gameserver
