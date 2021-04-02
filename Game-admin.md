@@ -57,3 +57,49 @@ WHERE `char_id` = 'your_character_id';
 
 </p>
 </details>
+<details>
+<summary>Monster</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| add | .monster add #id #spawn_distance #move_distance | |
+| temp | .monster temp #monster #move_distance #despawn_time #despawn_die | |
+| remove | .monster remove #guid | |
+| alter | .monster alter #type #data | |
+
+</p>
+</details>
+<details>
+<summary>Ban</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| char | .ban char <name> | |
+| acc | .ban acc <account> | |
+
+</p>
+</details>
+<details>
+<summary>Talk</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| guild | .talk guild <guild> | |
+| alliance | .talk alliance <guild> | |
+
+</p>
+</details>
+<details>
+<summary>Zen</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| add | .zen add #ammount #type | |
+| set | .zen set #ammount #type | |
+
+</p>
+</details>
