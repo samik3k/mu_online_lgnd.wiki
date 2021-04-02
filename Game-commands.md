@@ -228,3 +228,38 @@ WHERE `char_id` = 'your_character_id';
 </details>
 
 # Normal commands
+<details>
+<summary>Commands</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| addstr | /addstr #points | |
+| addagi | /addagi #points | |
+| addvit | /addvit #points | |
+| addene | /addene #points | |
+| addcmd | /addcmd #points | |
+| hostilcancel | /hostilcancel | |
+| request | /request &lt;status> | |
+| postview | /postview #status | |
+| refresh | /refresh | |
+| addkick | /addkick &lt;name> | |
+| removekick | /removekick &lt;name> | |
+| kick | /kick &lt;name> | |
+| guildwar | /guildwar &lt;guild> | |
+| war | /war &lt;guild> | |
+| battlesoccer | /battlesoccer &lt;guild> | |
+| soccer | /soccer &lt;guild> | |
+| post | /post &lt;message> | |
+| csrefresh | /csrefresh | |
+| master | /master | |
+| offstore | /offstore | |
+| auth | /auth | |
+| offattack | /offattack | |
+| pkpoints | /pkpoints | |
+| gold | /gold | |
+| errtel | /errtel #type #element #r1 #lv1 #r2 #lv2 #r3 #lv3 | |
+
+</p>
+</details>
+<details>
