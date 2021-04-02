@@ -1,18 +1,14 @@
-So, lets start.
-
-Release thread http://forum.ragezone.com/f197/release-legend-mu-client-server-1195391/
-
+So, lets start.\
+Release thread http://forum.ragezone.com/f197/release-legend-mu-client-server-1195391/\
 Original source: https://github.com/DimensionGamers/Lgd-Server
 
 # Contributors
 DB contributors on community discord https://discord.gg/Anxh2MAW
 
 # Authors
-Mu Legend (and working server on this emulator) https://www.mulgd.com
-
+Mu Legend (and working server on this emulator) https://www.mulgd.com\
 [@mesosa](http://forum.ragezone.com/members/842032.html),
-[@Mulegend](http://forum.ragezone.com/members/216381.html)
-
+[@Mulegend](http://forum.ragezone.com/members/216381.html)\
 Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 
 # Index
