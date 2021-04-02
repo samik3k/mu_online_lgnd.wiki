@@ -1122,12 +1122,29 @@
 | NumericBaseball.Score5 | | |
 | NumericBaseball.ScoreBall | | |
 | NumericBaseball.ScoreStrike | | |
-| OnlyBaseStatForEquipment | | |
+
+</p>
+</details>
+<details>
+<summary>Option380</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Option380.Enabled | | |
 | Option380.Price | | |
 | Option380.RateGrade1 | | |
 | Option380.RateGrade2 | | |
 | Option380.RateGrade3 | | |
+
+</p>
+</details>
+<details>
+<summary>Party</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Party.AllowDifGens | | |
 | Party.AllowPK | | |
 | Party.BonusExperience2 | | |
@@ -1148,6 +1165,15 @@
 | Party.MemberOfflineInterval | | |
 | Party.MoveCost | | |
 | Party.MoveEnabled | | |
+
+</p>
+</details>
+<details>
+<summary>PersonalStore</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | PersonalStore.Disconnect | | |
 | PersonalStore.Enabled | | |
 | PersonalStore.MinLevel | | |
@@ -1155,9 +1181,15 @@
 | PersonalStore.OffCount | | |
 | PersonalStore.OffDuration | | |
 | PersonalStore.OffTotalCount | | |
-| PlayerWalkSpeed | | |
-| ProtectorOfAcheron.Enabled | | |
-| QuestMU.Enabled | | |
+
+</p>
+</details>
+<details>
+<summary>Radiance</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Radiance.BindingDuration | | |
 | Radiance.BleedingDuration | | |
 | Radiance.BleedingRate | | |
@@ -1165,28 +1197,81 @@
 | Radiance.BlindingRate | | |
 | Radiance.ParalysisEffect | | |
 | Radiance.ParalysisRate | | |
+
+</p>
+</details>
+<details>
+<summary>Raklion</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Raklion.Enabled | | |
 | Raklion.FailTimeMax | | |
 | Raklion.FailTimeMin | | |
 | Raklion.SuccessTimeMax | | |
 | Raklion.SuccessTimeMin | | |
-| RareIceDragonRate | | |
+
+</p>
+</details>
+<details>
+<summary>Refuge</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Refuge.MoveCost | | |
 | Refuge.MoveEnabled | | |
 | Refuge.MoveMinLevel | | |
 | Refuge.MoveParty | | |
+
+</p>
+</details>
+<details>
+<summary>SantaVillage</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | SantaVillage.CheckSeason | | |
 | SantaVillage.Enabled | | |
 | SantaVillage.SantaClaus.Enabled | | |
 | SantaVillage.SantaClaus.GiftTime | | |
 | SantaVillage.SantaClaus.ItemBag | | |
 | SantaVillage.Season | | |
+
+</p>
+</details>
+<details>
+<summary>Scramble</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Scramble.Enabled | | |
 | Scramble.RepeatWordCount | | |
 | Scramble.Reward | | |
 | Scramble.TotalWordCount | | |
+
+</p>
+</details>
+<details>
+<summary>SecretShop</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | SecretShop.List | | |
 | SecretShop.WarpTime | | |
+
+</p>
+</details>
+<details>
+<summary>Skill</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Skill.AbsorbHPRate | | |
 | Skill.AbsorbSDRate | | |
 | Skill.ArchangelWillDamage | | |
@@ -1275,6 +1360,15 @@
 | Skill.SplashDamagePercent | | |
 | Skill.SplashDamagePercent | | |
 | Skill.SplashDamagePercent | | |
+
+</p>
+</details>
+<details>
+<summary>SkillTeleport</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | SkillTeleport.StateAttack0 | | |
 | SkillTeleport.StateAttack1 | | |
 | SkillTeleport.StateAttack2 | | |
@@ -1287,19 +1381,64 @@
 | SkillTeleport.StateTime1 | | |
 | SkillTeleport.StateTime2 | | |
 | SkillTeleport.StateTime3 | | |
+
+</p>
+</details>
+<details>
+<summary>SpecialMap</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | SpecialMap.CharacterCount | | |
 | SpecialMap.PVP | | |
+
+</p>
+</details>
+<details>
+<summary>SwampOfDarkness</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | SwampOfDarkness.BattleTime | | |
 | SwampOfDarkness.BossAppearTime | | |
 | SwampOfDarkness.ClosedTimeMax | | |
 | SwampOfDarkness.ClosedTimeMin | | |
 | SwampOfDarkness.Enabled | | |
 | SwampOfDarkness.MaxPlayers | | |
+
+</p>
+</details>
+<details>
+<summary>Teleport</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | TeleportCoordinateBuff | | |
 | TeleportFix | | |
 | TeleportRestrictBuff | | |
+
+</p>
+</details>
+<details>
+<summary>SpecialMap</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | TormentedSquare.Enabled | | |
 | TormentedSquareSurvival.Enabled | | |
+
+</p>
+</details>
+<details>
+<summary>Trade</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Trade.Enabled | | |
 | Trade.Enabled | | |
 | Trade.Enabled | | |
@@ -1307,11 +1446,38 @@
 | Trade.MaxZen | | |
 | Trade.MaxZen | | |
 | Trade.MaxZen | | |
+
+</p>
+</details>
+<details>
+<summary>Transaction</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Transaction.DuplicatedSerialDelete | | |
 | Transaction.SharedDuplicatedSerialDelete | | |
+
+</p>
+</details>
+<details>
+<summary>Transfer</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Transfer.Enabled | | |
 | Transfer.PartyServer | | |
 | Transfer.Server | | |
+
+</p>
+</details>
+<details>
+<summary>WorldBoss</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | WorldBoss.AOERange | | |
 | WorldBoss.Enabled | | |
 | WorldBoss.GuildPK | | |
@@ -1324,220 +1490,6 @@
 | WorldBoss.RequiredPlayer | | |
 | WorldBoss.RequiredPointsToAttack | | |
 | WorldBoss.StartNotification | | |
-| Skill.HasteRWEffect1Div | | |
-| Skill.HasteRWEffect2Div | | |
-| Skill.IllusionDuration | | |
-| Skill.IronDefenseDuration | | |
-| Skill.IronDefenseValue1 | | |
-| Skill.IronDefenseValue2 | | |
-| Skill.LeadershipCheck | | |
-| Skill.MagicArrowProjectiles | | |
-| Skill.MagicArrowSplashDamage | | |
-| Skill.MagicArrowSplashDistance | | |
-| Skill.MagicArrowSplashTargets | | |
-| Skill.MagicPinExplosionDamage | | |
-| Skill.MagicPinExplosionRate | | |
-| Skill.ManaShieldCastleSiegeLimit | | |
-| Skill.ManaShieldLimit | | |
-| Skill.MultiAttackCount | | |
-| Skill.MultiAttackNew | | |
-| Skill.MultiAttackTime | | |
-| Skill.ParalizeDebuffRate | | |
-| Skill.PlasmaBallAttackCount | | |
-| Skill.PlasmaBallAttackDistance | | |
-| Skill.PlasmaBallAttackSpeed | | |
-| Skill.PlasmaBallMoveDistance | | |
-| Skill.PlasmaBallMoveSpeed | | |
-| Skill.PlasmaBallTargetCount | | |
-| Skill.PoisonArrowDebuffRate | | |
-| Skill.PunishFirstHit | | |
-| Skill.PunishFrequencyPVM | | |
-| Skill.PunishFrequencyPVP | | |
-| Skill.PunishMaxDamage | | |
-| Skill.PunishRatePVM | | |
-| Skill.PunishRatePVP | | |
-| Skill.ReflectLimit | | |
-| Skill.SleepLimit | | |
-| Skill.SleepLimitTime | | |
-| Skill.SleepReuseTime | | |
-| Skill.SplashDamagePercent | | |
-| SkillTeleport.StateAttack0 | | |
-| SkillTeleport.StateAttack1 | | |
-| SkillTeleport.StateAttack2 | | |
-| SkillTeleport.StateAttack3 | | |
-| SkillTeleport.StateRemoveVP0 | | |
-| SkillTeleport.StateRemoveVP1 | | |
-| SkillTeleport.StateRemoveVP2 | | |
-| SkillTeleport.StateRemoveVP3 | | |
-| SkillTeleport.StateTime0 | | |
-| SkillTeleport.StateTime1 | | |
-| SkillTeleport.StateTime2 | | |
-| SkillTeleport.StateTime3 | | |
-| SpecialMap.CharacterCount | | |
-| SpecialMap.PVP | | |
-| SwampOfDarkness.BattleTime | | |
-| SwampOfDarkness.BossAppearTime | | |
-| SwampOfDarkness.ClosedTimeMax | | |
-| SwampOfDarkness.ClosedTimeMin | | |
-| SwampOfDarkness.Enabled | | |
-| SwampOfDarkness.MaxPlayers | | |
-| TeleportCoordinateBuff | | |
-| TeleportFix | | |
-| TeleportRestrictBuff | | |
-| TormentedSquare.Enabled | | |
-| TormentedSquareSurvival.Enabled | | |
-| Trade.Enabled | | |
-| Trade.MaxWaitInterval | | |
-| Trade.MaxZen | | |
-| Transaction.DuplicatedSerialDelete | | |
-| Transaction.SharedDuplicatedSerialDelete | | |
-| Transfer.Enabled | | |
-| Transfer.PartyServer | | |
-| Transfer.Server | | |
-| WorldBoss.AOERange | | |
-| WorldBoss.Enabled | | |
-| WorldBoss.GuildPK | | |
-| WorldBoss.IncreaseDamagePerPoint | | |
-| WorldBoss.ItemBag | | |
-| WorldBoss.MaxPKPoints | | |
-| WorldBoss.NormalRespawn | | |
-| WorldBoss.PKGAP | | |
-| WorldBoss.PKRange | | |
-| WorldBoss.RequiredPlayer | | |
-| WorldBoss.RequiredPointsToAttack | | |
-| WorldBoss.StartNotification | | |
-| Account.ConnectCheckTime | | |
-| Account.MaxLoginAttempts | | |
-| Account.Warehouse.GetMoney | | |
-| Account.Warehouse.Lock | | |
-| Account.Warehouse.MaxMoney | | |
-| Account.Warehouse.SaveMoney | | |
-| Barracks.MoveEnabled | | |
-| Character.DKDamageModPVE | | |
-| Character.DKDamageModPVP | | |
-| Character.DLDamageModPVE | | |
-| Character.DLDamageModPVP | | |
-| Character.DWDamageModPVE | | |
-| Character.DWDamageModPVP | | |
-| Character.FEDamageModPVE | | |
-| Character.FEDamageModPVP | | |
-| Character.GCDamageModPVE | | |
-| Character.GCDamageModPVP | | |
-| Character.GLDamageModPVE | | |
-| Character.GLDamageModPVP | | |
-| Character.MaxAgility | | |
-| Character.MaxAttackSpeedDK | | |
-| Character.MaxAttackSpeedDL | | |
-| Character.MaxAttackSpeedDW | | |
-| Character.MaxAttackSpeedELF | | |
-| Character.MaxAttackSpeedGC | | |
-| Character.MaxAttackSpeedGL | | |
-| Character.MaxAttackSpeedMG | | |
-| Character.MaxAttackSpeedRF | | |
-| Character.MaxAttackSpeedRW | | |
-| Character.MaxAttackSpeedSL | | |
-| Character.MaxAttackSpeedSUM | | |
-| Character.MaxEnergy | | |
-| Character.MaxExpandedInventory | | |
-| Character.MaxLeadership | | |
-| Character.MaxStrength | | |
-| Character.MaxVitality | | |
-| Character.MaxZen | | |
-| Character.MGDamageModPVE | | |
-| Character.MGDamageModPVP | | |
-| Character.RFDamageModPVE | | |
-| Character.RFDamageModPVP | | |
-| Character.RWDamageModPVE | | |
-| Character.RWDamageModPVP | | |
-| Character.SLDamageModPVE | | |
-| Character.SLDamageModPVP | | |
-| Character.SMDamageModPVE | | |
-| Character.SMDamageModPVP | | |
-| GameServer.Active | | |
-| GameServer.GateHandle | | |
-| GameServer.LogDB.Trade | | |
-| GameServer.MaxMonsters | | |
-| GameServer.Serial | | |
-| GameServer.SkillCheckEnabled | | |
-| GameServer.Version | | |
-| Mix.GreaterSpellStonePriceDivision | | |
-| Mix.LesserSpellStonePriceDivision | | |
-| Mix.MediumSpellStonePriceDivision | | |
-| Network.MaxConnectionPerIP | | |
-| Skill.EnergyCheck | | |
-| Skill.LeadershipCheck | | |
-| Skill.MultiAttackCount | | |
-| Skill.MultiAttackNew | | |
-| Skill.MultiAttackTime | | |
-| Skill.SplashDamagePercent | | |
-| Trade.Enabled | | |
-| Trade.MaxZen | | |
-| Account.ConnectCheckTime | | |
-| Account.MaxLoginAttempts | | |
-| Account.Warehouse.GetMoney | | |
-| Account.Warehouse.Lock | | |
-| Account.Warehouse.MaxMoney | | |
-| Account.Warehouse.SaveMoney | | |
-| Barracks.MoveEnabled | | |
-| Character.DKDamageModPVE | | |
-| Character.DKDamageModPVP | | |
-| Character.DLDamageModPVE | | |
-| Character.DLDamageModPVP | | |
-| Character.DWDamageModPVE | | |
-| Character.DWDamageModPVP | | |
-| Character.FEDamageModPVE | | |
-| Character.FEDamageModPVP | | |
-| Character.GCDamageModPVE | | |
-| Character.GCDamageModPVP | | |
-| Character.GLDamageModPVE | | |
-| Character.GLDamageModPVP | | |
-| Character.MaxAgility | | |
-| Character.MaxAttackSpeedDK | | |
-| Character.MaxAttackSpeedDL | | |
-| Character.MaxAttackSpeedDW | | |
-| Character.MaxAttackSpeedELF | | |
-| Character.MaxAttackSpeedGC | | |
-| Character.MaxAttackSpeedGL | | |
-| Character.MaxAttackSpeedMG | | |
-| Character.MaxAttackSpeedRF | | |
-| Character.MaxAttackSpeedRW | | |
-| Character.MaxAttackSpeedSL | | |
-| Character.MaxAttackSpeedSUM | | |
-| Character.MaxEnergy | | |
-| Character.MaxExpandedInventory | | |
-| Character.MaxLeadership | | |
-| Character.MaxStrength | | |
-| Character.MaxVitality | | |
-| Character.MaxZen | | |
-| Character.MGDamageModPVE | | |
-| Character.MGDamageModPVP | | |
-| Character.RFDamageModPVE | | |
-| Character.RFDamageModPVP | | |
-| Character.RWDamageModPVE | | |
-| Character.RWDamageModPVP | | |
-| Character.SLDamageModPVE | | |
-| Character.SLDamageModPVP | | |
-| Character.SMDamageModPVE | | |
-| Character.SMDamageModPVP | | |
-| GameServer.Active | | |
-| GameServer.GateHandle | | |
-| GameServer.LogDB.Trade | | |
-| GameServer.MaxMonsters | | |
-| GameServer.Serial | | |
-| GameServer.SkillCheckEnabled | | |
-| GameServer.Version | | |
-| Mix.GreaterSpellStonePriceDivision | | |
-| Mix.LesserSpellStonePriceDivision | | |
-| Mix.MediumSpellStonePriceDivision | | |
-| Network.MaxConnectionPerIP | | |
-| Skill.EnergyCheck | | |
-| Skill.LeadershipCheck | | |
-| Skill.MultiAttackCount | | |
-| Skill.MultiAttackNew | | |
-| Skill.MultiAttackTime | | |
-| Skill.SplashDamagePercent | | |
-| Trade.Enabled | | |
-| Trade.MaxZen | | |
 
 </p>
 </details>
@@ -1553,6 +1505,11 @@
 | GremoryCase.FreeSpaceCheck | | |
 | Guardian.DisassembleItemBag | | |
 | HuntingRecord.Clear | | |
+| OnlyBaseStatForEquipment | | |
+| PlayerWalkSpeed | | |
+| ProtectorOfAcheron.Enabled | | |
+| QuestMU.Enabled | | |
+| RareIceDragonRate | | |
 
 </p>
 </details>
