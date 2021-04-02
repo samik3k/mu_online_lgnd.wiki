@@ -175,18 +175,18 @@
 | Character.AutosaveTime | 0 | |
 | Character.DieExperienceDecrease | 0 | |
 | Character.DieZenDecrease | 0 | |
-| Character.DKDamageModPVE | 100 | |
-| Character.DKDamageModPVP | 100 | |
-| Character.DLDamageModPVE | 100 | |
-| Character.DLDamageModPVP | 100 | |
-| Character.DWDamageModPVE | 100 | |
-| Character.DWDamageModPVP | 100 | |
-| Character.FEDamageModPVE | 100 | |
-| Character.FEDamageModPVP | 100 | |
-| Character.GCDamageModPVE | 100 | |
-| Character.GCDamageModPVP | 100 | |
-| Character.GLDamageModPVE | 100 | |
-| Character.GLDamageModPVP | 100 | |
+| Character.DKDamageModPVE | 100 | DK all damage mod for pve |
+| Character.DKDamageModPVP | 100 | DK all damage mod for pvp |
+| Character.DLDamageModPVE | 100 | DL all damage mod for pve |
+| Character.DLDamageModPVP | 100 | DL all damage mod for pvp |
+| Character.DWDamageModPVE | 100 | DW all damage mod for pve |
+| Character.DWDamageModPVP | 100 | DW all damage mod for pvp |
+| Character.FEDamageModPVE | 100 | FE all damage mod for pve |
+| Character.FEDamageModPVP | 100 | FE all damage mod for pvp |
+| Character.GCDamageModPVE | 100 | GC all damage mod for pve |
+| Character.GCDamageModPVP | 100 | GC all damage mod for pvp |
+| Character.GLDamageModPVE | 100 | GL all damage mod for pve |
+| Character.GLDamageModPVP | 100 | GL all damage mod for pvp |
 | Character.HeroCount | 0 | |
 | Character.HeroTime | 0 | |
 | Character.HPAutorecuperationCount | 0 | |
@@ -214,8 +214,8 @@
 | Character.MaxStrength | 32000 | |
 | Character.MaxVitality | 32000 | |
 | Character.MaxZen | 9999999999 | |
-| Character.MGDamageModPVE | 100 | |
-| Character.MGDamageModPVP | 100 | |
+| Character.MGDamageModPVE | 100 | MG all damage mod for pve |
+| Character.MGDamageModPVP | 100 | MG all damage mod for pvp |
 | Character.MinMonsterLevelMajestic | 0 | |
 | Character.MinMonsterLevelMaster | 0 | |
 | Character.MPAutorecuperationCount | 0 | |
@@ -257,10 +257,10 @@
 | Character.PVPMinLevel | 0 | |
 | Character.RepairButton.Enabled | 0 | |
 | Character.RepairButton.MinLevel | 0 | |
-| Character.RFDamageModPVE | 100 | |
-| Character.RFDamageModPVP | 100 | |
-| Character.RWDamageModPVE | 100 | |
-| Character.RWDamageModPVP | 100 | |
+| Character.RFDamageModPVE | 100 | RF all damage mod for pve |
+| Character.RFDamageModPVP | 100 | RF all damage mod for pvp |
+| Character.RWDamageModPVE | 100 | RW all damage mod for pve |
+| Character.RWDamageModPVP | 100 | RW all damage mod for pvp |
 | Character.SD.AttackSuccessRate | 0 | |
 | Character.SD.ComboMissInit | 0 | |
 | Character.SD.DamageToShield | 0 | |
@@ -270,10 +270,10 @@
 | Character.SDAutorecuperationMaxLevel | 0 | |
 | Character.SelfDefenseEnabled | 0 | |
 | Character.SelfDefenseTime | 0 | |
-| Character.SLDamageModPVE | 100 | |
-| Character.SLDamageModPVP | 100 | |
-| Character.SMDamageModPVE | 100 | |
-| Character.SMDamageModPVP | 100 | |
+| Character.SLDamageModPVE | 100 | SL all damage mod for pve |
+| Character.SLDamageModPVP | 100 | SL all damage mod for pvp |
+| Character.SMDamageModPVE | 100 | SM all damage mod for pve |
+| Character.SMDamageModPVP | 100 | SM all damage mod for pvp |
 
 </p>
 </details>
@@ -583,7 +583,7 @@
 | GameServer.FereaBossHPRecoveryCount | 0 | |
 | GameServer.FereaBossHPRecoveryTime | 0 | |
 | GameServer.FullInventoryToGremoryCase | 0 | |
-| GameServer.GateHandle | 1 | |
+| GameServer.GateHandle | 1 | Allow server to teleport user |
 | GameServer.HackCheckBan | 0 | |
 | GameServer.HackCheckCount | 0 | |
 | GameServer.HackCheckEnabled | 0 | |
@@ -1343,7 +1343,7 @@
 | Skill.SleepLimit | 70 | |
 | Skill.SleepLimitTime | 70 | |
 | Skill.SleepReuseTime | 1000 | |
-| Skill.SplashDamagePercent | 100 | |
+| Skill.SplashDamagePercent | 100 | Skill aoe damage mod |
 
 </p>
 </details>
