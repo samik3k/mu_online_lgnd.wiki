@@ -34,7 +34,7 @@ So just copy GameServer.exe to GameServer_CastleSiege.exe
 # Step 4: client
 If your server is a sub-server, edit serverlist.bmd
 
-# Step 5: monsters
+# Step 5: monsters and NPC
 To move all monsters from other server and make them exclusive for you new server:\
 `update mu_online_game.monster set server = 'your_new_server_id' where 1 and 'your_awesome_where_expression';`
 
