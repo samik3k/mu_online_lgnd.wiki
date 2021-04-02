@@ -36,6 +36,12 @@ WHERE `char_id` = 'your_character_id';
 | --- | --- | --- |
 | normal | .item normal #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
 | add | .item add #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
+| show | | |
+| hide | .item hide #count #type #index #lvl #dur #skill #luck #opt #duration #looting | |
+| remove | .item remove #owner | |
+| pentagram | .item pentagram #type #index #level #sock1 #sock2 #sock3 #sock4 #sock5 #sockbonus | |
+| gremory | .item gremory #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
+| wing | .item wing #index #lvl #skc1 #skc2 #skc3 #skc4 #skc5 #skcb | |
 
 </p>
 </details>
