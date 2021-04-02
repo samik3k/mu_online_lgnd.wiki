@@ -2,7 +2,9 @@
 <summary>Account</summary>
 <p>
 
-* Account.ConnectCheckResetOnAction
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
+| Account.ConnectCheckResetOnAction | | |
 * Account.ConnectCheckTime
 * Account.ConnectCheckTime
 * Account.ConnectCheckTime
