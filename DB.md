@@ -37,7 +37,7 @@ VALUES ('user2', SHA2(CONCAT("user2", ":", "123456"), 256), 'user2@email.com', '
 ```
 
 ## Server signal
-https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reloads-examples.sql\
+https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reloads-examples.sql  
 You can add lines in `mu_online_game.server_signal` to ask server to do something, but it slow, faster to reload gameserver for now.\
 Anyway didnt checked with admin commands.
 
