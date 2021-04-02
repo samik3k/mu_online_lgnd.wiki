@@ -2,6 +2,7 @@ Guys from [MUnique - OpenMU](https://github.com/MUnique/OpenMU) have good list w
 
 You can check them here:
 * [Full list](https://github.com/MUnique/OpenMU/tree/master/docs/Packets)
-* [From client](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ClientToServer.md)
-* [From server](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ServerToClient.md)
-
+* [From client to server](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ClientToServer.md)
+* [From server to client](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ServerToClient.md)
+* [From connect server to client](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ConnectServer.md)
+* [From chat server to client](https://github.com/MUnique/OpenMU/blob/master/docs/Packets/ChatServer.md)
