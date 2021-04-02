@@ -9,6 +9,8 @@ display_in_client_? is 0 or 1\
 default_world_of_this_server no need to set mostly, coz you always will be going to specified world\
 x and y simply 75
 
+PS: table `mu_online_login.world_server` no need any rwos if you have 1 server
+
 # Step 2: .exe
 So just copy GameServer.exe to GameServer_CastleSiege.exe
 
