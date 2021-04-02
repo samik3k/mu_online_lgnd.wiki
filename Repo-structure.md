@@ -5,7 +5,7 @@
    * _MuError_windows-amd64.exe_ - tool to decode muerror.log from client
 * _Common_ - common sources
 * _ConnectServer_ - connectserver sources
-* _Database_ - db dumps (sql sciprts)
+* _Database_ - DB dumps (sql sciprts)
 * _Dependencies_ - needed headers
 * _Game_ - gameserver sources
 * _Libraries_ - needed libs
