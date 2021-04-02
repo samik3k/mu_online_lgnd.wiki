@@ -7,13 +7,13 @@
 | Account.ConnectCheckResetOnAction | 0 | |
 | Account.ConnectCheckTime | 0 | Timeout before discconect (in seconds) |
 | Account.DarkLordCreate | 0 | |
-| Account.DisconnectTime | | |
-| Account.GameCloseTime | | |
+| Account.DisconnectTime | 0 | |
+| Account.GameCloseTime | 0 | |
 | Account.GrowLancerCreate | 0 | |
 | Account.MagicGladiatorCreate | 0 | |
 | Account.MaxLoginAttempts | 0 | Maximum login attemps |
 | Account.RageFighterCreate | 0 | |
-| Account.ServerMoveKickTime | | |
+| Account.ServerMoveKickTime | 0 | |
 | Account.Warehouse.GetMoney | 0 | Allow to withdraw money from warehouse |
 | Account.Warehouse.Lock | 0 | Allow to lock warehouse |
 | Account.Warehouse.MaxMoney | 9999999999 | Max zen in warehouse |
@@ -94,7 +94,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>CashShop</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -123,7 +123,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>CastleDeep</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -144,7 +144,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>ChaosCastle</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -156,7 +156,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Character</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -170,40 +170,16 @@
 | Character.DieExperienceDecrease | | |
 | Character.DieZenDecrease | | |
 | Character.DKDamageModPVE | | |
-| Character.DKDamageModPVE | | |
-| Character.DKDamageModPVE | | |
-| Character.DKDamageModPVP | | |
-| Character.DKDamageModPVP | | |
 | Character.DKDamageModPVP | | |
 | Character.DLDamageModPVE | | |
-| Character.DLDamageModPVE | | |
-| Character.DLDamageModPVE | | |
-| Character.DLDamageModPVP | | |
-| Character.DLDamageModPVP | | |
 | Character.DLDamageModPVP | | |
 | Character.DWDamageModPVE | | |
-| Character.DWDamageModPVE | | |
-| Character.DWDamageModPVE | | |
-| Character.DWDamageModPVP | | |
-| Character.DWDamageModPVP | | |
 | Character.DWDamageModPVP | | |
 | Character.FEDamageModPVE | | |
-| Character.FEDamageModPVE | | |
-| Character.FEDamageModPVE | | |
-| Character.FEDamageModPVP | | |
-| Character.FEDamageModPVP | | |
 | Character.FEDamageModPVP | | |
 | Character.GCDamageModPVE | | |
-| Character.GCDamageModPVE | | |
-| Character.GCDamageModPVE | | |
-| Character.GCDamageModPVP | | |
-| Character.GCDamageModPVP | | |
 | Character.GCDamageModPVP | | |
 | Character.GLDamageModPVE | | |
-| Character.GLDamageModPVE | | |
-| Character.GLDamageModPVE | | |
-| Character.GLDamageModPVP | | |
-| Character.GLDamageModPVP | | |
 | Character.GLDamageModPVP | | |
 | Character.HeroCount | | |
 | Character.HeroTime | | |
@@ -212,67 +188,27 @@
 | Character.HPAutorecuperationEnabled | | |
 | Character.HPAutorecuperationMaxLevel | | |
 | Character.MaxAgility | | |
-| Character.MaxAgility | | |
-| Character.MaxAgility | | |
-| Character.MaxAttackSpeedDK | | |
-| Character.MaxAttackSpeedDK | | |
 | Character.MaxAttackSpeedDK | | |
 | Character.MaxAttackSpeedDL | | |
-| Character.MaxAttackSpeedDL | | |
-| Character.MaxAttackSpeedDL | | |
-| Character.MaxAttackSpeedDW | | |
-| Character.MaxAttackSpeedDW | | |
 | Character.MaxAttackSpeedDW | | |
 | Character.MaxAttackSpeedELF | | |
-| Character.MaxAttackSpeedELF | | |
-| Character.MaxAttackSpeedELF | | |
-| Character.MaxAttackSpeedGC | | |
-| Character.MaxAttackSpeedGC | | |
 | Character.MaxAttackSpeedGC | | |
 | Character.MaxAttackSpeedGL | | |
-| Character.MaxAttackSpeedGL | | |
-| Character.MaxAttackSpeedGL | | |
-| Character.MaxAttackSpeedMG | | |
-| Character.MaxAttackSpeedMG | | |
 | Character.MaxAttackSpeedMG | | |
 | Character.MaxAttackSpeedRF | | |
-| Character.MaxAttackSpeedRF | | |
-| Character.MaxAttackSpeedRF | | |
-| Character.MaxAttackSpeedRW | | |
-| Character.MaxAttackSpeedRW | | |
 | Character.MaxAttackSpeedRW | | |
 | Character.MaxAttackSpeedSL | | |
-| Character.MaxAttackSpeedSL | | |
-| Character.MaxAttackSpeedSL | | |
-| Character.MaxAttackSpeedSUM | | |
-| Character.MaxAttackSpeedSUM | | |
 | Character.MaxAttackSpeedSUM | | |
 | Character.MaxEnergy | | |
-| Character.MaxEnergy | | |
-| Character.MaxEnergy | | |
 | Character.MaxExpandedInventory | | |
-| Character.MaxExpandedInventory | | |
-| Character.MaxExpandedInventory | | |
-| Character.MaxLeadership | | |
-| Character.MaxLeadership | | |
 | Character.MaxLeadership | | |
 | Character.MaxLevelMajestic | | |
 | Character.MaxLevelMaster | | |
 | Character.MaxLevelNormal | | |
 | Character.MaxStrength | | |
-| Character.MaxStrength | | |
-| Character.MaxStrength | | |
-| Character.MaxVitality | | |
-| Character.MaxVitality | | |
 | Character.MaxVitality | | |
 | Character.MaxZen | | |
-| Character.MaxZen | | |
-| Character.MaxZen | | |
 | Character.MGDamageModPVE | | |
-| Character.MGDamageModPVE | | |
-| Character.MGDamageModPVE | | |
-| Character.MGDamageModPVP | | |
-| Character.MGDamageModPVP | | |
 | Character.MGDamageModPVP | | |
 | Character.MinMonsterLevelMajestic | | |
 | Character.MinMonsterLevelMaster | | |
@@ -316,16 +252,8 @@
 | Character.RepairButton.Enabled | | |
 | Character.RepairButton.MinLevel | | |
 | Character.RFDamageModPVE | | |
-| Character.RFDamageModPVE | | |
-| Character.RFDamageModPVE | | |
-| Character.RFDamageModPVP | | |
-| Character.RFDamageModPVP | | |
 | Character.RFDamageModPVP | | |
 | Character.RWDamageModPVE | | |
-| Character.RWDamageModPVE | | |
-| Character.RWDamageModPVE | | |
-| Character.RWDamageModPVP | | |
-| Character.RWDamageModPVP | | |
 | Character.RWDamageModPVP | | |
 | Character.SD.AttackSuccessRate | | |
 | Character.SD.ComboMissInit | | |
@@ -337,22 +265,14 @@
 | Character.SelfDefenseEnabled | | |
 | Character.SelfDefenseTime | | |
 | Character.SLDamageModPVE | | |
-| Character.SLDamageModPVE | | |
-| Character.SLDamageModPVE | | |
-| Character.SLDamageModPVP | | |
-| Character.SLDamageModPVP | | |
 | Character.SLDamageModPVP | | |
 | Character.SMDamageModPVE | | |
-| Character.SMDamageModPVE | | |
-| Character.SMDamageModPVE | | |
-| Character.SMDamageModPVP | | |
-| Character.SMDamageModPVP | | |
 | Character.SMDamageModPVP | | |
 
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>CheatScan</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -366,7 +286,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>ComboCheck</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -381,7 +301,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Command</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -405,7 +325,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Common</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -448,7 +368,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Crywolf</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -472,7 +392,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>CustomBoss</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -484,7 +404,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>DevilSquare</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -494,7 +414,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Doppelganger</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -507,7 +427,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Duel</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -529,7 +449,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Dungeon</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -548,7 +468,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>DungeonRace</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -559,7 +479,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Event</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -571,7 +491,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Evomon</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -584,7 +504,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Friend</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -598,13 +518,11 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>GameServer</summary>
 <p>
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| GameServer.Active | | |
-| GameServer.Active | | |
 | GameServer.Active | | |
 | GameServer.AdministratorAuthorization | | |
 | GameServer.AntiDupeBlock | | |
@@ -660,8 +578,6 @@
 | GameServer.FereaBossHPRecoveryTime | | |
 | GameServer.FullInventoryToGremoryCase | | |
 | GameServer.GateHandle | | |
-| GameServer.GateHandle | | |
-| GameServer.GateHandle | | |
 | GameServer.HackCheckBan | | |
 | GameServer.HackCheckCount | | |
 | GameServer.HackCheckEnabled | | |
@@ -684,8 +600,6 @@
 | GameServer.JoinItemsWithExpireTime | | |
 | GameServer.LogDB.PersonalStore | | |
 | GameServer.LogDB.Trade | | |
-| GameServer.LogDB.Trade | | |
-| GameServer.LogDB.Trade | | |
 | GameServer.LoginDiskSerialMacCheck | | |
 | GameServer.LogRecvPacket | | |
 | GameServer.LogSendPacket | | |
@@ -694,8 +608,6 @@
 | GameServer.MajesticZenRate | | |
 | GameServer.MasterExperienceRate | | |
 | GameServer.MasterZenRate | | |
-| GameServer.MaxMonsters | | |
-| GameServer.MaxMonsters | | |
 | GameServer.MaxMonsters | | |
 | GameServer.MaxPlayers | | |
 | GameServer.MaxSocketWear | | |
@@ -724,8 +636,6 @@
 | GameServer.ReservedPlayers | | |
 | GameServer.SecurityCode | | |
 | GameServer.Serial | | |
-| GameServer.Serial | | |
-| GameServer.Serial | | |
 | GameServer.ServerLinkServerReconnectEnabled | | |
 | GameServer.ServerLinkServerReconnectTime | | |
 | GameServer.ServerWarpTransactionCheck1 | | |
@@ -752,8 +662,6 @@
 | GameServer.TradeInterfaceCancelBan | | |
 | GameServer.TransactionRollbackCurrency | | |
 | GameServer.Version | | |
-| GameServer.Version | | |
-| GameServer.Version | | |
 | GameServer.ViewportFrustrum | | |
 | GameServer.WalkSpeedBan | | |
 | GameServer.WalkSpeedCount | | |
@@ -771,7 +679,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Gen</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -781,12 +689,28 @@
 | Gen.Penalization | | |
 | Gen.PenalizationCount | | |
 | Gen.PenalizationTime | | |
+
+</p>
+</details>
+<details>
+<summary>GoblinPoint</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | GoblinPoint.Enabled | | |
 | GoblinPoint.KillTime | | |
 | GoblinPoint.RequiredTime | | |
 | GoblinPoint.RequiredTimeOffline | | |
-| GremoryCase.FreeSpaceCheck | | |
-| Guardian.DisassembleItemBag | | |
+
+</p>
+</details>
+<details>
+<summary>Guild</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Guild.Alliance.CastleSiegeCheck | | |
 | Guild.Alliance.Gens | | |
 | Guild.Alliance.Max | | |
@@ -818,8 +742,26 @@
 | GuildScore.ArkaWar | | |
 | GuildScore.CastleSiege | | |
 | GuildScore.CastleSiegeMembers | | |
+
+</p>
+</details>
+<details>
+<summary>HappyHour</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | HappyHour.DropAdd | | |
 | HappyHour.ExperienceAdd | | |
+
+</p>
+</details>
+<details>
+<summary>Harmony</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Harmony.Enabled | | |
 | Harmony.OnAncient | | |
 | Harmony.RefineRate | | |
@@ -828,12 +770,29 @@
 | Harmony.StrengthenRate | | |
 | Harmony.StrengthenUpdateExeRate | | |
 | Harmony.StrengthenUpdateNormalRate | | |
+
+</p>
+</details>
+<details>
+<summary>Helper</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Helper.AutoLootEnabled | | |
 | Helper.BuffItemUseCheck | | |
 | Helper.LootEnabled | | |
 | Helper.PotionUseEnabled | | |
 | Helper.RepairEnabled | | |
-| HuntingRecord.Clear | | |
+
+</p>
+</details>
+<details>
+<summary>ImperialFortress</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | ImperialFortress.Day | | |
 | ImperialFortress.Enabled | | |
 | ImperialFortress.EndTime | | |
@@ -849,12 +808,30 @@
 | ImperialFortress.TimeZone3 | | |
 | ImperialFortress.TimeZone4 | | |
 | ImperialFortress.WalkCheck | | |
+
+</p>
+</details>
+<details>
+<summary>ItemUpgrade</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | ItemUpgrade.SuccessRate10 | | |
 | ItemUpgrade.SuccessRate11 | | |
 | ItemUpgrade.SuccessRate12 | | |
 | ItemUpgrade.SuccessRate13 | | |
 | ItemUpgrade.SuccessRate14 | | |
 | ItemUpgrade.SuccessRate15 | | |
+
+</p>
+</details>
+<details>
+<summary>JewelBingo</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | JewelBingo.Enabled | | |
 | JewelBingo.RequiredTicket | | |
 | JewelBingo.Reward | | |
@@ -864,15 +841,51 @@
 | JewelBingo.ScoreSpecialH | | |
 | JewelBingo.ScoreSpecialV | | |
 | JewelBingo.ScoreV | | |
+
+</p>
+</details>
+<details>
+<summary>Kanturu</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Kanturu.Enabled | | |
 | Kanturu.MaxPlayers | | |
 | Kanturu.Maya.IceStormRate | | |
 | Kanturu.Maya.SkillTime | | |
+
+</p>
+</details>
+<details>
+<summary>Kick</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Kick.Enabled | | |
 | Kick.Type | | |
+
+</p>
+</details>
+<details>
+<summary>Kundun</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Kundun.RefillHp | | |
 | Kundun.RefillHpSec | | |
 | Kundun.RefillTime | | |
+
+</p>
+</details>
+<details>
+<summary>LabyrinthOfDimensions</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | LabyrinthOfDimensions.DayFirstScore | | |
 | LabyrinthOfDimensions.GoblinScore | | |
 | LabyrinthOfDimensions.GoblinStage | | |
@@ -887,6 +900,15 @@
 | LabyrinthOfDimensions.Server | | |
 | LabyrinthOfDimensions.StateDuration | | |
 | LabyrinthOfDimensions.TimeScore | | |
+
+</p>
+</details>
+<details>
+<summary>LastManStanding</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | LastManStanding.Classic | | |
 | LastManStanding.DamageReduction | | |
 | LastManStanding.Duration | | |
@@ -897,14 +919,59 @@
 | LastManStanding.MinLevel | | |
 | LastManStanding.Server | | |
 | LastManStanding.WinScore | | |
+
+</p>
+</details>
+<details>
+<summary>Log</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Log.DamagePVP | | |
 | Log.DamagePVPToDB | | |
+
+</p>
+</details>
+<details>
+<summary>LosttowerRace</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | LosttowerRace.Enabled | | |
 | LosttowerRace.Reward | | |
+
+</p>
+</details>
+<details>
+<summary>LuckyItem</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | LuckyItem.Fix | | |
 | LuckyItem.FixCount | | |
+
+</p>
+</details>
+<details>
+<summary>Majestic</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | MajesticAddDamageNormal | | |
 | MajesticSkillDamageNormal | | |
+
+</p>
+</details>
+<details>
+<summary>MiniBomb</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | MiniBomb.ClearScore | | |
 | MiniBomb.Enabled | | |
 | MiniBomb.FailScore | | |
@@ -913,6 +980,15 @@
 | MiniBomb.RevealScore | | |
 | MiniBomb.Reward | | |
 | MiniBomb.WrongBombsScore | | |
+
+</p>
+</details>
+<details>
+<summary>Mix</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Mix.GreaterSpellStonePriceDivision | | |
 | Mix.GreaterSpellStonePriceDivision | | |
 | Mix.GreaterSpellStonePriceDivision | | |
@@ -936,18 +1012,54 @@
 | MixRecovery.PriceWC | | |
 | MixRecovery.Time | | |
 | MixRecovery.Warning | | |
+
+</p>
+</details>
+<details>
+<summary>MonsterSoul</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | MonsterSoul.DurationTime | | |
 | MonsterSoul.PurchaseAmount | | |
+
+</p>
+</details>
+<details>
+<summary>MossMerchant</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | MossMerchant.Enabled | | |
 | MossMerchant.ItemBag.Bow | | |
 | MossMerchant.ItemBag.Scepter | | |
 | MossMerchant.ItemBag.Staff | | |
 | MossMerchant.ItemBag.Stick | | |
 | MossMerchant.ItemBag.Sword | | |
+
+</p>
+</details>
+<details>
+<summary>MuRoomy</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | MuRoomy.Enabled | | |
 | MuRoomy.RewardMoneyAmount | | |
 | MuRoomy.SpecialEnabled | | |
 | MuRoomy.TicketRequired | | |
+
+</p>
+</details>
+<details>
+<summary>Muun</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Muun.Attack.Delay | | |
 | Muun.Attack.Enabled | | |
 | Muun.Attack.HitDelay | | |
@@ -956,10 +1068,28 @@
 | Muun.EvolveBonus | | |
 | Muun.EvolveBonusTime | | |
 | Muun.MountTime | | |
+
+</p>
+</details>
+<details>
+<summary>Network</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | Network.BindIP | | |
 | Network.MaxConnectionPerIP | | |
 | Network.MaxConnectionPerIP | | |
 | Network.MaxConnectionPerIP | | |
+
+</p>
+</details>
+<details>
+<summary>NixiesLake</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | NixiesLake.BattleTime | | |
 | NixiesLake.BossRecoveryPercent | | |
 | NixiesLake.BossRecoveryStandyTime | | |
@@ -973,6 +1103,15 @@
 | NixiesLake.ItemBag5 | | |
 | NixiesLake.Server | | |
 | NixiesLake.StandbyTime | | |
+
+</p>
+</details>
+<details>
+<summary>NumericBaseball</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | NumericBaseball.Enabled | | |
 | NumericBaseball.RequiredTicket | | |
 | NumericBaseball.Reward | | |
@@ -1403,7 +1542,7 @@
 </p>
 </details>
 <details>
-<summary>BloodCastle</summary>
+<summary>Misc</summary>
 <p>
 
 | Key | Default value | Desciprtion |
@@ -1411,6 +1550,9 @@
 | AttackRangeTolerance | | |
 | AttackTime.NullKick | | |
 | GLElementalDamageFix | | |
+| GremoryCase.FreeSpaceCheck | | |
+| Guardian.DisassembleItemBag | | |
+| HuntingRecord.Clear | | |
 
 </p>
 </details>
