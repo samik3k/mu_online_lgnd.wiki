@@ -15,6 +15,7 @@ Find same (example `static const uint8 key_1`) in server source, replace.\
 You need to replace `all 3 variables`. **EncDec.h** file in both sources.
 
 # Settings
+Full list of [server settings](https://github.com/samik3k/mu_online_lgnd/wiki/Server-settings)  
 You need to add rows in DB:
 ```sql
 INSERT INTO mu_online_game.settings VALUES
