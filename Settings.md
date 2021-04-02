@@ -1,6 +1,6 @@
 <details>
 <summary>Account</summary>
-<pre>
+<p>
 * Account.ConnectCheckResetOnAction
 * Account.ConnectCheckTime
 * Account.ConnectCheckTime
@@ -27,7 +27,7 @@
 * Account.Warehouse.SaveMoney
 * Account.Warehouse.SaveMoney
 * Account.Warehouse.SaveMoney
-</pre>
+</p>
 </details>
 
 # AntiHack
