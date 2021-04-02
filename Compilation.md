@@ -1,8 +1,8 @@
 # vs2013 + boost 1.55
 1. Extract to a folder, example: c:\Boost
 2. Run bootstrap.bat
-3. Run b2.exe
-You can read [b2 options](https://boostorg.github.io/build/manual/master/index.html) and\
+3. Run b2.exe\
+You can read [b2 options](https://boostorg.github.io/build/manual/master/index.html) and
 set only needed options, anyway builded it have 2gb space
 4. Run bjam.exe
 5. In the visual studio right click in your project(example MainUpdated) and go to Properties
