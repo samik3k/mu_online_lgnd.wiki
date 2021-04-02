@@ -10,12 +10,12 @@ WHERE `char_id` = 'your_character_id';
 <summary>Reload</summary>
 <p>
 
-| Command | Options | Desciprtion |
+| Command | Usage | Desciprtion |
 | --- | --- | --- |
 | shop | | |
 | quest | | |
-| event | #eventid | |
-| monster | #type | |
+| event | .event  #eventid | |
+| monster | .monster #type | |
 | config | | |
 | item | | |
 | character | | |
@@ -29,3 +29,13 @@ WHERE `char_id` = 'your_character_id';
 </p>
 </details>
 <details>
+<summary>Item</summary>
+<p>
+
+| Command | Usage | Desciprtion |
+| --- | --- | --- |
+| normal | .item normal #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
+| add | .item add #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
+
+</p>
+</details>
