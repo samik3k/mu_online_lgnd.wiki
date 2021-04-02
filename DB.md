@@ -1,17 +1,14 @@
-We dont have filled DB.
-
-I made schemas and started to fill it. Many contributors from discord are filling now.
-
-Our DB dont have foreign keys for now and some primary keys are wrong.
-
-[My current DB](https://github.com/samik3k/mu_online_lgnd/tree/main/Database)
-
-Periodically i update dump when something work and maybe tested.
+We dont have filled DB.\
+I made schemas and started to fill it. Many contributors from discord are filling now.\
+Our DB dont have foreign keys for now and some primary keys are wrong.\
+[My current DB](https://github.com/samik3k/mu_online_lgnd/tree/main/Database)\
+Periodically i update dump when something work and maybe tested.\
 
 I dont use latest memosa commit from https://github.com/DimensionGamers/Lgd-Server
 
 # Different table variants
-So if you want to test my DB with latest original commit, you just need to drop tables monster, monster_template, quest_mu and rename (delete _orig form name) monster_orig, monster_template_orig, quest_mu_orig.
+So if you want to test my DB with latest original commit, you just need to drop tables\
+monster, monster_template, quest_mu and rename (delete _orig form name) monster_orig, monster_template_orig, quest_mu_orig.
 
 I hate when some table columns in CamelCase and other in snake_case. I "fixed" quest_mu to snake_case and "fixed" source.
 
@@ -24,14 +21,11 @@ I added some new columns in tables:
 Maybe i missed some additions, dont remember :D
 
 # Structure
-**characters** => this for players data, items, skill, guild and other player stuff
-
+**characters** => this for players data, items, skill, guild and other player stuff\
 So, if you change something with player or run event, all data get in this db.
 
-**game** => this have probably full data folder from webzen server (mostly static)
-
-**log** => all logs
-
+**game** => this have probably full data folder from webzen server (mostly static)\
+**log** => all logs\
 **login** => accounts, security and serverlist data
 
 # Queries
