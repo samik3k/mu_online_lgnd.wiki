@@ -12,19 +12,19 @@ WHERE `char_id` = 'your_character_id';
 
 | Command | Usage | Description |
 | --- | --- | --- |
-| shop | | |
-| quest | | |
-| event | .event  #eventid | |
-| monster | .monster #type | |
-| config | | |
-| item | | |
-| character | | |
-| skill | | |
-| teleport | | |
-| cashshop | | |
-| mix | | |
-| world | | |
-| pentagram | | |
+| shop | .reload shop | |
+| quest | .reload quest | |
+| event | .reload event  #eventid | |
+| monster | .reload monster #type | |
+| config | .reload config | |
+| item | .reload item | |
+| character | .reload character | |
+| skill | .reload skill | |
+| teleport | .reload teleport | |
+| cashshop | .reload cashshop | |
+| mix | .reload mix | |
+| world | .reload world | |
+| pentagram | .reload pentagram | |
 
 </p>
 </details>
