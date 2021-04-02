@@ -2,11 +2,11 @@
 So you need to add to 2 tables data:
 1. You need to add (your_new_server_id, world), for each world that would be on this server:
 ```
-insert into `mu_online_login`.`world_server` values ('your_new_server_id', 'world');
+INSERT INTO `mu_online_login`.`world_server` VALUES ('your_new_server_id', 'world');
 ```
 2. You need to add row in server list:
 ```
-insert into `mu_online_login`.`server_list` values
+INSERT INTO `mu_online_login`.`server_list` VALUES
 ('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display_in_client_?', 0, 'default_world_of_this_server', 'x', 'y', 'server_type');
 ```
 3. For dummies:\
@@ -41,20 +41,20 @@ If your server is a sub-server, edit serverlist.bmd
 # Step 5: monsters and NPC
 To move all monsters from other server and make them exclusive for you new server:
 ```
-update `mu_online_game`.`monster` set `server` = 'your_new_server_id' where 1 and your_awesome_where_expression;
+UPDATE `mu_online_game`.`monster` SET `server` = 'your_new_server_id' WHERE 1 AND your_awesome_where_expression;
 ```
 
 To copy monsters from one server to another (this is one query):
 ```
-insert into `mu_online_game`.`monster`
-select `your_new_server_id`, `id`, `type`, `name`, `world`, `x1`, `y1`, `x2`, `y2`, `direction`, `spawn_delay`, `spawn_distance`,
-`respawn_time_min`, `respawn_time_max`, `respawn_id`, `move_distance`, `npc_function`, `item_bag`, `script_name`, `elemental_attribute`, `disabled`, `quantity` from `mu_online_game`.`monster` where 1 and your_awesome_where_expression;
+INSERT INTO `mu_online_game`.`monster`
+SELECT `your_new_server_id`, `id`, `type`, `name`, `world`, `x1`, `y1`, `x2`, `y2`, `direction`, `spawn_delay`, `spawn_distance`,
+`respawn_time_min`, `respawn_time_max`, `respawn_id`, `move_distance`, `npc_function`, `item_bag`, `script_name`, `elemental_attribute`, `disabled`, `quantity` FROM `mu_online_game`.`monster` WHERE 1 AND your_awesome_where_expression;
 ```
-your_awesome_where_expression - is like `type = 0 and world = 1` to select needed rows to copy or update
+your_awesome_where_expression - is like `type = 0 AND world = 1` to select needed rows to copy or update
 
 # Step 6: server settings
 To copy all settings from some server:
 ```
-insert into `mu_online_game`.`settings`
-select `your_new_server_id`, `key`, `value` from `mu_online_game`.`settings` where `server` = 'server_id';
+INSERT INTO `mu_online_game`.`settings`
+SELECT `your_new_server_id`, `key`, `value` FROM `mu_online_game`.`settings` WHERE `server` = 'server_id';
 ```
