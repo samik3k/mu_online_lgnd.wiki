@@ -7,7 +7,9 @@ Need for connect gs to other servers.
 So all settings stored in game.settings.\
 ServerId = -1 is default servers config.\
 So if you need to add new setting to serverId = 2 just add new row in table:\
-`insert into mu_online_game.settings values ('serverId', 'key', 'value');`
+```sql
+INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
+```
 
 I didnt add every setting some value, just that i need for now.
 
