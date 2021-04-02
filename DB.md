@@ -11,7 +11,7 @@ So if you want to test my DB with latest original commit, you just need to drop 
 monster, monster_template, quest_mu and rename (delete _orig form name) monster_orig, monster_template_orig, quest_mu_orig.
 
 I hate when some table columns in CamelCase and other in snake_case.\
-I "fixed" quest_mu to snake_case and "fixed" source.
+I "fixed" quest_mu to snake_case and ["fixed" source](https://github.com/samik3k/mu_online_lgnd/commit/4b65fbcc286a5c24cb5e9cc25d6794a7f54b88e6).
 
 # My additions to DB
 I added some new columns in tables:
