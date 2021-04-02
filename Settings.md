@@ -1,115 +1,115 @@
 # Account
-Account.ConnectCheckResetOnAction
-Account.ConnectCheckTime
-Account.ConnectCheckTime
-Account.ConnectCheckTime
-Account.DarkLordCreate
-Account.DisconnectTime
-Account.GameCloseTime
-Account.GrowLancerCreate
-Account.MagicGladiatorCreate
-Account.MaxLoginAttempts
-Account.MaxLoginAttempts
-Account.MaxLoginAttempts
-Account.RageFighterCreate
-Account.ServerMoveKickTime
-Account.Warehouse.GetMoney
-Account.Warehouse.GetMoney
-Account.Warehouse.GetMoney
-Account.Warehouse.Lock
-Account.Warehouse.Lock
-Account.Warehouse.Lock
-Account.Warehouse.MaxMoney
-Account.Warehouse.MaxMoney
-Account.Warehouse.MaxMoney
-Account.Warehouse.SaveMoney
-Account.Warehouse.SaveMoney
-Account.Warehouse.SaveMoney
+* Account.ConnectCheckResetOnAction
+* Account.ConnectCheckTime
+* Account.ConnectCheckTime
+* Account.ConnectCheckTime
+* Account.DarkLordCreate
+* Account.DisconnectTime
+* Account.GameCloseTime
+* Account.GrowLancerCreate
+* Account.MagicGladiatorCreate
+* Account.MaxLoginAttempts
+* Account.MaxLoginAttempts
+* Account.MaxLoginAttempts
+* Account.RageFighterCreate
+* Account.ServerMoveKickTime
+* Account.Warehouse.GetMoney
+* Account.Warehouse.GetMoney
+* Account.Warehouse.GetMoney
+* Account.Warehouse.Lock
+* Account.Warehouse.Lock
+* Account.Warehouse.Lock
+* Account.Warehouse.MaxMoney
+* Account.Warehouse.MaxMoney
+* Account.Warehouse.MaxMoney
+* Account.Warehouse.SaveMoney
+* Account.Warehouse.SaveMoney
+* Account.Warehouse.SaveMoney
 
 # AntiHack
-AntiHack.CoordinateAttackCheck
-AntiHack.CoordinateVerify
-AntiHack.CoordinateVerifyTime
-AntiHack.SkillContinue
-AntiHack.SkillCount
-AntiHack.SkillCountContinue
-AntiHack.SkillHeadcodeCheck
-AntiHack.SkillKick
-AntiHack.SkillLogCount
-AntiHack.WalkCheck1
-AntiHack.WalkCheck2
-AntiHack.WalkCheck3
-AntiHack.WalkCheck4
-AntiHack.WalkCheck5
-AntiHack.WalkCheckDistance1
-AntiHack.WalkCheckError1
-AntiMacro.ComboEnabled
-AntiMacro.ComboTime
-AntiMacro.Enabled
-AntiMacro.Time
+* AntiHack.CoordinateAttackCheck
+* AntiHack.CoordinateVerify
+* AntiHack.CoordinateVerifyTime
+* AntiHack.SkillContinue
+* AntiHack.SkillCount
+* AntiHack.SkillCountContinue
+* AntiHack.SkillHeadcodeCheck
+* AntiHack.SkillKick
+* AntiHack.SkillLogCount
+* AntiHack.WalkCheck1
+* AntiHack.WalkCheck2
+* AntiHack.WalkCheck3
+* AntiHack.WalkCheck4
+* AntiHack.WalkCheck5
+* AntiHack.WalkCheckDistance1
+* AntiHack.WalkCheckError1
+* AntiMacro.ComboEnabled
+* AntiMacro.ComboTime
+* AntiMacro.Enabled
+* AntiMacro.Time
 
 # ArkaWar
-ArkaWar.DamageReductionAlly
-ArkaWar.DamageReductionEnemy
-ArkaWar.MinGuilds
-ArkaWar.RegisterMaxMembers
-ArkaWar.RegisterMinMembers
-ArkaWar.Server
+* ArkaWar.DamageReductionAlly
+* ArkaWar.DamageReductionEnemy
+* ArkaWar.MinGuilds
+* ArkaWar.RegisterMaxMembers
+* ArkaWar.RegisterMinMembers
+* ArkaWar.Server
 
 # Barracks
-Barracks.MoveCost
-Barracks.MoveEnabled
-Barracks.MoveEnabled
-Barracks.MoveEnabled
-Barracks.MoveMinLevel
-Barracks.MoveParty
+* Barracks.MoveCost
+* Barracks.MoveEnabled
+* Barracks.MoveEnabled
+* Barracks.MoveEnabled
+* Barracks.MoveMinLevel
+* Barracks.MoveParty
 
 # BloodCastle
-BloodCastle.DeliverWeaponTime
-BloodCastle.Enabled
-BloodCastle.RewardScore
-BloodCastle.SkillRushCheck
+* BloodCastle.DeliverWeaponTime
+* BloodCastle.Enabled
+* BloodCastle.RewardScore
+* BloodCastle.SkillRushCheck
 
 # CashShop
-CashShop.BannerDir
-CashShop.BannerDirTest
-CashShop.BannerIp
-CashShop.BannerMonth
-CashShop.BannerNumber
-CashShop.BannerYear
-CashShop.CoinUpdateTime
-CashShop.DiscountDate
-CashShop.DiscountGP
-CashShop.DiscountWC
-CashShop.Enabled
-CashShop.GiftUpdateTime
-CashShop.ItemDir
-CashShop.ItemDirTest
-CashShop.ItemIp
-CashShop.ItemListMonth
-CashShop.ItemListNumber
-CashShop.ItemListYear
-CashShop.SafeZone
-CashShop.UseJoin
+* CashShop.BannerDir
+* CashShop.BannerDirTest
+* CashShop.BannerIp
+* CashShop.BannerMonth
+* CashShop.BannerNumber
+* CashShop.BannerYear
+* CashShop.CoinUpdateTime
+* CashShop.DiscountDate
+* CashShop.DiscountGP
+* CashShop.DiscountWC
+* CashShop.Enabled
+* CashShop.GiftUpdateTime
+* CashShop.ItemDir
+* CashShop.ItemDirTest
+* CashShop.ItemIp
+* CashShop.ItemListMonth
+* CashShop.ItemListNumber
+* CashShop.ItemListYear
+* CashShop.SafeZone
+* CashShop.UseJoin
 
 # CastleDeep
-CastleDeep.Enabled
-CastleSiege.CrownTime
-CastleSiege.Enabled
-CastleSiege.LordMixMax
-CastleSiege.MachineEnabled
-CastleSiege.ParticipantRewardMinutes
-CastleSiege.ReduceDamageDifSide
-CastleSiege.ReduceDamageSameSide
-CastleSiege.RegisterEnabled
-CastleSiege.RegisterMinLevel
-CastleSiege.RegisterMinMembers
-CastleSiege.RegisterSignEnabled
+* CastleDeep.Enabled
+* CastleSiege.CrownTime
+* CastleSiege.Enabled
+* CastleSiege.LordMixMax
+* CastleSiege.MachineEnabled
+* CastleSiege.ParticipantRewardMinutes
+* CastleSiege.ReduceDamageDifSide
+* CastleSiege.ReduceDamageSameSide
+* CastleSiege.RegisterEnabled
+* CastleSiege.RegisterMinLevel
+* CastleSiege.RegisterMinMembers
+* CastleSiege.RegisterSignEnabled
 
 # ChaosCastle
-ChaosCastle.Enabled
-ChaosCastle.SurvivalMaxPerPC
-ChaosCastle.SurvivalOfTheFittestEnabled
+* ChaosCastle.Enabled
+* ChaosCastle.SurvivalMaxPerPC
+* ChaosCastle.SurvivalOfTheFittestEnabled
 
 # Character
 Character.AGAutorecuperationCount
