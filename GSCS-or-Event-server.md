@@ -6,7 +6,7 @@ INSERT INTO mu_online_login.world_server VALUES ('your_new_server_id', 'world');
 ```
 2. You need to add row in server list:
 ```sql
-INSERT INTO `mu_online_login`.`server_list` VALUES
+INSERT INTO mu_online_login.server_list VALUES
 ('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display_in_client_?', 0, 'default_world_of_this_server', 'x', 'y', 'server_type');
 ```
 3. For dummies:\
