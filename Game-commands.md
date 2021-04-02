@@ -158,6 +158,18 @@ WHERE `char_id` = 'your_character_id';
 </p>
 </details>
 <details>
+<summary>Stat</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| add | .stat add &lt;name> #stat_id #value | |
+| set | .stat set &lt;name> #stat_id #value | |
+| remove | .stat remove &lt;name> #stat_id #value | |
+
+</p>
+</details>
+<details>
 <summary>ArkaWar</summary>
 <p>
 
