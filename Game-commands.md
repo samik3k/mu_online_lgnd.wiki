@@ -262,4 +262,3 @@ WHERE `char_id` = 'your_character_id';
 
 </p>
 </details>
-<details>
