@@ -2,7 +2,7 @@
 <summary>Account</summary>
 <p>
 
-# Account.ConnectCheckResetOnAction
+* Account.ConnectCheckResetOnAction
 * Account.ConnectCheckTime
 * Account.ConnectCheckTime
 * Account.ConnectCheckTime
