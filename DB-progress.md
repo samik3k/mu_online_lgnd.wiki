@@ -1,4 +1,4 @@
-Current DB progress:\
+Current progress:\
 https://docs.google.com/spreadsheets/d/1M3dhlYg-f5cZWYGFo2E3Objt554LIjvSAr9MFj2rXE4/edit#gid=0
 
 ## List
