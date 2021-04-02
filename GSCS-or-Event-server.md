@@ -20,3 +20,4 @@ So just copy GameServer.exe to GameServer_CastleSiege.exe
 > SERVER_TYPE_CASTLE_SIEGE = 1,\
 > SERVER_TYPE_EVENT = 2,\
 > SERVER_TYPE_ARKA_WAR = 3
+4. Optional you can change ConsoleTitle
