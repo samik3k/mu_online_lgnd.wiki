@@ -19,7 +19,7 @@ Current game version and serial in db:\
 `static const char ClientSerial[17] = "jw45af7xf4wxj198";`\
 Dont change for now, it's pointless coz server unplayble.
 
-Gameserver part stored in games.settings:
+Gameserver part stored in `mu_online_game.settings`:
 ```sql
 INSERT INTO mu_online_game.settings VALUES
 (0, 'GameServer.Serial', 'jw45af7xf4wxj198'),
