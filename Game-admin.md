@@ -103,3 +103,13 @@ WHERE `char_id` = 'your_character_id';
 
 </p>
 </details>
+<details>
+<summary>Misc</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| kill| .misc kill &lt;name> | |
+
+</p>
+</details>
