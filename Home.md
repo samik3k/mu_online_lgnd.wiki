@@ -15,6 +15,7 @@ Mu Legend (and working server on this emulator) https://www.mulgd.com
 Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 
 # Index
+* [Repo structure](https://github.com/samik3k/mu_online_lgnd/wiki/Repo-structure)
 * [Compilation](https://github.com/samik3k/mu_online_lgnd/wiki/Compilation)
 * [DB](https://github.com/samik3k/mu_online_lgnd/wiki/DB)
 * [Server config](https://github.com/samik3k/mu_online_lgnd/wiki/Server-config)
