@@ -6,6 +6,7 @@ So you need to add to 2 tables data:
 `insert into mu_online_login.server_list values`\
 `('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display_in_client_?', 0, 'default_world_of_this_server', 'x', 'y', 'server_type');`
 3. For dummies:\
+_ip_ localhost ip '127.0.0.1'\
 _display_in_client_?_ is 0 or 1\
 _default_world_of_this_server_ no need to set mostly, coz you always will be going to specified world\
 _x_ and _y_ simply 75\
