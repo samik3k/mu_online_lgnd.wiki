@@ -97,7 +97,7 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| CashShop.BannerDir | '' | |
+| CashShop.BannerDir | '000.2015.002' | |
 | CashShop.BannerDirTest | '' | |
 | CashShop.BannerIp | '' | |
 | CashShop.BannerMonth | 0 | |
@@ -107,15 +107,15 @@
 | CashShop.DiscountDate | 0 | |
 | CashShop.DiscountGP | 0 | |
 | CashShop.DiscountWC | 0 | |
-| CashShop.Enabled | 0 | |
+| CashShop.Enabled | 1 | |
 | CashShop.GiftUpdateTime | 0 | |
-| CashShop.ItemDir | '' | |
+| CashShop.ItemDir | '000.2020.001' | |
 | CashShop.ItemDirTest | '' | |
 | CashShop.ItemIp | '' | |
 | CashShop.ItemListMonth | 0 | |
 | CashShop.ItemListNumber | 0 | |
 | CashShop.ItemListYear | 0 | |
-| CashShop.SafeZone | 0 | |
+| CashShop.SafeZone | 1 | |
 | CashShop.UseJoin | 0 | |
 
 </p>
@@ -127,6 +127,14 @@
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
 | CastleDeep.Enabled | 0 | |
+</p>
+</details>
+<details>
+<summary>CastleSiege</summary>
+<p>
+
+| Key | Default value | Desciprtion |
+| --- | --- | --- |
 | CastleSiege.CrownTime | 0 | |
 | CastleSiege.Enabled | 0 | |
 | CastleSiege.LordMixMax | 0 | |
