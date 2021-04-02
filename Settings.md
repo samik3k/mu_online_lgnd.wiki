@@ -166,7 +166,7 @@
 | Character.AutoSaveOfflineTime | 0 | |
 | Character.AutosaveTime | 0 | |
 | Character.DieExperienceDecrease | 0 | |
-| Character.DieZenDecrease | 100 | |
+| Character.DieZenDecrease | 0 | |
 | Character.DKDamageModPVE | 100 | |
 | Character.DKDamageModPVP | 100 | |
 | Character.DLDamageModPVE | 100 | |
