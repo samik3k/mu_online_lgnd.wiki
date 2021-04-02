@@ -16,7 +16,7 @@ So just copy GameServer.exe to GameServer_CastleSiege.exe
 
 # Step 3: .config
 1. Just copy gameserver.conf to gameserver_castlesiege.conf
-2. Change GameServer.Code = your_new_server_id.
+2. Change GameServer.Code = your_new_server_id
 3. Change GameServer.ServerType = server_type
 > SERVER_TYPE_NORMAL = 0,\
 > SERVER_TYPE_CASTLE_SIEGE = 1,\
