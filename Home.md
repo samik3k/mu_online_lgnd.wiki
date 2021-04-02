@@ -25,6 +25,7 @@ Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 * [Debug server](https://github.com/samik3k/mu_online_lgnd/wiki/Debug-server)
 * [DB errors](https://github.com/samik3k/mu_online_lgnd/wiki/DB-errors)
 * [Packets](https://github.com/samik3k/mu_online_lgnd/wiki/Packets)
+* [How to add second server like GSCS orEvent](https://github.com/samik3k/mu_online_lgnd/wiki/How-to-add-second-server-like-GSCS-or-Event)
 
 # Game DB info
 * https://www.guiamuonline.com/
