@@ -4,7 +4,7 @@ Dont change 127.0.0.1 in server configs, if only you have separate VPS or any ot
 Need for connect gs to other servers.
 
 # Server settings
-So all settings stored in game.settings.\
+So all settings stored in `mu_online_game.settings`.\
 ServerId = -1 is default servers config.\
 So if you need to add new setting to serverId = 2 just add new row in table:
 ```sql
