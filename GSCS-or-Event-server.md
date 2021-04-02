@@ -50,6 +50,6 @@ respawn_time_min, respawn_time_max, respawn_id, move_distance, npc_function, ite
 # Step 6: server settings
 To copy all settings from some server:
 ```
-insert into mu_online_game.settings\
+insert into mu_online_game.settings
 select `your_new_server_id`, `key`, `value` from mu_online_game.settings where server = 'server_id'
 ```
