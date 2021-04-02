@@ -87,8 +87,8 @@ WHERE `char_id` = 'your_character_id';
 
 | Command | Usage | Description |
 | --- | --- | --- |
-| guild | .talk guild <guild> | |
-| alliance | .talk alliance <guild> | |
+| guild | .talk guild &lt;guild> | |
+| alliance | .talk alliance &lt;guild> | |
 
 </p>
 </details>
