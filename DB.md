@@ -4,7 +4,7 @@ Our DB dont have foreign keys for now and some primary keys are wrong.\
 [My current DB](https://github.com/samik3k/mu_online_lgnd/tree/main/Database)\
 Periodically i update dump when something work and maybe tested.
 
-I dont use latest mesosa commit from https://github.com/DimensionGamers/Lgd-Server
+I dont use latest [@mesosa](https://github.com/DimensionGamers) commit from https://github.com/DimensionGamers/Lgd-Server
 
 # Different table variants
 So if you want to test my DB with latest original commit, you just need to drop tables\
