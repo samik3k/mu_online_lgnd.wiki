@@ -126,18 +126,18 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| CastleDeep.Enabled | | |
-| CastleSiege.CrownTime | | |
-| CastleSiege.Enabled | | |
-| CastleSiege.LordMixMax | | |
-| CastleSiege.MachineEnabled | | |
-| CastleSiege.ParticipantRewardMinutes | | |
-| CastleSiege.ReduceDamageDifSide | | |
-| CastleSiege.ReduceDamageSameSide | | |
-| CastleSiege.RegisterEnabled | | |
-| CastleSiege.RegisterMinLevel | | |
-| CastleSiege.RegisterMinMembers | | |
-| CastleSiege.RegisterSignEnabled | | |
+| CastleDeep.Enabled | 0 | |
+| CastleSiege.CrownTime | 0 | |
+| CastleSiege.Enabled | 0 | |
+| CastleSiege.LordMixMax | 0 | |
+| CastleSiege.MachineEnabled | 0 | |
+| CastleSiege.ParticipantRewardMinutes | 0 | |
+| CastleSiege.ReduceDamageDifSide | 0 | |
+| CastleSiege.ReduceDamageSameSide | 0 | |
+| CastleSiege.RegisterEnabled | 0 | |
+| CastleSiege.RegisterMinLevel | 0 | |
+| CastleSiege.RegisterMinMembers | 0 | |
+| CastleSiege.RegisterSignEnabled | 0 | |
 
 </p>
 </details>
@@ -147,9 +147,9 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| ChaosCastle.Enabled | | |
-| ChaosCastle.SurvivalMaxPerPC | | |
-| ChaosCastle.SurvivalOfTheFittestEnabled | | |
+| ChaosCastle.Enabled | 0 | |
+| ChaosCastle.SurvivalMaxPerPC | 0 | |
+| ChaosCastle.SurvivalOfTheFittestEnabled | 0 | |
 
 </p>
 </details>
@@ -159,13 +159,13 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Character.AGAutorecuperationCount | | |
-| Character.AGAutorecuperationCountRest | | |
-| Character.AGAutorecuperationEnabled | | |
-| Character.AGAutorecuperationMaxLevel | | |
-| Character.AutoSaveOfflineTime | | |
-| Character.AutosaveTime | | |
-| Character.DieExperienceDecrease | | |
+| Character.AGAutorecuperationCount | 0 | |
+| Character.AGAutorecuperationCountRest | 0 | |
+| Character.AGAutorecuperationEnabled | 0 | |
+| Character.AGAutorecuperationMaxLevel | 0 | |
+| Character.AutoSaveOfflineTime | 0 | |
+| Character.AutosaveTime | 0 | |
+| Character.DieExperienceDecrease | 0 | |
 | Character.DieZenDecrease | 100 | |
 | Character.DKDamageModPVE | 100 | |
 | Character.DKDamageModPVP | 100 | |
@@ -179,12 +179,12 @@
 | Character.GCDamageModPVP | 100 | |
 | Character.GLDamageModPVE | 100 | |
 | Character.GLDamageModPVP | 100 | |
-| Character.HeroCount | | |
-| Character.HeroTime | | |
-| Character.HPAutorecuperationCount | | |
-| Character.HPAutorecuperationCountRest | | |
-| Character.HPAutorecuperationEnabled | | |
-| Character.HPAutorecuperationMaxLevel | | |
+| Character.HeroCount | 0 | |
+| Character.HeroTime | 0 | |
+| Character.HPAutorecuperationCount | 0 | |
+| Character.HPAutorecuperationCountRest | 0 | |
+| Character.HPAutorecuperationEnabled | 0 | |
+| Character.HPAutorecuperationMaxLevel | 0 | |
 | Character.MaxAgility | 32000 | |
 | Character.MaxAttackSpeedDK | 288 | |
 | Character.MaxAttackSpeedDL | 450 | |
@@ -200,68 +200,68 @@
 | Character.MaxEnergy | 32000 | |
 | Character.MaxExpandedInventory | 2 | |
 | Character.MaxLeadership | 32000 | |
-| Character.MaxLevelMajestic | | |
-| Character.MaxLevelMaster | | |
-| Character.MaxLevelNormal | | |
+| Character.MaxLevelMajestic | 0 | |
+| Character.MaxLevelMaster | 0 | |
+| Character.MaxLevelNormal | 0 | |
 | Character.MaxStrength | 32000 | |
 | Character.MaxVitality | 32000 | |
 | Character.MaxZen | 9999999999 | |
 | Character.MGDamageModPVE | 100 | |
 | Character.MGDamageModPVP | 100 | |
-| Character.MinMonsterLevelMajestic | | |
-| Character.MinMonsterLevelMaster | | |
-| Character.MPAutorecuperationCount | | |
-| Character.MPAutorecuperationCountRest | | |
-| Character.MPAutorecuperationEnabled | | |
-| Character.MPAutorecuperationMaxLevel | | |
-| Character.MultiAttackFireScream | | |
-| Character.MultiAttackPenetration | | |
-| Character.MurderCount | | |
-| Character.MurderLimitCount | | |
-| Character.MurderTime | | |
-| Character.OfflineAttack | | |
-| Character.OfflineAttackBuffItem | | |
-| Character.OfflineAttackCount | | |
-| Character.OfflineAttackDetailAutoloot | | |
-| Character.OfflineAttackFlag | | |
-| Character.OfflineAttackGoblinPointsGain | | |
-| Character.OfflineAttackIPCount | | |
-| Character.OfflineAttackMaxLevel | | |
-| Character.OfflineAttackMinLevel | | |
-| Character.OfflineAttackMonsterAICheck | | |
-| Character.OfflineAttackOnDisconnect | | |
-| Character.OfflineAttackTime | | |
-| Character.OfflineAttackZenLoot | | |
-| Character.OfflineCloseWhenWrongLevel | | |
-| Character.OfflineDieDisconnectTime | | |
-| Character.OfflineDisconnectTime | | |
-| Character.OfflineMove | | |
-| Character.OfflineSkillTime | | |
-| Character.PKItemDrop | | |
-| Character.PKItemDrop380 | | |
-| Character.PKItemDropAncient | | |
-| Character.PKItemDropExcellent | | |
-| Character.PKItemDropHarmony | | |
-| Character.PKItemDropItemMaxLevel | | |
-| Character.PKItemDropMinLevel | | |
-| Character.PKWarpCostIncrease | | |
-| Character.PVPEnabled | | |
-| Character.PVPMinLevel | | |
-| Character.RepairButton.Enabled | | |
-| Character.RepairButton.MinLevel | | |
+| Character.MinMonsterLevelMajestic | 0 | |
+| Character.MinMonsterLevelMaster | 0 | |
+| Character.MPAutorecuperationCount | 0 | |
+| Character.MPAutorecuperationCountRest | 0 | |
+| Character.MPAutorecuperationEnabled | 0 | |
+| Character.MPAutorecuperationMaxLevel | 0 | |
+| Character.MultiAttackFireScream | 0 | |
+| Character.MultiAttackPenetration | 0 | |
+| Character.MurderCount | 0 | |
+| Character.MurderLimitCount | 0 | |
+| Character.MurderTime | 0 | |
+| Character.OfflineAttack | 0 | |
+| Character.OfflineAttackBuffItem | 0 | |
+| Character.OfflineAttackCount | 0 | |
+| Character.OfflineAttackDetailAutoloot | 0 | |
+| Character.OfflineAttackFlag | 0 | |
+| Character.OfflineAttackGoblinPointsGain | 0 | |
+| Character.OfflineAttackIPCount | 0 | |
+| Character.OfflineAttackMaxLevel | 0 | |
+| Character.OfflineAttackMinLevel | 0 | |
+| Character.OfflineAttackMonsterAICheck | 0 | |
+| Character.OfflineAttackOnDisconnect | 0 | |
+| Character.OfflineAttackTime | 0 | |
+| Character.OfflineAttackZenLoot | 0 | |
+| Character.OfflineCloseWhenWrongLevel | 0 | |
+| Character.OfflineDieDisconnectTime | 0 | |
+| Character.OfflineDisconnectTime | 0 | |
+| Character.OfflineMove | 0 | |
+| Character.OfflineSkillTime | 0 | |
+| Character.PKItemDrop | 0 | |
+| Character.PKItemDrop380 | 0 | |
+| Character.PKItemDropAncient | 0 | |
+| Character.PKItemDropExcellent | 0 | |
+| Character.PKItemDropHarmony | 0 | |
+| Character.PKItemDropItemMaxLevel | 0 | |
+| Character.PKItemDropMinLevel | 0 | |
+| Character.PKWarpCostIncrease | 0 | |
+| Character.PVPEnabled | 0 | |
+| Character.PVPMinLevel | 0 | |
+| Character.RepairButton.Enabled | 0 | |
+| Character.RepairButton.MinLevel | 0 | |
 | Character.RFDamageModPVE | 100 | |
 | Character.RFDamageModPVP | 100 | |
 | Character.RWDamageModPVE | 100 | |
 | Character.RWDamageModPVP | 100 | |
-| Character.SD.AttackSuccessRate | | |
-| Character.SD.ComboMissInit | | |
-| Character.SD.DamageToShield | | |
-| Character.SDAutorecuperationCount | | |
-| Character.SDAutorecuperationCountRest | | |
-| Character.SDAutorecuperationEnabled | | |
-| Character.SDAutorecuperationMaxLevel | | |
-| Character.SelfDefenseEnabled | | |
-| Character.SelfDefenseTime | | |
+| Character.SD.AttackSuccessRate | 0 | |
+| Character.SD.ComboMissInit | 0 | |
+| Character.SD.DamageToShield | 0 | |
+| Character.SDAutorecuperationCount | 0 | |
+| Character.SDAutorecuperationCountRest | 0 | |
+| Character.SDAutorecuperationEnabled | 0 | |
+| Character.SDAutorecuperationMaxLevel | 0 | |
+| Character.SelfDefenseEnabled | 0 | |
+| Character.SelfDefenseTime | 0 | |
 | Character.SLDamageModPVE | 100 | |
 | Character.SLDamageModPVP | 100 | |
 | Character.SMDamageModPVE | 100 | |
@@ -275,11 +275,11 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| CheatScan.Ban | | |
-| CheatScan.Count | | |
-| CheatScan.Enabled | | |
-| CheatScan.Kick | | |
-| CheatScan.Time | | |
+| CheatScan.Ban | 0 | |
+| CheatScan.Count | 0 | |
+| CheatScan.Enabled | 0 | |
+| CheatScan.Kick | 0 | |
+| CheatScan.Time | 0 | |
 
 </p>
 </details>
@@ -289,12 +289,12 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| ComboCheck.Count | | |
-| ComboCheck.DatabaseLog | | |
-| ComboCheck.Enabled | | |
-| ComboCheck.Kick | | |
-| ComboCheck.Stop | | |
-| ComboCheck.TimeDiff | | |
+| ComboCheck.Count | 0 | |
+| ComboCheck.DatabaseLog | 0 | |
+| ComboCheck.Enabled | 0 | |
+| ComboCheck.Kick | 0 | |
+| ComboCheck.Stop | 0 | |
+| ComboCheck.TimeDiff | 0 | |
 
 </p>
 </details>
@@ -304,21 +304,21 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Command.AddStat.Cost | | |
-| Command.AddStat.Enabled | | |
-| Command.AddStat.MinLevel | | |
-| Command.Gold.Enabled | | |
-| Command.Gold.MaxDays | | |
-| Command.Gold.Price | | |
-| Command.Master | | |
-| Command.Post.Cost | | |
-| Command.Post.Delay | | |
-| Command.Post.Enabled | | |
-| Command.Post.Head | | |
-| Command.Post.MinLevel | | |
-| Command.Post.Type | | |
-| Command.Refresh.Enabled | | |
-| Command.Refresh.Time | | |
+| Command.AddStat.Cost | 0 | |
+| Command.AddStat.Enabled | 0 | |
+| Command.AddStat.MinLevel | 0 | |
+| Command.Gold.Enabled | 0 | |
+| Command.Gold.MaxDays | 0 | |
+| Command.Gold.Price | 0 | |
+| Command.Master | 0 | |
+| Command.Post.Cost | 0 | |
+| Command.Post.Delay | 0 | |
+| Command.Post.Enabled | 0 | |
+| Command.Post.Head | $name: [POST][$server]: $message | |
+| Command.Post.MinLevel | 0 | |
+| Command.Post.Type | 0 | |
+| Command.Refresh.Enabled | 0 | |
+| Command.Refresh.Time | 0 | |
 
 </p>
 </details>
@@ -328,40 +328,40 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Common.FenrirRepairRate | | |
-| Common.ItemDrop.ExeMaxOption | | |
-| Common.ItemDrop.ExeMinOption | | |
-| Common.ItemDrop.LuckRateExe | | |
-| Common.ItemDrop.LuckRateNormal | | |
-| Common.ItemDrop.RateExe | | |
-| Common.ItemDrop.RateNormal | | |
-| Common.ItemDrop.SkillRateNormal | | |
-| Common.ItemDrop.Socket1RateExe | | |
-| Common.ItemDrop.Socket1RateNormal | | |
-| Common.ItemDrop.Socket2RateExe | | |
-| Common.ItemDrop.Socket2RateNormal | | |
-| Common.ItemDrop.Socket3RateExe | | |
-| Common.ItemDrop.Socket3RateNormal | | |
-| Common.ItemDrop.Socket4RateExe | | |
-| Common.ItemDrop.Socket4RateNormal | | |
-| Common.ItemDrop.Socket5RateExe | | |
-| Common.ItemDrop.Socket5RateNormal | | |
-| Common.ItemDurationTime | | |
-| Common.JewelOfLife.Enabled | | |
-| Common.JewelOfLife.Max | | |
-| Common.JewelOfLife.MaxRate | | |
-| Common.JewelOfLife.RateAncient | | |
-| Common.JewelOfLife.RateExe | | |
-| Common.JewelOfLife.RateNormal | | |
-| Common.JewelOfLife.RateSocket | | |
-| Common.JewelOfLife.Reset | | |
-| Common.JewelOfLife.ResetRate | | |
-| Common.JewelOfLife.ResetWarning | | |
-| Common.JewelOfSoul.Enabled | | |
-| Common.JewelOfSoul.Rate | | |
-| Common.JewelOfSoul.RateLuck | | |
-| Common.LootingTime | | |
-| Common.PersonalMerchantShop | | |
+| Common.FenrirRepairRate | 0 | |
+| Common.ItemDrop.ExeMaxOption | 2 | |
+| Common.ItemDrop.ExeMinOption | 1 | |
+| Common.ItemDrop.LuckRateExe | 0 | |
+| Common.ItemDrop.LuckRateNormal | 0 | |
+| Common.ItemDrop.RateExe | 0 | |
+| Common.ItemDrop.RateNormal | 0 | |
+| Common.ItemDrop.SkillRateNormal | 0 | |
+| Common.ItemDrop.Socket1RateExe | 0 | |
+| Common.ItemDrop.Socket1RateNormal | 0 | |
+| Common.ItemDrop.Socket2RateExe | 0 | |
+| Common.ItemDrop.Socket2RateNormal | 0 | |
+| Common.ItemDrop.Socket3RateExe | 0 | |
+| Common.ItemDrop.Socket3RateNormal | 0 | |
+| Common.ItemDrop.Socket4RateExe | 0 | |
+| Common.ItemDrop.Socket4RateNormal | 0 | |
+| Common.ItemDrop.Socket5RateExe | 0 | |
+| Common.ItemDrop.Socket5RateNormal | 0 | |
+| Common.ItemDurationTime | 0 | |
+| Common.JewelOfLife.Enabled | 0 | |
+| Common.JewelOfLife.Max | 0 | |
+| Common.JewelOfLife.MaxRate | 0 | |
+| Common.JewelOfLife.RateAncient | 0 | |
+| Common.JewelOfLife.RateExe | 0 | |
+| Common.JewelOfLife.RateNormal | 0 | |
+| Common.JewelOfLife.RateSocket | 0 | |
+| Common.JewelOfLife.Reset | 0 | |
+| Common.JewelOfLife.ResetRate | 0 | |
+| Common.JewelOfLife.ResetWarning | '' | |
+| Common.JewelOfSoul.Enabled | 0 | |
+| Common.JewelOfSoul.Rate | 0 | |
+| Common.JewelOfSoul.RateLuck | 0 | |
+| Common.LootingTime | 0 | |
+| Common.PersonalMerchantShop | '' | |
 
 </p>
 </details>
@@ -371,21 +371,21 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Crywolf.AIChange.Time | | |
-| Crywolf.Altar.ContractValidationTime | | |
-| Crywolf.Altar.ContractWaitTime | | |
-| Crywolf.Altar.MaxContract | | |
-| Crywolf.Altar.MinLevel | | |
-| Crywolf.Altar.Score | | |
-| Crywolf.Balgass.StartTime | | |
-| Crywolf.Benefit.Apply | | |
-| Crywolf.Benefit.KundunRefill | | |
-| Crywolf.Benefit.MonsterHp | | |
-| Crywolf.Benefit.PlusRate | | |
-| Crywolf.Enabled | | |
-| Crywolf.Penalty.Apply | | |
-| Crywolf.Penalty.DropGem | | |
-| Crywolf.Penalty.ExpGain | | |
+| Crywolf.AIChange.Time | 0 | |
+| Crywolf.Altar.ContractValidationTime | 0 | |
+| Crywolf.Altar.ContractWaitTime | 0 | |
+| Crywolf.Altar.MaxContract | 0 | |
+| Crywolf.Altar.MinLevel | 0 | |
+| Crywolf.Altar.Score | 0 | |
+| Crywolf.Balgass.StartTime | 0 | |
+| Crywolf.Benefit.Apply | 0 | |
+| Crywolf.Benefit.KundunRefill | 0 | |
+| Crywolf.Benefit.MonsterHp | 0 | |
+| Crywolf.Benefit.PlusRate | 0 | |
+| Crywolf.Enabled | 0 | |
+| Crywolf.Penalty.Apply | 0 | |
+| Crywolf.Penalty.DropGem | 0 | |
+| Crywolf.Penalty.ExpGain | 0 | |
 
 </p>
 </details>
@@ -395,9 +395,9 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| CustomBoss.SummonCount | | |
-| CustomBoss.SummonDespawnTime | | |
-| CustomBoss.SummonTime | | |
+| CustomBoss.SummonCount | 0 | |
+| CustomBoss.SummonDespawnTime | 0 | |
+| CustomBoss.SummonTime | 0 | |
 
 </p>
 </details>
@@ -407,7 +407,7 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| DevilSquare.Enabled | | |
+| DevilSquare.Enabled | 0 | |
 
 </p>
 </details>
@@ -417,10 +417,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Doppelganger.Enabled | | |
-| Doppelganger.MonsterSpeed | | |
-| Doppelganger.PKCheck | | |
-| Doppelganger.PKLevelMax | | |
+| Doppelganger.Enabled | 0 | |
+| Doppelganger.MonsterSpeed | 0 | |
+| Doppelganger.PKCheck | 0 | |
+| Doppelganger.PKLevelMax | 0 | |
 
 </p>
 </details>
@@ -430,19 +430,19 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Duel.BuffDisabled | | |
-| Duel.Classic | | |
-| Duel.Damage | | |
-| Duel.Duration | | |
-| Duel.Enabled | | |
-| Duel.MaxWaitInterval | | |
-| Duel.MinLevel | | |
-| Duel.MuunDisabled | | |
-| Duel.PentagramDisabled | | |
-| Duel.RequiredZen | | |
-| Duel.RoundStandby | | |
-| Duel.StandByTime | | |
-| Duel.TestLevel | | |
+| Duel.BuffDisabled | 0 | |
+| Duel.Classic | 0 | |
+| Duel.Damage | 0 | |
+| Duel.Duration | 0 | |
+| Duel.Enabled | 0 | |
+| Duel.MaxWaitInterval | 0 | |
+| Duel.MinLevel | 0 | |
+| Duel.MuunDisabled | 0 | |
+| Duel.PentagramDisabled | 0 | |
+| Duel.RequiredZen | 0 | |
+| Duel.RoundStandby | 0 | |
+| Duel.StandByTime | 0 | |
+| Duel.TestLevel | 0 | |
 
 </p>
 </details>
@@ -452,16 +452,16 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Dungeon.Duration | | |
-| Dungeon.Enabled | | |
-| Dungeon.EndGate | | |
-| Dungeon.GAP | | |
-| Dungeon.MaxPerPC | | |
-| Dungeon.MinParty | | |
-| Dungeon.SilverChestMonster | | |
-| Dungeon.SimpleTrapDamage | | |
-| Dungeon.SimpleTrapTime | | |
-| Dungeon.WaitTime | | |
+| Dungeon.Duration | 0 | |
+| Dungeon.Enabled | 0 | |
+| Dungeon.EndGate | 0 | |
+| Dungeon.GAP | 0 | |
+| Dungeon.MaxPerPC | 0 | |
+| Dungeon.MinParty | 0 | |
+| Dungeon.SilverChestMonster | 0 | |
+| Dungeon.SimpleTrapDamage | 0 | |
+| Dungeon.SimpleTrapTime | 0 | |
+| Dungeon.WaitTime | 0 | |
 
 </p>
 </details>
@@ -471,8 +471,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| DungeonRace.Enabled | | |
-| DungeonRace.Reward | | |
+| DungeonRace.Enabled | 999 | |
+| DungeonRace.Reward | '' | |
 
 </p>
 </details>
@@ -482,9 +482,9 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Event.KillRankingEnabled | | |
-| Event.TimeRankingEnabled | | |
-| EventInventory.Enabled | | |
+| Event.KillRankingEnabled | 0 | |
+| Event.TimeRankingEnabled | 0 | |
+| EventInventory.Enabled | 0 | |
 
 </p>
 </details>
@@ -494,10 +494,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Evomon.Enabled | | |
-| Evomon.PartyReward | | |
-| Evomon.PartySpecialReward | | |
-| Evomon.Send | | |
+| Evomon.Enabled | 0 | |
+| Evomon.PartyReward | 0 | |
+| Evomon.PartySpecialReward | 0 | |
+| Evomon.Send | 0 | |
 
 </p>
 </details>
@@ -507,11 +507,11 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Friend.AddMinLevel | | |
-| Friend.Enabled | | |
-| Friend.MailCost | | |
-| Friend.MailEnabled | | |
-| Friend.MailUpdateInterval | | |
+| Friend.AddMinLevel | 0 | |
+| Friend.Enabled | 0 | |
+| Friend.MailCost | 0 | |
+| Friend.MailEnabled | 0 | |
+| Friend.MailUpdateInterval | 0 | |
 
 </p>
 </details>
@@ -521,156 +521,156 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| GameServer.Active | | |
-| GameServer.AdministratorAuthorization | | |
-| GameServer.AntiDupeBlock | | |
-| GameServer.AntiDupeBoxCheckTime | | |
-| GameServer.AntiDupeBoxEnabled | | |
-| GameServer.AntiDupeBoxRemove | | |
-| GameServer.AntiDupeBoxServer | | |
-| GameServer.AntiDupeKick | | |
-| GameServer.AntiFloodCount | | |
-| GameServer.AntiFloodKick | | |
-| GameServer.AntiSpam.Count | | |
-| GameServer.AntiSpam.Enabled | | |
-| GameServer.AntiSpam.MuteTime | | |
-| GameServer.AntiSpam.Time | | |
-| GameServer.AttackDebuffFirstHit | | |
-| GameServer.AttackSafeCount | | |
-| GameServer.AttackSafeEnabled | | |
-| GameServer.AttackSafeKick | | |
-| GameServer.AttackSafeTime | | |
-| GameServer.AttackSpeedBan | | |
-| GameServer.AttackSpeedCheck | | |
-| GameServer.AttackSpeedCount | | |
-| GameServer.AttackSpeedKick | | |
-| GameServer.AttackSpeedRange | | |
-| GameServer.AttackSpeedSendTime | | |
-| GameServer.AttackStunCheck | | |
-| GameServer.AuthServerReconnectEnabled | | |
-| GameServer.AuthServerReconnectTime | | |
-| GameServer.AutoLoginEnabled | | |
-| GameServer.AutoLoginRandomTime | | |
-| GameServer.AutoLoginTime | | |
-| GameServer.BossStackCheck | | |
-| GameServer.ChannelChangeEnabled | | |
-| GameServer.ChaosMachineSafeItemMove | | |
-| GameServer.CharacterOnlineOnLogin | | |
-| GameServer.ConnectServerReconnectEnabled | | |
-| GameServer.ConnectServerReconnectTime | | |
-| GameServer.ConnectTimeKick | | |
-| GameServer.CriticalDamageRateLimit | | |
-| GameServer.DarkRavenAutorepair | | |
-| GameServer.DebuffStopCheck | | |
-| GameServer.Debug | | |
-| GameServer.DecreaseDamageRateLimit | | |
-| GameServer.DobleFrustrum | | |
-| GameServer.DupeCompleteBan | | |
-| GameServer.DuplicatedCharacterCheck | | |
-| GameServer.ElfSkillWeaponCheck | | |
-| GameServer.ElfSoldierMaxLevel | | |
-| GameServer.ElfSoldierRemoveOnDie | | |
-| GameServer.ElfSoldierUpdate | | |
-| GameServer.ExcellentDamageRateLimit | | |
-| GameServer.FereaBossHPRecoveryCount | | |
-| GameServer.FereaBossHPRecoveryTime | | |
-| GameServer.FullInventoryToGremoryCase | | |
-| GameServer.GateHandle | | |
-| GameServer.HackCheckBan | | |
-| GameServer.HackCheckCount | | |
-| GameServer.HackCheckEnabled | | |
-| GameServer.HackCheckFrameCount | | |
-| GameServer.HackCheckFullBan | | |
-| GameServer.HackCheckKick | | |
-| GameServer.HackCheckLoopTime | | |
-| GameServer.HackCheckResetTime | | |
-| GameServer.HackCheckTime | | |
-| GameServer.HostilCancelCommand | | |
-| GameServer.IgnoreDefenseRateLimit | | |
-| GameServer.InactiveTime | | |
-| GameServer.InventoryMountTime | | |
-| GameServer.ItemBuffCheck | | |
-| GameServer.ItemBuyLogDB | | |
-| GameServer.ItemDropLogDB | | |
-| GameServer.ItemLootLogDB | | |
-| GameServer.ItemSellLogDB | | |
-| GameServer.ItemSplitEnabled | | |
-| GameServer.JoinItemsWithExpireTime | | |
-| GameServer.LogDB.PersonalStore | | |
-| GameServer.LogDB.Trade | | |
-| GameServer.LoginDiskSerialMacCheck | | |
-| GameServer.LogRecvPacket | | |
-| GameServer.LogSendPacket | | |
-| GameServer.LuckyItemMixCheck | | |
-| GameServer.MajesticExperienceRate | | |
-| GameServer.MajesticZenRate | | |
-| GameServer.MasterExperienceRate | | |
-| GameServer.MasterZenRate | | |
-| GameServer.MaxMonsters | | |
-| GameServer.MaxPlayers | | |
-| GameServer.MaxSocketWear | | |
-| GameServer.MonsterAttackWallCheck | | |
-| GameServer.MonsterStopAction | | |
-| GameServer.MonsterTeleportOutOfRange | | |
-| GameServer.MonsterViewportControl | | |
-| GameServer.MultiAttackSkillCheck | | |
-| GameServer.NormalExperienceRate | | |
-| GameServer.NormalMonsterMovement | | |
-| GameServer.NormalZenRate | | |
-| GameServer.PentagramErrtelFix | | |
-| GameServer.PersonalStoreLockSamePC | | |
-| GameServer.PetComboExperience | | |
-| GameServer.PKBossServer | | |
-| GameServer.PKBossTime | | |
-| GameServer.PostManager.Count | | |
-| GameServer.PostManager.Enabled | | |
-| GameServer.PostManagerMAC.Count | | |
-| GameServer.PostManagerMAC.Enabled | | |
-| GameServer.RecvPacketQueueKick | | |
-| GameServer.RecvPacketQueueMax | | |
-| GameServer.ReflectDamageRateLimit | | |
-| GameServer.ReflectFix | | |
-| GameServer.ReservedMonsters | | |
-| GameServer.ReservedPlayers | | |
-| GameServer.SecurityCode | | |
-| GameServer.Serial | | |
-| GameServer.ServerLinkServerReconnectEnabled | | |
-| GameServer.ServerLinkServerReconnectTime | | |
-| GameServer.ServerWarpTransactionCheck1 | | |
-| GameServer.ServerWarpTransactionCheck2 | | |
-| GameServer.ServerWarpTransactionCheck3 | | |
-| GameServer.SessionTimeout | | |
-| GameServer.ShieldDefenseRateLimit | | |
-| GameServer.ShutdownCheck | | |
-| GameServer.SkillBlessStrenghtenerFix | | |
-| GameServer.SkillCheckEnabled | | |
-| GameServer.SpawnMonsterTime | | |
-| GameServer.StackExpirableItemsOnLoot | | |
-| GameServer.TempDualWeaponDmg1 | | |
-| GameServer.TempDualWeaponDmg2 | | |
-| GameServer.TestEnabled | | |
-| GameServer.TestKey | | |
-| GameServer.TestKickTime | | |
-| GameServer.TimeCheck | | |
-| GameServer.TimeCheckLevelMax | | |
-| GameServer.TimeCheckLevelMin | | |
-| GameServer.TimeCheckTime | | |
-| GameServer.TradeInterfaceCancelBan | | |
-| GameServer.TransactionRollbackCurrency | | |
-| GameServer.Version | | |
-| GameServer.ViewportFrustrum | | |
-| GameServer.WalkSpeedBan | | |
-| GameServer.WalkSpeedCount | | |
-| GameServer.WalkSpeedDistance | | |
-| GameServer.WalkSpeedFix | | |
-| GameServer.WalkSpeedKick | | |
-| GameServer.WelcomeMessage | | |
-| GameServer.WelcomeNotice | | |
-| GameServer.WhisperLog | | |
-| GameServer.WrongDecryptCount | | |
-| GameServer.WrongDecryptTime | | |
-| GameServer.WrongSerialCount | | |
-| GameServer.WrongSerialTime | | |
+| GameServer.Active | 0 | |
+| GameServer.AdministratorAuthorization | 0 | |
+| GameServer.AntiDupeBlock | 0 | |
+| GameServer.AntiDupeBoxCheckTime | 0 | |
+| GameServer.AntiDupeBoxEnabled | 0 | |
+| GameServer.AntiDupeBoxRemove | 0 | |
+| GameServer.AntiDupeBoxServer | 9999 | |
+| GameServer.AntiDupeKick | 0 | |
+| GameServer.AntiFloodCount | 0 | |
+| GameServer.AntiFloodKick | 0 | |
+| GameServer.AntiSpam.Count | 0 | |
+| GameServer.AntiSpam.Enabled | 0 | |
+| GameServer.AntiSpam.MuteTime | 0 | |
+| GameServer.AntiSpam.Time | 0 | |
+| GameServer.AttackDebuffFirstHit | 0 | |
+| GameServer.AttackSafeCount | 0 | |
+| GameServer.AttackSafeEnabled | 0 | |
+| GameServer.AttackSafeKick | 0 | |
+| GameServer.AttackSafeTime | 0 | |
+| GameServer.AttackSpeedBan | 0 | |
+| GameServer.AttackSpeedCheck | 0 | |
+| GameServer.AttackSpeedCount | 0 | |
+| GameServer.AttackSpeedKick | 0 | |
+| GameServer.AttackSpeedRange | 0 | |
+| GameServer.AttackSpeedSendTime | 0 | |
+| GameServer.AttackStunCheck | 0 | |
+| GameServer.AuthServerReconnectEnabled | 0 | |
+| GameServer.AuthServerReconnectTime | 0 | |
+| GameServer.AutoLoginEnabled | 0 | |
+| GameServer.AutoLoginRandomTime | 0 | |
+| GameServer.AutoLoginTime | 0 | |
+| GameServer.BossStackCheck | 0 | |
+| GameServer.ChannelChangeEnabled | 0 | |
+| GameServer.ChaosMachineSafeItemMove | 0 | |
+| GameServer.CharacterOnlineOnLogin | 0 | |
+| GameServer.ConnectServerReconnectEnabled | 0 | |
+| GameServer.ConnectServerReconnectTime | 0 | |
+| GameServer.ConnectTimeKick | 0 | |
+| GameServer.CriticalDamageRateLimit | 0 | |
+| GameServer.DarkRavenAutorepair | 0 | |
+| GameServer.DebuffStopCheck | 0 | |
+| GameServer.Debug | 0 | |
+| GameServer.DecreaseDamageRateLimit | 0 | |
+| GameServer.DobleFrustrum | 0 | |
+| GameServer.DupeCompleteBan | 0 | |
+| GameServer.DuplicatedCharacterCheck | 0 | |
+| GameServer.ElfSkillWeaponCheck | 0 | |
+| GameServer.ElfSoldierMaxLevel | 0 | |
+| GameServer.ElfSoldierRemoveOnDie | 0 | |
+| GameServer.ElfSoldierUpdate | 0 | |
+| GameServer.ExcellentDamageRateLimit | 0 | |
+| GameServer.FereaBossHPRecoveryCount | 0 | |
+| GameServer.FereaBossHPRecoveryTime | 0 | |
+| GameServer.FullInventoryToGremoryCase | 0 | |
+| GameServer.GateHandle | 1 | |
+| GameServer.HackCheckBan | 0 | |
+| GameServer.HackCheckCount | 0 | |
+| GameServer.HackCheckEnabled | 0 | |
+| GameServer.HackCheckFrameCount | 0 | |
+| GameServer.HackCheckFullBan | 0 | |
+| GameServer.HackCheckKick | 0 | |
+| GameServer.HackCheckLoopTime | 0 | |
+| GameServer.HackCheckResetTime | 0 | |
+| GameServer.HackCheckTime | 0 | |
+| GameServer.HostilCancelCommand | 0 | |
+| GameServer.IgnoreDefenseRateLimit | 0 | |
+| GameServer.InactiveTime | 0 | |
+| GameServer.InventoryMountTime | 0 | |
+| GameServer.ItemBuffCheck | 0 | |
+| GameServer.ItemBuyLogDB | 0 | |
+| GameServer.ItemDropLogDB | 0 | |
+| GameServer.ItemLootLogDB | 0 | |
+| GameServer.ItemSellLogDB | 0 | |
+| GameServer.ItemSplitEnabled | 0 | |
+| GameServer.JoinItemsWithExpireTime | 0 | |
+| GameServer.LogDB.PersonalStore | 0 | |
+| GameServer.LogDB.Trade | 0 | |
+| GameServer.LoginDiskSerialMacCheck | 0 | |
+| GameServer.LogRecvPacket | 0 | |
+| GameServer.LogSendPacket | 0 | |
+| GameServer.LuckyItemMixCheck | 0 | |
+| GameServer.MajesticExperienceRate | 0 | |
+| GameServer.MajesticZenRate | 0 | |
+| GameServer.MasterExperienceRate | 0 | |
+| GameServer.MasterZenRate | 0 | |
+| GameServer.MaxMonsters | 999999 | |
+| GameServer.MaxPlayers | 1000 | |
+| GameServer.MaxSocketWear | 0 | |
+| GameServer.MonsterAttackWallCheck | 0 | |
+| GameServer.MonsterStopAction | 0 | |
+| GameServer.MonsterTeleportOutOfRange | 0 | |
+| GameServer.MonsterViewportControl | 0 | |
+| GameServer.MultiAttackSkillCheck | 0 | |
+| GameServer.NormalExperienceRate | 0 | |
+| GameServer.NormalMonsterMovement | 0 | |
+| GameServer.NormalZenRate | 0 | |
+| GameServer.PentagramErrtelFix | 0 | |
+| GameServer.PersonalStoreLockSamePC | 0 | |
+| GameServer.PetComboExperience | 0 | |
+| GameServer.PKBossServer | 9999 | |
+| GameServer.PKBossTime | 0 | |
+| GameServer.PostManager.Count | 0 | |
+| GameServer.PostManager.Enabled | 0 | |
+| GameServer.PostManagerMAC.Count | 0 | |
+| GameServer.PostManagerMAC.Enabled | 0 | |
+| GameServer.RecvPacketQueueKick | 0 | |
+| GameServer.RecvPacketQueueMax | 0 | |
+| GameServer.ReflectDamageRateLimit | 0 | |
+| GameServer.ReflectFix | 0 | |
+| GameServer.ReservedMonsters | 500 | |
+| GameServer.ReservedPlayers | 500 | |
+| GameServer.SecurityCode | 0 | |
+| GameServer.Serial | jw45af7xf4wxj198 | |
+| GameServer.ServerLinkServerReconnectEnabled | 0 | |
+| GameServer.ServerLinkServerReconnectTime | 0 | |
+| GameServer.ServerWarpTransactionCheck1 | 0 | |
+| GameServer.ServerWarpTransactionCheck2 | 0 | |
+| GameServer.ServerWarpTransactionCheck3 | 0 | |
+| GameServer.SessionTimeout | 0 | |
+| GameServer.ShieldDefenseRateLimit | 0 | |
+| GameServer.ShutdownCheck | 0 | |
+| GameServer.SkillBlessStrenghtenerFix | 0 | |
+| GameServer.SkillCheckEnabled | 1 | |
+| GameServer.SpawnMonsterTime | 0 | |
+| GameServer.StackExpirableItemsOnLoot | 0 | |
+| GameServer.TempDualWeaponDmg1 | 0 | |
+| GameServer.TempDualWeaponDmg2 | 0 | |
+| GameServer.TestEnabled | 0 | |
+| GameServer.TestKey | 0 | |
+| GameServer.TestKickTime | 0 | |
+| GameServer.TimeCheck | 0 | |
+| GameServer.TimeCheckLevelMax | 0 | |
+| GameServer.TimeCheckLevelMin | 0 | |
+| GameServer.TimeCheckTime | 0 | |
+| GameServer.TradeInterfaceCancelBan | 0 | |
+| GameServer.TransactionRollbackCurrency | 0 | |
+| GameServer.Version | 1.07.17 | |
+| GameServer.ViewportFrustrum | 0 | |
+| GameServer.WalkSpeedBan | 0 | |
+| GameServer.WalkSpeedCount | 0 | |
+| GameServer.WalkSpeedDistance | 0 | |
+| GameServer.WalkSpeedFix | 0 | |
+| GameServer.WalkSpeedKick | 0 | |
+| GameServer.WelcomeMessage | '' | |
+| GameServer.WelcomeNotice | 0 | |
+| GameServer.WhisperLog | 0 | |
+| GameServer.WrongDecryptCount | 0 | |
+| GameServer.WrongDecryptTime | 0 | |
+| GameServer.WrongSerialCount | 0 | |
+| GameServer.WrongSerialTime | 0 | |
 
 </p>
 </details>
@@ -680,11 +680,11 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Gen.ChangeFamilyTime | | |
-| Gen.JoinMinLevel | | |
-| Gen.Penalization | | |
-| Gen.PenalizationCount | | |
-| Gen.PenalizationTime | | |
+| Gen.ChangeFamilyTime | 0 | |
+| Gen.JoinMinLevel | 0 | |
+| Gen.Penalization | 0 | |
+| Gen.PenalizationCount | 0 | |
+| Gen.PenalizationTime | 0 | |
 
 </p>
 </details>
@@ -694,10 +694,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| GoblinPoint.Enabled | | |
-| GoblinPoint.KillTime | | |
-| GoblinPoint.RequiredTime | | |
-| GoblinPoint.RequiredTimeOffline | | |
+| GoblinPoint.Enabled | 0 | |
+| GoblinPoint.KillTime | 0 | |
+| GoblinPoint.RequiredTime | 0 | |
+| GoblinPoint.RequiredTimeOffline | 0 | |
 
 </p>
 </details>
@@ -707,37 +707,37 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Guild.Alliance.CastleSiegeCheck | | |
-| Guild.Alliance.Gens | | |
-| Guild.Alliance.Max | | |
-| Guild.Alliance.MinMembers | | |
-| Guild.BattleSoccer.Duration | | |
-| Guild.BattleSoccer.Enabled | | |
-| Guild.BattleSoccer.GoalPoints | | |
-| Guild.BattleSoccer.KillAssistantPoints | | |
-| Guild.BattleSoccer.KillBattlePoints | | |
-| Guild.BattleSoccer.KillMasterPoints | | |
-| Guild.BattleSoccer.KillPoints | | |
-| Guild.BattleSoccer.MaxScore | | |
-| Guild.CreateGens | | |
-| Guild.CreateMinLevel | | |
-| Guild.Delete | | |
-| Guild.Enabled | | |
-| Guild.Hostil.EventKill | | |
-| Guild.JoinGens | | |
-| Guild.MaxWaitInterval | | |
-| Guild.War.Enabled | | |
-| Guild.War.IntervalTime | | |
-| Guild.War.KillAssistantPoints | | |
-| Guild.War.KillBattlePoints | | |
-| Guild.War.KillMasterPoints | | |
-| Guild.War.KillPoints | | |
-| Guild.War.Max | | |
-| Guild.War.MaxPoints | | |
-| Guild.War.MaxWaitInterval | | |
-| GuildScore.ArkaWar | | |
-| GuildScore.CastleSiege | | |
-| GuildScore.CastleSiegeMembers | | |
+| Guild.Alliance.CastleSiegeCheck | 0 | |
+| Guild.Alliance.Gens | 0 | |
+| Guild.Alliance.Max | 0 | |
+| Guild.Alliance.MinMembers | 0 | |
+| Guild.BattleSoccer.Duration | 0 | |
+| Guild.BattleSoccer.Enabled | 0 | |
+| Guild.BattleSoccer.GoalPoints | 0 | |
+| Guild.BattleSoccer.KillAssistantPoints | 0 | |
+| Guild.BattleSoccer.KillBattlePoints | 0 | |
+| Guild.BattleSoccer.KillMasterPoints | 0 | |
+| Guild.BattleSoccer.KillPoints | 0 | |
+| Guild.BattleSoccer.MaxScore | 0 | |
+| Guild.CreateGens | 0 | |
+| Guild.CreateMinLevel | 0 | |
+| Guild.Delete | 0 | |
+| Guild.Enabled | 0 | |
+| Guild.Hostil.EventKill | 0 | |
+| Guild.JoinGens | 0 | |
+| Guild.MaxWaitInterval | 0 | |
+| Guild.War.Enabled | 0 | |
+| Guild.War.IntervalTime | 0 | |
+| Guild.War.KillAssistantPoints | 0 | |
+| Guild.War.KillBattlePoints | 0 | |
+| Guild.War.KillMasterPoints | 0 | |
+| Guild.War.KillPoints | 0 | |
+| Guild.War.Max | 0 | |
+| Guild.War.MaxPoints | 0 | |
+| Guild.War.MaxWaitInterval | 0 | |
+| GuildScore.ArkaWar | 0 | |
+| GuildScore.CastleSiege | 0 | |
+| GuildScore.CastleSiegeMembers | 0 | |
 
 </p>
 </details>
@@ -747,8 +747,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| HappyHour.DropAdd | | |
-| HappyHour.ExperienceAdd | | |
+| HappyHour.DropAdd | 0 | |
+| HappyHour.ExperienceAdd | 0 | |
 
 </p>
 </details>
@@ -758,14 +758,14 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Harmony.Enabled | | |
-| Harmony.OnAncient | | |
-| Harmony.RefineRate | | |
-| Harmony.SmeltExeRate | | |
-| Harmony.SmeltNormalRate | | |
-| Harmony.StrengthenRate | | |
-| Harmony.StrengthenUpdateExeRate | | |
-| Harmony.StrengthenUpdateNormalRate | | |
+| Harmony.Enabled | 0 | |
+| Harmony.OnAncient | 0 | |
+| Harmony.RefineRate | 0 | |
+| Harmony.SmeltExeRate | 0 | |
+| Harmony.SmeltNormalRate | 0 | |
+| Harmony.StrengthenRate | 0 | |
+| Harmony.StrengthenUpdateExeRate | 0 | |
+| Harmony.StrengthenUpdateNormalRate | 0 | |
 
 </p>
 </details>
@@ -775,11 +775,11 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Helper.AutoLootEnabled | | |
-| Helper.BuffItemUseCheck | | |
-| Helper.LootEnabled | | |
-| Helper.PotionUseEnabled | | |
-| Helper.RepairEnabled | | |
+| Helper.AutoLootEnabled | 0 | |
+| Helper.BuffItemUseCheck | 0 | |
+| Helper.LootEnabled | 0 | |
+| Helper.PotionUseEnabled | 0 | |
+| Helper.RepairEnabled | 0 | |
 
 </p>
 </details>
@@ -789,21 +789,21 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| ImperialFortress.Day | | |
-| ImperialFortress.Enabled | | |
-| ImperialFortress.EndTime | | |
-| ImperialFortress.InParty | | |
-| ImperialFortress.MoveToPrevious | | |
-| ImperialFortress.PKCheck | | |
-| ImperialFortress.PKLevelMax | | |
-| ImperialFortress.PlayTime | | |
-| ImperialFortress.StandbyTime | | |
-| ImperialFortress.TeleportCheck | | |
-| ImperialFortress.TimeZone1 | | |
-| ImperialFortress.TimeZone2 | | |
-| ImperialFortress.TimeZone3 | | |
-| ImperialFortress.TimeZone4 | | |
-| ImperialFortress.WalkCheck | | |
+| ImperialFortress.Day | -1 | |
+| ImperialFortress.Enabled | 0 | |
+| ImperialFortress.EndTime | 0 | |
+| ImperialFortress.InParty | 0 | |
+| ImperialFortress.MoveToPrevious | 0 | |
+| ImperialFortress.PKCheck | 0 | |
+| ImperialFortress.PKLevelMax | 0 | |
+| ImperialFortress.PlayTime | 0 | |
+| ImperialFortress.StandbyTime | 0 | |
+| ImperialFortress.TeleportCheck | 0 | |
+| ImperialFortress.TimeZone1 | 0 | |
+| ImperialFortress.TimeZone2 | 0 | |
+| ImperialFortress.TimeZone3 | 0 | |
+| ImperialFortress.TimeZone4 | 0 | |
+| ImperialFortress.WalkCheck | 0 | |
 
 </p>
 </details>
@@ -813,12 +813,12 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| ItemUpgrade.SuccessRate10 | | |
-| ItemUpgrade.SuccessRate11 | | |
-| ItemUpgrade.SuccessRate12 | | |
-| ItemUpgrade.SuccessRate13 | | |
-| ItemUpgrade.SuccessRate14 | | |
-| ItemUpgrade.SuccessRate15 | | |
+| ItemUpgrade.SuccessRate10 | 60 | |
+| ItemUpgrade.SuccessRate11 | 60 | |
+| ItemUpgrade.SuccessRate12 | 55 | |
+| ItemUpgrade.SuccessRate13 | 55 | |
+| ItemUpgrade.SuccessRate14 | 50 | |
+| ItemUpgrade.SuccessRate15 | 50 | |
 
 </p>
 </details>
@@ -828,15 +828,15 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| JewelBingo.Enabled | | |
-| JewelBingo.RequiredTicket | | |
-| JewelBingo.Reward | | |
-| JewelBingo.ScoreD | | |
-| JewelBingo.ScoreH | | |
-| JewelBingo.ScoreNotMatched | | |
-| JewelBingo.ScoreSpecialH | | |
-| JewelBingo.ScoreSpecialV | | |
-| JewelBingo.ScoreV | | |
+| JewelBingo.Enabled | 0 | |
+| JewelBingo.RequiredTicket | 0 | |
+| JewelBingo.Reward | 0 | |
+| JewelBingo.ScoreD | 0 | |
+| JewelBingo.ScoreH | 0 | |
+| JewelBingo.ScoreNotMatched | 0 | |
+| JewelBingo.ScoreSpecialH | 0 | |
+| JewelBingo.ScoreSpecialV | 0 | |
+| JewelBingo.ScoreV | 0 | |
 
 </p>
 </details>
@@ -846,10 +846,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Kanturu.Enabled | | |
-| Kanturu.MaxPlayers | | |
-| Kanturu.Maya.IceStormRate | | |
-| Kanturu.Maya.SkillTime | | |
+| Kanturu.Enabled | 0 | |
+| Kanturu.MaxPlayers | 0 | |
+| Kanturu.Maya.IceStormRate | 0 | |
+| Kanturu.Maya.SkillTime | 0 | |
 
 </p>
 </details>
@@ -859,8 +859,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Kick.Enabled | | |
-| Kick.Type | | |
+| Kick.Enabled | 0 | |
+| Kick.Type | 0 | |
 
 </p>
 </details>
@@ -870,9 +870,9 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Kundun.RefillHp | | |
-| Kundun.RefillHpSec | | |
-| Kundun.RefillTime | | |
+| Kundun.RefillHp | 0 | |
+| Kundun.RefillHpSec | 0 | |
+| Kundun.RefillTime | 0 | |
 
 </p>
 </details>
@@ -882,20 +882,20 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| LabyrinthOfDimensions.DayFirstScore | | |
-| LabyrinthOfDimensions.GoblinScore | | |
-| LabyrinthOfDimensions.GoblinStage | | |
-| LabyrinthOfDimensions.MissionTime | | |
-| LabyrinthOfDimensions.MoveBronze | | |
-| LabyrinthOfDimensions.MoveGold | | |
-| LabyrinthOfDimensions.MoveLegend | | |
-| LabyrinthOfDimensions.MoveOnFail | | |
-| LabyrinthOfDimensions.MoveSilver | | |
-| LabyrinthOfDimensions.RequiredLevel | | |
-| LabyrinthOfDimensions.RequiredMaster | | |
-| LabyrinthOfDimensions.Server | | |
-| LabyrinthOfDimensions.StateDuration | | |
-| LabyrinthOfDimensions.TimeScore | | |
+| LabyrinthOfDimensions.DayFirstScore | 0 | |
+| LabyrinthOfDimensions.GoblinScore | 0 | |
+| LabyrinthOfDimensions.GoblinStage | 0 | |
+| LabyrinthOfDimensions.MissionTime | 0 | |
+| LabyrinthOfDimensions.MoveBronze | 0 | |
+| LabyrinthOfDimensions.MoveGold | 0 | |
+| LabyrinthOfDimensions.MoveLegend | 0 | |
+| LabyrinthOfDimensions.MoveOnFail | 0 | |
+| LabyrinthOfDimensions.MoveSilver | 0 | |
+| LabyrinthOfDimensions.RequiredLevel | 0 | |
+| LabyrinthOfDimensions.RequiredMaster | 0 | |
+| LabyrinthOfDimensions.Server | 9999 | |
+| LabyrinthOfDimensions.StateDuration | 0 | |
+| LabyrinthOfDimensions.TimeScore | 0 | |
 
 </p>
 </details>
@@ -905,16 +905,16 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| LastManStanding.Classic | | |
-| LastManStanding.DamageReduction | | |
-| LastManStanding.Duration | | |
-| LastManStanding.HideCharacter | | |
-| LastManStanding.KillScore | | |
-| LastManStanding.LevelRange | | |
-| LastManStanding.MaxPerPC | | |
-| LastManStanding.MinLevel | | |
-| LastManStanding.Server | | |
-| LastManStanding.WinScore | | |
+| LastManStanding.Classic | 0 | |
+| LastManStanding.DamageReduction | 0 | |
+| LastManStanding.Duration | 0 | |
+| LastManStanding.HideCharacter | 0 | |
+| LastManStanding.KillScore | 0 | |
+| LastManStanding.LevelRange | 0 | |
+| LastManStanding.MaxPerPC | 0 | |
+| LastManStanding.MinLevel | 0 | |
+| LastManStanding.Server | 9999 | |
+| LastManStanding.WinScore | 0 | |
 
 </p>
 </details>
@@ -924,8 +924,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Log.DamagePVP | | |
-| Log.DamagePVPToDB | | |
+| Log.DamagePVP | 0 | |
+| Log.DamagePVPToDB | 0 | |
 
 </p>
 </details>
@@ -935,8 +935,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| LosttowerRace.Enabled | | |
-| LosttowerRace.Reward | | |
+| LosttowerRace.Enabled | 999 | |
+| LosttowerRace.Reward | '' | |
 
 </p>
 </details>
@@ -946,8 +946,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| LuckyItem.Fix | | |
-| LuckyItem.FixCount | | |
+| LuckyItem.Fix | 0 | |
+| LuckyItem.FixCount | 0 | |
 
 </p>
 </details>
@@ -957,8 +957,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| MajesticAddDamageNormal | | |
-| MajesticSkillDamageNormal | | |
+| MajesticAddDamageNormal | 1 | |
+| MajesticSkillDamageNormal | 1 | |
 
 </p>
 </details>
@@ -968,14 +968,14 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| MiniBomb.ClearScore | | |
-| MiniBomb.Enabled | | |
-| MiniBomb.FailScore | | |
-| MiniBomb.FoundedBombsScore | | |
-| MiniBomb.RequiredTicket | | |
-| MiniBomb.RevealScore | | |
-| MiniBomb.Reward | | |
-| MiniBomb.WrongBombsScore | | |
+| MiniBomb.ClearScore | 0 | |
+| MiniBomb.Enabled | 0 | |
+| MiniBomb.FailScore | 0 | |
+| MiniBomb.FoundedBombsScore | 0 | |
+| MiniBomb.RequiredTicket | 0 | |
+| MiniBomb.RevealScore | 0 | |
+| MiniBomb.Reward | 0 | |
+| MiniBomb.WrongBombsScore | 0 | |
 
 </p>
 </details>
@@ -985,23 +985,23 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Mix.GreaterSpellStonePriceDivision | | |
-| Mix.GreaterSpellStoneRate | | |
-| Mix.LesserSpellStonePriceDivision | | |
-| Mix.LesserSpellStoneRate | | |
-| Mix.MediumSpellStonePriceDivision | | |
-| Mix.MediumSpellStoneRate | | |
-| Mix.SealedBloodAngelExcellentMax | | |
-| Mix.SealedBloodAngelExcellentMin | | |
-| MixRecovery.Enabled | | |
-| MixRecovery.ErrtelMixFailCount | | |
-| MixRecovery.ErrtelOnFail | | |
-| MixRecovery.ErrtelRemoveFailCount | | |
-| MixRecovery.FailTime | | |
-| MixRecovery.PriceBless | | |
-| MixRecovery.PriceWC | | |
-| MixRecovery.Time | | |
-| MixRecovery.Warning | | |
+| Mix.GreaterSpellStonePriceDivision | 50000 | |
+| Mix.GreaterSpellStoneRate | 0 | |
+| Mix.LesserSpellStonePriceDivision | 20000 | |
+| Mix.LesserSpellStoneRate | 0 | |
+| Mix.MediumSpellStonePriceDivision | 500000 | |
+| Mix.MediumSpellStoneRate | 0 | |
+| Mix.SealedBloodAngelExcellentMax | 0 | |
+| Mix.SealedBloodAngelExcellentMin | 0 | |
+| MixRecovery.Enabled | 0 | |
+| MixRecovery.ErrtelMixFailCount | 1 | |
+| MixRecovery.ErrtelOnFail | 0 | |
+| MixRecovery.ErrtelRemoveFailCount | 5 | |
+| MixRecovery.FailTime | 0 | |
+| MixRecovery.PriceBless | 0 | |
+| MixRecovery.PriceWC | 0 | |
+| MixRecovery.Time | 0 | |
+| MixRecovery.Warning | 0 | |
 
 </p>
 </details>
@@ -1011,8 +1011,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| MonsterSoul.DurationTime | | |
-| MonsterSoul.PurchaseAmount | | |
+| MonsterSoul.DurationTime | 0 | |
+| MonsterSoul.PurchaseAmount | 0 | |
 
 </p>
 </details>
@@ -1022,12 +1022,12 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| MossMerchant.Enabled | | |
-| MossMerchant.ItemBag.Bow | | |
-| MossMerchant.ItemBag.Scepter | | |
-| MossMerchant.ItemBag.Staff | | |
-| MossMerchant.ItemBag.Stick | | |
-| MossMerchant.ItemBag.Sword | | |
+| MossMerchant.Enabled | 1 | |
+| MossMerchant.ItemBag.Bow | '' | |
+| MossMerchant.ItemBag.Scepter | '' | |
+| MossMerchant.ItemBag.Staff | '' | |
+| MossMerchant.ItemBag.Stick | '' | |
+| MossMerchant.ItemBag.Sword | '' | |
 
 </p>
 </details>
@@ -1037,10 +1037,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| MuRoomy.Enabled | | |
-| MuRoomy.RewardMoneyAmount | | |
-| MuRoomy.SpecialEnabled | | |
-| MuRoomy.TicketRequired | | |
+| MuRoomy.Enabled | 0 | |
+| MuRoomy.RewardMoneyAmount | 0 | |
+| MuRoomy.SpecialEnabled | 0 | |
+| MuRoomy.TicketRequired | 0 | |
 
 </p>
 </details>
@@ -1050,14 +1050,14 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Muun.Attack.Delay | | |
-| Muun.Attack.Enabled | | |
-| Muun.Attack.HitDelay | | |
-| Muun.Attack.Range | | |
-| Muun.DurabilityRate | | |
-| Muun.EvolveBonus | | |
-| Muun.EvolveBonusTime | | |
-| Muun.MountTime | | |
+| Muun.Attack.Delay | 0 | |
+| Muun.Attack.Enabled | 0 | |
+| Muun.Attack.HitDelay | 0 | |
+| Muun.Attack.Range | 0 | |
+| Muun.DurabilityRate | 0 | |
+| Muun.EvolveBonus | 0 | |
+| Muun.EvolveBonusTime | 0 | |
+| Muun.MountTime | 0 | |
 
 </p>
 </details>
@@ -1067,8 +1067,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Network.BindIP | | |
-| Network.MaxConnectionPerIP | | |
+| Network.BindIP | 0.0.0.0 | |
+| Network.MaxConnectionPerIP | 10 | |
 
 </p>
 </details>
@@ -1078,19 +1078,19 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| NixiesLake.BattleTime | | |
-| NixiesLake.BossRecoveryPercent | | |
-| NixiesLake.BossRecoveryStandyTime | | |
-| NixiesLake.BossRecoveryTime | | |
-| NixiesLake.ClosedTime | | |
-| NixiesLake.Free | | |
-| NixiesLake.ItemBag1 | | |
-| NixiesLake.ItemBag2 | | |
-| NixiesLake.ItemBag3 | | |
-| NixiesLake.ItemBag4 | | |
-| NixiesLake.ItemBag5 | | |
-| NixiesLake.Server | | |
-| NixiesLake.StandbyTime | | |
+| NixiesLake.BattleTime | 0 | |
+| NixiesLake.BossRecoveryPercent | 0 | |
+| NixiesLake.BossRecoveryStandyTime | 0 | |
+| NixiesLake.BossRecoveryTime | 0 | |
+| NixiesLake.ClosedTime | 0 | |
+| NixiesLake.Free | 0 | |
+| NixiesLake.ItemBag1 | '' | |
+| NixiesLake.ItemBag2 | '' | |
+| NixiesLake.ItemBag3 | '' | |
+| NixiesLake.ItemBag4 | '' | |
+| NixiesLake.ItemBag5 | '' | |
+| NixiesLake.Server | 9999 | |
+| NixiesLake.StandbyTime | 0 | |
 
 </p>
 </details>
@@ -1100,16 +1100,16 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| NumericBaseball.Enabled | | |
-| NumericBaseball.RequiredTicket | | |
-| NumericBaseball.Reward | | |
-| NumericBaseball.Score1 | | |
-| NumericBaseball.Score2 | | |
-| NumericBaseball.Score3 | | |
-| NumericBaseball.Score4 | | |
-| NumericBaseball.Score5 | | |
-| NumericBaseball.ScoreBall | | |
-| NumericBaseball.ScoreStrike | | |
+| NumericBaseball.Enabled | 0 | |
+| NumericBaseball.RequiredTicket | 0 | |
+| NumericBaseball.Reward | 0 | |
+| NumericBaseball.Score1 | 0 | |
+| NumericBaseball.Score2 | 0 | |
+| NumericBaseball.Score3 | 0 | |
+| NumericBaseball.Score4 | 0 | |
+| NumericBaseball.Score5 | 0 | |
+| NumericBaseball.ScoreBall | 0 | |
+| NumericBaseball.ScoreStrike | 0 | |
 
 </p>
 </details>
@@ -1119,11 +1119,11 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Option380.Enabled | | |
-| Option380.Price | | |
-| Option380.RateGrade1 | | |
-| Option380.RateGrade2 | | |
-| Option380.RateGrade3 | | |
+| Option380.Enabled | 0 | |
+| Option380.Price | 0 | |
+| Option380.RateGrade1 | 0 | |
+| Option380.RateGrade2 | 0 | |
+| Option380.RateGrade3 | 0 | |
 
 </p>
 </details>
@@ -1133,26 +1133,26 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Party.AllowDifGens | | |
-| Party.AllowPK | | |
-| Party.BonusExperience2 | | |
-| Party.BonusExperience3 | | |
-| Party.BonusExperience4 | | |
-| Party.BonusExperience5 | | |
-| Party.Enabled | | |
-| Party.Experience2 | | |
-| Party.Experience3 | | |
-| Party.Experience4 | | |
-| Party.Experience5 | | |
-| Party.InBattlezone | | |
-| Party.LeaderChange | | |
-| Party.MatchingEnabled | | |
-| Party.MatchingLeaderChange | | |
-| Party.MaxLevelDif | | |
-| Party.MaxWaitInterval | | |
-| Party.MemberOfflineInterval | | |
-| Party.MoveCost | | |
-| Party.MoveEnabled | | |
+| Party.AllowDifGens | 0 | |
+| Party.AllowPK | 0 | |
+| Party.BonusExperience2 | 0 | |
+| Party.BonusExperience3 | 0 | |
+| Party.BonusExperience4 | 0 | |
+| Party.BonusExperience5 | 0 | |
+| Party.Enabled | 0 | |
+| Party.Experience2 | 0 | |
+| Party.Experience3 | 0 | |
+| Party.Experience4 | 0 | |
+| Party.Experience5 | 0 | |
+| Party.InBattlezone | 0 | |
+| Party.LeaderChange | 0 | |
+| Party.MatchingEnabled | 0 | |
+| Party.MatchingLeaderChange | 0 | |
+| Party.MaxLevelDif | 0 | |
+| Party.MaxWaitInterval | 0 | |
+| Party.MemberOfflineInterval | 1 | |
+| Party.MoveCost | 0 | |
+| Party.MoveEnabled | 0 | |
 
 </p>
 </details>
@@ -1162,13 +1162,13 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| PersonalStore.Disconnect | | |
-| PersonalStore.Enabled | | |
-| PersonalStore.MinLevel | | |
-| PersonalStore.Off | | |
-| PersonalStore.OffCount | | |
-| PersonalStore.OffDuration | | |
-| PersonalStore.OffTotalCount | | |
+| PersonalStore.Disconnect | 0 | |
+| PersonalStore.Enabled | 0 | |
+| PersonalStore.MinLevel | 0 | |
+| PersonalStore.Off | 0 | |
+| PersonalStore.OffCount | 0 | |
+| PersonalStore.OffDuration | 0 | |
+| PersonalStore.OffTotalCount | 0 | |
 
 </p>
 </details>
@@ -1178,13 +1178,13 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Radiance.BindingDuration | | |
-| Radiance.BleedingDuration | | |
-| Radiance.BleedingRate | | |
-| Radiance.BlindingDuration | | |
-| Radiance.BlindingRate | | |
-| Radiance.ParalysisEffect | | |
-| Radiance.ParalysisRate | | |
+| Radiance.BindingDuration | 5 | |
+| Radiance.BleedingDuration | 10 | |
+| Radiance.BleedingRate | 5 | |
+| Radiance.BlindingDuration | 10 | |
+| Radiance.BlindingRate | 5 | |
+| Radiance.ParalysisEffect | 90 | |
+| Radiance.ParalysisRate | 5 | |
 
 </p>
 </details>
@@ -1194,11 +1194,11 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Raklion.Enabled | | |
-| Raklion.FailTimeMax | | |
-| Raklion.FailTimeMin | | |
-| Raklion.SuccessTimeMax | | |
-| Raklion.SuccessTimeMin | | |
+| Raklion.Enabled | 0 | |
+| Raklion.FailTimeMax | 0 | |
+| Raklion.FailTimeMin | 0 | |
+| Raklion.SuccessTimeMax | 0 | |
+| Raklion.SuccessTimeMin | 0 | |
 
 </p>
 </details>
@@ -1208,10 +1208,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Refuge.MoveCost | | |
-| Refuge.MoveEnabled | | |
-| Refuge.MoveMinLevel | | |
-| Refuge.MoveParty | | |
+| Refuge.MoveCost | 0 | |
+| Refuge.MoveEnabled | 1 | |
+| Refuge.MoveMinLevel | 0 | |
+| Refuge.MoveParty | 1 | |
 
 </p>
 </details>
@@ -1221,12 +1221,12 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| SantaVillage.CheckSeason | | |
-| SantaVillage.Enabled | | |
-| SantaVillage.SantaClaus.Enabled | | |
-| SantaVillage.SantaClaus.GiftTime | | |
-| SantaVillage.SantaClaus.ItemBag | | |
-| SantaVillage.Season | | |
+| SantaVillage.CheckSeason | 0 | |
+| SantaVillage.Enabled | 0 | |
+| SantaVillage.SantaClaus.Enabled | 0 | |
+| SantaVillage.SantaClaus.GiftTime | 0 | |
+| SantaVillage.SantaClaus.ItemBag | '' | |
+| SantaVillage.Season | 0 | |
 
 </p>
 </details>
@@ -1236,10 +1236,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Scramble.Enabled | | |
-| Scramble.RepeatWordCount | | |
-| Scramble.Reward | | |
-| Scramble.TotalWordCount | | |
+| Scramble.Enabled | 999 | |
+| Scramble.RepeatWordCount | 0 | |
+| Scramble.Reward | '' | |
+| Scramble.TotalWordCount | 0 | |
 
 </p>
 </details>
@@ -1249,8 +1249,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| SecretShop.List | | |
-| SecretShop.WarpTime | | |
+| SecretShop.List | '' | |
+| SecretShop.WarpTime | 0 | |
 
 </p>
 </details>
@@ -1416,7 +1416,7 @@
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
 | Trade.Enabled | 1 | |
-| Trade.MaxWaitInterval | | |
+| Trade.MaxWaitInterval | 0 | |
 | Trade.MaxZen | 999999999 | |
 
 </p>
@@ -1471,17 +1471,17 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| AttackRangeTolerance | | |
-| AttackTime.NullKick | | |
-| GLElementalDamageFix | | |
-| GremoryCase.FreeSpaceCheck | | |
-| Guardian.DisassembleItemBag | | |
-| HuntingRecord.Clear | | |
-| OnlyBaseStatForEquipment | | |
-| PlayerWalkSpeed | | |
-| ProtectorOfAcheron.Enabled | | |
-| QuestMU.Enabled | | |
-| RareIceDragonRate | | |
+| AttackRangeTolerance | 0 | |
+| AttackTime.NullKick | 0 | |
+| GLElementalDamageFix | 1 | |
+| GremoryCase.FreeSpaceCheck | 1 | |
+| Guardian.DisassembleItemBag | 0 | |
+| HuntingRecord.Clear | 0 | |
+| OnlyBaseStatForEquipment | 1 | |
+| PlayerWalkSpeed | 400 | |
+| ProtectorOfAcheron.Enabled | 0 | |
+| QuestMU.Enabled | 0 | |
+| RareIceDragonRate | 5 | |
 
 </p>
 </details>
