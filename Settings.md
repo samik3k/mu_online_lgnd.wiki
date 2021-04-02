@@ -5,19 +5,19 @@
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
 | Account.ConnectCheckResetOnAction | 0 | |
-| Account.ConnectCheckTime | 0 | Timeout before discconect (in seconds) |
+| Account.ConnectCheckTime | 180 | Timeout before discconect (in seconds) |
 | Account.DarkLordCreate | 0 | |
 | Account.DisconnectTime | 0 | |
 | Account.GameCloseTime | 0 | |
 | Account.GrowLancerCreate | 0 | |
 | Account.MagicGladiatorCreate | 0 | |
-| Account.MaxLoginAttempts | 0 | Maximum login attemps |
+| Account.MaxLoginAttempts | 10 | Maximum login attemps |
 | Account.RageFighterCreate | 0 | |
 | Account.ServerMoveKickTime | 0 | |
-| Account.Warehouse.GetMoney | 0 | Allow to withdraw money from warehouse |
-| Account.Warehouse.Lock | 0 | Allow to lock warehouse |
+| Account.Warehouse.GetMoney | 1 | Allow to withdraw money from warehouse |
+| Account.Warehouse.Lock | 1 | Allow to lock warehouse |
 | Account.Warehouse.MaxMoney | 9999999999 | Max zen in warehouse |
-| Account.Warehouse.SaveMoney | 0 | Allow to deposit money to warehouse |
+| Account.Warehouse.SaveMoney | 1 | Allow to deposit money to warehouse |
 
 </p>
 </details>
@@ -27,26 +27,26 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| AntiHack.CoordinateAttackCheck | | |
-| AntiHack.CoordinateVerify | | |
-| AntiHack.CoordinateVerifyTime | | |
-| AntiHack.SkillContinue | | |
-| AntiHack.SkillCount | | |
-| AntiHack.SkillCountContinue | | |
-| AntiHack.SkillHeadcodeCheck | | |
-| AntiHack.SkillKick | | |
-| AntiHack.SkillLogCount | | |
-| AntiHack.WalkCheck1 | | |
-| AntiHack.WalkCheck2 | | |
-| AntiHack.WalkCheck3 | | |
-| AntiHack.WalkCheck4 | | |
-| AntiHack.WalkCheck5 | | |
-| AntiHack.WalkCheckDistance1 | | |
-| AntiHack.WalkCheckError1 | | |
-| AntiMacro.ComboEnabled | | |
-| AntiMacro.ComboTime | | |
-| AntiMacro.Enabled | | |
-| AntiMacro.Time | | |
+| AntiHack.CoordinateAttackCheck | 0 | |
+| AntiHack.CoordinateVerify | 0 | |
+| AntiHack.CoordinateVerifyTime | 0 | |
+| AntiHack.SkillContinue | 0 | |
+| AntiHack.SkillCount | 0 | |
+| AntiHack.SkillCountContinue | 2 | |
+| AntiHack.SkillHeadcodeCheck | 0 | |
+| AntiHack.SkillKick | 0 | |
+| AntiHack.SkillLogCount | 3 | |
+| AntiHack.WalkCheck1 | 0 | |
+| AntiHack.WalkCheck2 | 0 | |
+| AntiHack.WalkCheck3 | 0 | |
+| AntiHack.WalkCheck4 | 0 | |
+| AntiHack.WalkCheck5 | 0 | |
+| AntiHack.WalkCheckDistance1 | 0 | |
+| AntiHack.WalkCheckError1 | 0 | |
+| AntiMacro.ComboEnabled | 0 | |
+| AntiMacro.ComboTime | 0 | |
+| AntiMacro.Enabled | 0 | |
+| AntiMacro.Time | 0 | |
 
 </p>
 </details>
@@ -56,12 +56,12 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| ArkaWar.DamageReductionAlly | | |
-| ArkaWar.DamageReductionEnemy | | |
-| ArkaWar.MinGuilds | | |
-| ArkaWar.RegisterMaxMembers | | |
-| ArkaWar.RegisterMinMembers | | |
-| ArkaWar.Server | | |
+| ArkaWar.DamageReductionAlly | 0 | |
+| ArkaWar.DamageReductionEnemy | 0 | |
+| ArkaWar.MinGuilds | 0 | |
+| ArkaWar.RegisterMaxMembers | 0 | |
+| ArkaWar.RegisterMinMembers | 0 | |
+| ArkaWar.Server | 9999 | |
 
 </p>
 </details>
@@ -71,12 +71,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Barracks.MoveCost | | |
-| Barracks.MoveEnabled | | |
-| Barracks.MoveEnabled | | |
-| Barracks.MoveEnabled | | |
-| Barracks.MoveMinLevel | | |
-| Barracks.MoveParty | | |
+| Barracks.MoveCost | 0 | |
+| Barracks.MoveEnabled | 1 | |
+| Barracks.MoveMinLevel | 0 | |
+| Barracks.MoveParty | 1 | |
 
 </p>
 </details>
@@ -86,10 +84,10 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| BloodCastle.DeliverWeaponTime | | |
-| BloodCastle.Enabled | | |
-| BloodCastle.RewardScore | | |
-| BloodCastle.SkillRushCheck | | |
+| BloodCastle.DeliverWeaponTime | 0 | |
+| BloodCastle.Enabled | 0 | |
+| BloodCastle.RewardScore | 0 | |
+| BloodCastle.SkillRushCheck | 0 | |
 
 </p>
 </details>
@@ -99,26 +97,26 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| CashShop.BannerDir | | |
-| CashShop.BannerDirTest | | |
-| CashShop.BannerIp | | |
-| CashShop.BannerMonth | | |
-| CashShop.BannerNumber | | |
-| CashShop.BannerYear | | |
-| CashShop.CoinUpdateTime | | |
-| CashShop.DiscountDate | | |
-| CashShop.DiscountGP | | |
-| CashShop.DiscountWC | | |
-| CashShop.Enabled | | |
-| CashShop.GiftUpdateTime | | |
-| CashShop.ItemDir | | |
-| CashShop.ItemDirTest | | |
-| CashShop.ItemIp | | |
-| CashShop.ItemListMonth | | |
-| CashShop.ItemListNumber | | |
-| CashShop.ItemListYear | | |
-| CashShop.SafeZone | | |
-| CashShop.UseJoin | | |
+| CashShop.BannerDir | '' | |
+| CashShop.BannerDirTest | '' | |
+| CashShop.BannerIp | '' | |
+| CashShop.BannerMonth | 0 | |
+| CashShop.BannerNumber | 0 | |
+| CashShop.BannerYear | 0 | |
+| CashShop.CoinUpdateTime | 0 | |
+| CashShop.DiscountDate | 0 | |
+| CashShop.DiscountGP | 0 | |
+| CashShop.DiscountWC | 0 | |
+| CashShop.Enabled | 0 | |
+| CashShop.GiftUpdateTime | 0 | |
+| CashShop.ItemDir | '' | |
+| CashShop.ItemDirTest | '' | |
+| CashShop.ItemIp | '' | |
+| CashShop.ItemListMonth | 0 | |
+| CashShop.ItemListNumber | 0 | |
+| CashShop.ItemListYear | 0 | |
+| CashShop.SafeZone | 0 | |
+| CashShop.UseJoin | 0 | |
 
 </p>
 </details>
@@ -168,48 +166,48 @@
 | Character.AutoSaveOfflineTime | | |
 | Character.AutosaveTime | | |
 | Character.DieExperienceDecrease | | |
-| Character.DieZenDecrease | | |
-| Character.DKDamageModPVE | | |
-| Character.DKDamageModPVP | | |
-| Character.DLDamageModPVE | | |
-| Character.DLDamageModPVP | | |
-| Character.DWDamageModPVE | | |
-| Character.DWDamageModPVP | | |
-| Character.FEDamageModPVE | | |
-| Character.FEDamageModPVP | | |
-| Character.GCDamageModPVE | | |
-| Character.GCDamageModPVP | | |
-| Character.GLDamageModPVE | | |
-| Character.GLDamageModPVP | | |
+| Character.DieZenDecrease | 100 | |
+| Character.DKDamageModPVE | 100 | |
+| Character.DKDamageModPVP | 100 | |
+| Character.DLDamageModPVE | 100 | |
+| Character.DLDamageModPVP | 100 | |
+| Character.DWDamageModPVE | 100 | |
+| Character.DWDamageModPVP | 100 | |
+| Character.FEDamageModPVE | 100 | |
+| Character.FEDamageModPVP | 100 | |
+| Character.GCDamageModPVE | 100 | |
+| Character.GCDamageModPVP | 100 | |
+| Character.GLDamageModPVE | 100 | |
+| Character.GLDamageModPVP | 100 | |
 | Character.HeroCount | | |
 | Character.HeroTime | | |
 | Character.HPAutorecuperationCount | | |
 | Character.HPAutorecuperationCountRest | | |
 | Character.HPAutorecuperationEnabled | | |
 | Character.HPAutorecuperationMaxLevel | | |
-| Character.MaxAgility | | |
-| Character.MaxAttackSpeedDK | | |
-| Character.MaxAttackSpeedDL | | |
-| Character.MaxAttackSpeedDW | | |
-| Character.MaxAttackSpeedELF | | |
-| Character.MaxAttackSpeedGC | | |
-| Character.MaxAttackSpeedGL | | |
-| Character.MaxAttackSpeedMG | | |
-| Character.MaxAttackSpeedRF | | |
-| Character.MaxAttackSpeedRW | | |
-| Character.MaxAttackSpeedSL | | |
-| Character.MaxAttackSpeedSUM | | |
-| Character.MaxEnergy | | |
-| Character.MaxExpandedInventory | | |
-| Character.MaxLeadership | | |
+| Character.MaxAgility | 32000 | |
+| Character.MaxAttackSpeedDK | 288 | |
+| Character.MaxAttackSpeedDL | 450 | |
+| Character.MaxAttackSpeedDW | 284 | |
+| Character.MaxAttackSpeedELF | 275 | |
+| Character.MaxAttackSpeedGC | 280 | |
+| Character.MaxAttackSpeedGL | 273 | |
+| Character.MaxAttackSpeedMG | 351 | |
+| Character.MaxAttackSpeedRF | 441 | |
+| Character.MaxAttackSpeedRW | 274 | |
+| Character.MaxAttackSpeedSL | 384 | |
+| Character.MaxAttackSpeedSUM | 188 | |
+| Character.MaxEnergy | 32000 | |
+| Character.MaxExpandedInventory | 2 | |
+| Character.MaxLeadership | 32000 | |
 | Character.MaxLevelMajestic | | |
 | Character.MaxLevelMaster | | |
 | Character.MaxLevelNormal | | |
-| Character.MaxStrength | | |
-| Character.MaxVitality | | |
-| Character.MaxZen | | |
-| Character.MGDamageModPVE | | |
-| Character.MGDamageModPVP | | |
+| Character.MaxStrength | 32000 | |
+| Character.MaxVitality | 32000 | |
+| Character.MaxZen | 9999999999 | |
+| Character.MGDamageModPVE | 100 | |
+| Character.MGDamageModPVP | 100 | |
 | Character.MinMonsterLevelMajestic | | |
 | Character.MinMonsterLevelMaster | | |
 | Character.MPAutorecuperationCount | | |
@@ -251,10 +249,10 @@
 | Character.PVPMinLevel | | |
 | Character.RepairButton.Enabled | | |
 | Character.RepairButton.MinLevel | | |
-| Character.RFDamageModPVE | | |
-| Character.RFDamageModPVP | | |
-| Character.RWDamageModPVE | | |
-| Character.RWDamageModPVP | | |
+| Character.RFDamageModPVE | 100 | |
+| Character.RFDamageModPVP | 100 | |
+| Character.RWDamageModPVE | 100 | |
+| Character.RWDamageModPVP | 100 | |
 | Character.SD.AttackSuccessRate | | |
 | Character.SD.ComboMissInit | | |
 | Character.SD.DamageToShield | | |
@@ -264,10 +262,10 @@
 | Character.SDAutorecuperationMaxLevel | | |
 | Character.SelfDefenseEnabled | | |
 | Character.SelfDefenseTime | | |
-| Character.SLDamageModPVE | | |
-| Character.SLDamageModPVP | | |
-| Character.SMDamageModPVE | | |
-| Character.SMDamageModPVP | | |
+| Character.SLDamageModPVE | 100 | |
+| Character.SLDamageModPVP | 100 | |
+| Character.SMDamageModPVE | 100 | |
+| Character.SMDamageModPVP | 100 | |
 
 </p>
 </details>
