@@ -37,7 +37,7 @@ So just copy GameServer.exe to GameServer_CastleSiege.exe
 
 # Step 4: client
 If your server is a sub-server, edit serverlist.bmd.\
-For event, cs, market and arkawar you dont need this.
+For event, cs, market and arkawar servers you dont need this.
 
 # Step 5: monsters and NPC
 To move all monsters from other server and make them exclusive for your new server:
