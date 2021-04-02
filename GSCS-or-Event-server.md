@@ -7,8 +7,8 @@ So you need to add to 2 tables data:
 3. For dummies:\
 _display_in_client_?_ is 0 or 1\
 _default_world_of_this_server_ no need to set mostly, coz you always will be going to specified world\
-_x_ and _y_ simply 75
-_type_ is\
+_x_ and _y_ simply 75\
+_type_ is
 > SERVER_TYPE_PVP = 0,\
 > SERVER_TYPE_NO_PVP = 1,\
 > SERVER_TYPE_GOLDEN_PVP = 2,\
