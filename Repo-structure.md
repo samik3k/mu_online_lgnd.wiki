@@ -1,17 +1,17 @@
-* Client - all stuff for client
-   * Source - client main.dll source
-   * MuEditor 1.9.25.exe - editor to change serverlist.bmd\
+* _Client_ - all stuff for client
+   * _Source_ - client main.dll source
+   * _MuEditor 1.9.25.exe_ - editor to change serverlist.bmd\
 (dunno about other function from this, will it work with s16)
-   * MuError_windows-amd64.exe - tool to decode muerror.log from client
-* Common - common sources
-* ConnectServer - connectserver sources
-* Database - db dumps (sql sciprts)
-* Dependencies - needed headers
-* Game - gameserver sources
-* Libraries - needed libs
-* LoginServer - loginserver sources
-* Release - compiled files, all servers
-* Server_Link - serverlink sources
-* .gitignore
-* Mu Online Nuevo.sln - vs project file
-* Readme.md
+   * _MuError_windows-amd64.exe_ - tool to decode muerror.log from client
+* _Common_ - common sources
+* _ConnectServer_ - connectserver sources
+* _Database_ - db dumps (sql sciprts)
+* _Dependencies_ - needed headers
+* _Game_ - gameserver sources
+* _Libraries_ - needed libs
+* _LoginServer_ - loginserver sources
+* _Release_ - compiled files, all servers
+* _Server_Link_ - serverlink sources
+* _.gitignore_
+* _Mu Online Nuevo.sln_ - vs project file
+* _Readme.md_
