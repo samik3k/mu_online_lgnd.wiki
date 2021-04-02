@@ -11,7 +11,7 @@ So if you need to add new setting to serverId = 2 just add new row in table:
 INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 ```
 
-I didnt add every setting some value, just that i need for now.
+Full list of [settings](https://github.com/samik3k/mu_online_lgnd/wiki/Server-settings)
 
 # DB
 Just edit in all config files your DB creditionals.\
