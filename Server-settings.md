@@ -13,7 +13,7 @@
 | Account.MagicGladiatorCreate | 0 | Min level to create MG |
 | Account.MaxLoginAttempts | 10 | Maximum login attemps |
 | Account.RageFighterCreate | 0 | Min level to create RF |
-| Account.ServerMoveKickTime | 0 | |
+| Account.ServerMoveKickTime | 0 | (in seconds) |
 | Account.Warehouse.GetMoney | 1 | Allow to withdraw money from warehouse |
 | Account.Warehouse.Lock | 1 | Allow to lock warehouse |
 | Account.Warehouse.MaxMoney | 9999999999 | Max zen in warehouse |
