@@ -22,12 +22,11 @@ I added some new columns in tables:
 Maybe i missed some additions, dont remember :D
 
 # Structure
-`mu_online_characters` => this for players data, items, skill, guild and other player stuff\
+* `mu_online_characters` => this for players data, items, skill, guild and other player stuff\
 So, if you change something with player or run event, all data get in this db.
-
-`mu_online_game` => this have probably full data folder from webzen server (mostly static)\
-`mu_online_log` => all logs\
-`mu_online_login` => accounts, security and serverlist data
+* `mu_online_game` => this have probably full data folder from webzen server (mostly static)\
+* `mu_online_log` => all logs\
+* `mu_online_login` => accounts, security and serverlist data
 
 # Queries
 ## Create account
