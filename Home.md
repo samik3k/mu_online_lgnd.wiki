@@ -26,7 +26,7 @@ Based on [TrinityCore](https://github.com/TrinityCore/TrinityCore)
 * [DB errors](https://github.com/samik3k/mu_online_lgnd/wiki/DB-errors)
 * [Packets](https://github.com/samik3k/mu_online_lgnd/wiki/Packets)
 * [GSCS or Event server](https://github.com/samik3k/mu_online_lgnd/wiki/GSCS-or-Event-server)
-* [Server settings](https://github.com/samik3k/mu_online_lgnd/wiki/Settings)
+* [Server settings](https://github.com/samik3k/mu_online_lgnd/wiki/Server-settings)
 
 # Game DB info
 * https://www.guiamuonline.com/
