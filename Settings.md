@@ -4,32 +4,20 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Account.ConnectCheckResetOnAction | | |
-| Account.ConnectCheckTime | | |
-| Account.ConnectCheckTime | | |
-| Account.ConnectCheckTime | | |
-| Account.DarkLordCreate | | |
+| Account.ConnectCheckResetOnAction | 0 | |
+| Account.ConnectCheckTime | 0 | Timeout before discconect (in seconds) |
+| Account.DarkLordCreate | 0 | |
 | Account.DisconnectTime | | |
 | Account.GameCloseTime | | |
-| Account.GrowLancerCreate | | |
-| Account.MagicGladiatorCreate | | |
-| Account.MaxLoginAttempts | | |
-| Account.MaxLoginAttempts | | |
-| Account.MaxLoginAttempts | | |
-| Account.RageFighterCreate | | |
+| Account.GrowLancerCreate | 0 | |
+| Account.MagicGladiatorCreate | 0 | |
+| Account.MaxLoginAttempts | 0 | Maximum login attemps |
+| Account.RageFighterCreate | 0 | |
 | Account.ServerMoveKickTime | | |
-| Account.Warehouse.GetMoney | | |
-| Account.Warehouse.GetMoney | | |
-| Account.Warehouse.GetMoney | | |
-| Account.Warehouse.Lock | | |
-| Account.Warehouse.Lock | | |
-| Account.Warehouse.Lock | | |
-| Account.Warehouse.MaxMoney | | |
-| Account.Warehouse.MaxMoney | | |
-| Account.Warehouse.MaxMoney | | |
-| Account.Warehouse.SaveMoney | | |
-| Account.Warehouse.SaveMoney | | |
-| Account.Warehouse.SaveMoney | | |
+| Account.Warehouse.GetMoney | 0 | Allow to withdraw money from warehouse |
+| Account.Warehouse.Lock | 0 | Allow to lock warehouse |
+| Account.Warehouse.MaxMoney | 9999999999 | Max zen in warehouse |
+| Account.Warehouse.SaveMoney | 0 | Allow to deposit money to warehouse |
 
 </p>
 </details>
