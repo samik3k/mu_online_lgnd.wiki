@@ -4,8 +4,9 @@ So you need to add to 2 tables data:
 `insert into mu_online_login.world_server values ('your_new_server_id', 'world')`;
 2. You need to add row in server list:\
 `insert into mu_online_login.server_list values ('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display_in_client_?', 0, 'default_world_of_this_server', 'x', 'y', 0)`
-3. For dummies display_in_client_? is 0 or 1
-4. default_world_of_this_server no need to set mostly, coz you always will be going to specified world\
+3. For dummies:\
+display_in_client_? is 0 or 1\
+default_world_of_this_server no need to set mostly, coz you always will be going to specified world\
 x and y simply 75
 
 # Step 2: .exe
