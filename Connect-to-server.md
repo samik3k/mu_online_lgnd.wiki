@@ -16,7 +16,7 @@ You need to replace `all 3 variables`. **EncDec.h** file in both sources.
 
 # Settings
 Full list of [server settings](https://github.com/samik3k/mu_online_lgnd/wiki/Server-settings)  
-You need to add rows in DB:
+You need to add (if you using empty table otherwise update) rows in DB:
 ```sql
 INSERT INTO mu_online_game.settings VALUES
 (0, 'GameServer.Active', 1), # turn on gameserver
