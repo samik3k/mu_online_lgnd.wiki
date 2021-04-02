@@ -21,3 +21,6 @@ So just copy GameServer.exe to GameServer_CastleSiege.exe
 > SERVER_TYPE_EVENT = 2,\
 > SERVER_TYPE_ARKA_WAR = 3
 4. Optional you can change ConsoleTitle
+
+# Step 4: client
+If your server is a sub-server, edit serverlist_bmd
