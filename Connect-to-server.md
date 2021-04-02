@@ -1,3 +1,19 @@
+# Client side
+Do not use 127.0.0.1 ip in main, main will close every time.\
+Use any local ip on your system.\
+Update serverlist.bmd in client, add line with serverId = 0.\
+Coz first server in serverlist form server have id = 0.
+
+# EndDec encryption
+If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.\
+Look in client source for:
+* `static const BYTE key_1`
+* `static const BYTE key_2`
+* `static const BYTE key_final`
+
+Find same (example `static const uint8 key_1`) in server source, replace.\
+You need to replace `all 3 variables`. **EncDec.h** file in both sources.
+
 # Settings
 You need to add rows in DB:
 ```sql
@@ -6,12 +22,6 @@ INSERT INTO mu_online_game.settings VALUES
 (0, 'Account.ConnectCheckTime', 180), # time to login
 (0, 'Network.MaxConnectionPerIP', 10); # max connections from ip
 ```
-
-# Client side
-Do not use 127.0.0.1 ip in main, main will close every time.\
-Use any local ip on your system.\
-Update serverlist.bmd in client, add line with serverId = 0.\
-Coz first server in serverlist form server have id = 0.
 
 # Serial and version
 Current game version and serial in db:\
@@ -26,13 +36,3 @@ INSERT INTO mu_online_game.settings VALUES
 (0, 'GameServer.Version', '1.07.17');
 ```
 _Without this part gs will crash_
-
-# EndDec encryption
-If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.\
-Look in client source for:
-* `static const BYTE key_1`
-* `static const BYTE key_2`
-* `static const BYTE key_final`
-
-Find same (example `static const uint8 key_1`) in server source, replace.\
-You need to replace `all 3 variables`. **EncDec.h** file in both sources.
