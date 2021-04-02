@@ -9,3 +9,5 @@ https://docs.google.com/spreadsheets/d/1M3dhlYg-f5cZWYGFo2E3Objt554LIjvSAr9MFj2r
 * From Contributors => 72
 * Original Status Progress => 57,64%
 * Community Status Progress => 42,36% 
+
+Update: 02/04/2021
