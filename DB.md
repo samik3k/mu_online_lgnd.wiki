@@ -42,6 +42,13 @@ You can add lines in `mu_online_game.server_signal` to ask server to do somethin
 but it slow, faster to reload gameserver for now.\
 Anyway didnt checked with admin commands.
 
+## Copy table with data for test
+```sql
+CREATE TABLE table_test LIKE table_want_to_test;
+INSERT INTO table_test
+SELECT * FROM table_want_to_test;
+```
+
 # Data in DB
 I didnt delete test account or test characters.\
 Current test account: user 123456
