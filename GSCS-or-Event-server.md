@@ -3,4 +3,16 @@ So you need to add to 2 tables data:
 1. You need to add (your_new_server_id, world), for each world that would be on this server:\
 `insert into mu_online_login.world_server values ('your_new_server_id', 'world')`;
 2. You need to add row in server list:\
-`insert into mu_online_login.server_list values ('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display in client?', 0, 'default world_of_this_server', 'x', 'y', 0)`
+`insert into mu_online_login.server_list values ('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display in client', 0, 'default world_of_this_server', 'x', 'y', 0)`
+
+# Step 2: .exe
+So just copy GameServer.exe to GameServer_CastleSiege.exe
+
+# Step 3: .config
+1. Just copy gameserver.conf to gameserver_castlesiege.conf
+2. Change in config GameServer.Code = your_new_server_id.
+3. GameServer.ServerType:
+> SERVER_TYPE_NORMAL = 0,
+> SERVER_TYPE_CASTLE_SIEGE = 1,
+> SERVER_TYPE_EVENT = 2,
+> SERVER_TYPE_ARKA_WAR = 3
