@@ -1,37 +1,25 @@
 # Settings
 You need to add rows in DB **game** table **settings**.
 
-`(0, "GameServer.Active", 1)` turn on gameserver
-
-`(0, "Account.ConnectCheckTime", 180)` time to login
-
+`(0, "GameServer.Active", 1)` turn on gameserver\
+`(0, "Account.ConnectCheckTime", 180)` time to login\
 `(0, "Network.MaxConnectionPerIP", 10)` max connections from ip
 
 # Client side
-Do not use 127.0.0.1 ip in main, main will close every time.
-
-Use any local ip on your system.
-
-Update serverlist.bmd in client, add line with serverId = 0.
-
+Do not use 127.0.0.1 ip in main, main will close every time.\
+Use any local ip on your system.\
+Update serverlist.bmd in client, add line with serverId = 0.\
 Coz first server in serverlist form server have id = 0.
 
 # Serial and version
-Current game version and serial in db:
-
-`static const char ClientVersion[8] = "1.07.17";`
-
-`static const char ClientSerial[17] = "jw45af7xf4wxj198";`
-
-Dont change for now, it's pointless coz server unplayble.
-
-Gameserver part stored in games.settings:
-
-`0,GameServer.Serial,jw45af7xf4wxj198`
-
-`0,GameServer.Version,1.07.17`
-
-_Without this part gs will crash_
+Current game version and serial in db:\
+`static const char ClientVersion[8] = "1.07.17";`\
+`static const char ClientSerial[17] = "jw45af7xf4wxj198";`\
+Dont change for now, it's pointless coz server unplayble.\
+Gameserver part stored in games.settings:\
+`0,GameServer.Serial,jw45af7xf4wxj198`\
+`0,GameServer.Version,1.07.17`\
+_Without this part gs will crash_\
 
 # EndDec encryption
 If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.
