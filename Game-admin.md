@@ -138,3 +138,20 @@ WHERE `char_id` = 'your_character_id';
 
 </p>
 </details>
+<details>
+<summary>CastleSiege</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| reg | .siege reg &lt;guild> | |
+| unreg | .siege unreg &lt;guild> | |
+| incmark | .siege incmark &lt;guild> #count | |
+| decmark | .siege decmark &lt;guild> #count | |
+| kill | .siege kill &lt;name> #ammount | |
+| npcload | | |
+| fix | | |
+| fixgate | .siege fixgate #id | |
+
+</p>
+</details>
