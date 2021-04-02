@@ -6,13 +6,13 @@
 | --- | --- | --- |
 | Account.ConnectCheckResetOnAction | 0 | |
 | Account.ConnectCheckTime | 180 | Timeout before discconect (in seconds) |
-| Account.DarkLordCreate | 0 | |
+| Account.DarkLordCreate | 0 | Min level to create DL |
 | Account.DisconnectTime | 0 | |
 | Account.GameCloseTime | 0 | |
-| Account.GrowLancerCreate | 0 | |
-| Account.MagicGladiatorCreate | 0 | |
+| Account.GrowLancerCreate | 0 | Min level to create GL |
+| Account.MagicGladiatorCreate | 0 | Min level to create MG |
 | Account.MaxLoginAttempts | 10 | Maximum login attemps |
-| Account.RageFighterCreate | 0 | |
+| Account.RageFighterCreate | 0 | Min level to create RF |
 | Account.ServerMoveKickTime | 0 | |
 | Account.Warehouse.GetMoney | 1 | Allow to withdraw money from warehouse |
 | Account.Warehouse.Lock | 1 | Allow to lock warehouse |
