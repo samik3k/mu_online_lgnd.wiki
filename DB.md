@@ -10,7 +10,8 @@ I dont use latest [@mesosa](https://github.com/DimensionGamers) commit from http
 So if you want to test my DB with latest original commit, you just need to drop tables\
 monster, monster_template, quest_mu and rename (delete _orig form name) monster_orig, monster_template_orig, quest_mu_orig.
 
-I hate when some table columns in CamelCase and other in snake_case. I "fixed" quest_mu to snake_case and "fixed" source.
+I hate when some table columns in CamelCase and other in snake_case.\
+I "fixed" quest_mu to snake_case and "fixed" source.
 
 # My additions to DB
 I added some new columns in tables:
