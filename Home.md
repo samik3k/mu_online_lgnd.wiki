@@ -1,6 +1,7 @@
 So, lets start.\
 Release thread http://forum.ragezone.com/f197/release-legend-mu-client-server-1195391/  
-Original source: https://github.com/DimensionGamers/Lgd-Server
+Original server source: https://github.com/DimensionGamers/Lgd-Server\
+Original client source: https://github.com/DimensionGamers/Lgd-Client
 
 # Contributors
 DB contributors on community discord https://discord.gg/Anxh2MAW
