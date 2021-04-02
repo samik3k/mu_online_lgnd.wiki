@@ -20,7 +20,7 @@ ATL path for my system (win10 x64)\
 include: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\include;\
 libs: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\lib\x86;
 
-After, `you cant build porject`, you will be getting errors and warnings.\
+After, `you cant build project`, you will be getting errors and warnings.\
 They easy to fix, but you can check my commit:\
 https://github.com/samik3k/mu_online_lgnd/commit/b5ba65fb0572b74850ef88e6582869e93d567b8c
 
