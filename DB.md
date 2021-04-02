@@ -30,9 +30,11 @@ So, if you change something with player or run event, all data get in this db.
 
 # Queries
 ## Create account
-`INSERT INTO mu_online_login.accounts`\
-`(account, password, email, security_code, register, golden_channel, secured)`\
-`VALUES ('user2', SHA2(CONCAT("user2", ":", "123456"), 256), 'user2@email.com', '12digitsphra', NOW(), 1500434821, 1);`
+```
+INSERT INTO `mu_online_login`.`accounts`
+(`account`, `password`, `email`, `security_code`, `register`, `golden_channel`, `secured`)
+VALUES ('user2', SHA2(CONCAT("user2", ":", "123456"), 256), 'user2@email.com', '12digitsphra', NOW(), 1500434821, 1);
+```
 
 ## Server signal
 https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reloads-examples.sql\
