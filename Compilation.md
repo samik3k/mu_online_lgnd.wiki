@@ -9,20 +9,14 @@ You can read [b2 options](https://boostorg.github.io/build/manual/master/index.h
 7. Now you can compile the project
 
 # vs2019 + boost 1.75
-Same as vs2013 + boost 1.55.
-But i didnt run bjam.exe.
-
-But you need to install **ATL** from **vs installer**.
-
-And add libs + include to project Game.
-
-P.S. ATL path
-
-include: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\include;
-
-libs: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\lib\x86;
-
-After, `you cant build porject`, you will be getting errors and warnings. They easy to fix, but you can check my commit:
+Same as vs2013 + boost 1.55.\
+But i didnt run bjam.exe.\
+But you need to install **ATL** from **vs installer**.\
+And add libs + include to project Game.\
+P.S. ATL path\
+include: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\include;\
+libs: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\lib\x86;\
+After, `you cant build porject`, you will be getting errors and warnings. They easy to fix, but you can check my commit:\
 https://github.com/samik3k/mu_online_lgnd/commit/b5ba65fb0572b74850ef88e6582869e93d567b8c
 
 ## Common.lib
