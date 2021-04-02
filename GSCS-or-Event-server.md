@@ -23,4 +23,4 @@ So just copy GameServer.exe to GameServer_CastleSiege.exe
 4. Optional you can change ConsoleTitle
 
 # Step 4: client
-If your server is a sub-server, edit serverlist_bmd
+If your server is a sub-server, edit serverlist.bmd
