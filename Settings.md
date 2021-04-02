@@ -646,8 +646,6 @@
 | GameServer.ShutdownCheck | | |
 | GameServer.SkillBlessStrenghtenerFix | | |
 | GameServer.SkillCheckEnabled | | |
-| GameServer.SkillCheckEnabled | | |
-| GameServer.SkillCheckEnabled | | |
 | GameServer.SpawnMonsterTime | | |
 | GameServer.StackExpirableItemsOnLoot | | |
 | GameServer.TempDualWeaponDmg1 | | |
@@ -990,15 +988,9 @@
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
 | Mix.GreaterSpellStonePriceDivision | | |
-| Mix.GreaterSpellStonePriceDivision | | |
-| Mix.GreaterSpellStonePriceDivision | | |
 | Mix.GreaterSpellStoneRate | | |
 | Mix.LesserSpellStonePriceDivision | | |
-| Mix.LesserSpellStonePriceDivision | | |
-| Mix.LesserSpellStonePriceDivision | | |
 | Mix.LesserSpellStoneRate | | |
-| Mix.MediumSpellStonePriceDivision | | |
-| Mix.MediumSpellStonePriceDivision | | |
 | Mix.MediumSpellStonePriceDivision | | |
 | Mix.MediumSpellStoneRate | | |
 | Mix.SealedBloodAngelExcellentMax | | |
@@ -1078,8 +1070,6 @@
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
 | Network.BindIP | | |
-| Network.MaxConnectionPerIP | | |
-| Network.MaxConnectionPerIP | | |
 | Network.MaxConnectionPerIP | | |
 
 </p>
@@ -1307,8 +1297,6 @@
 | Skill.ElementalImmuneI | | |
 | Skill.ElementalImmuneII | | |
 | Skill.EnergyCheck | | |
-| Skill.EnergyCheck | | |
-| Skill.EnergyCheck | | |
 | Skill.FireScreamExplosionRate | | |
 | Skill.FixPowersOnBuff | | |
 | Skill.HasteRWDurationAdd | | |
@@ -1320,8 +1308,6 @@
 | Skill.IronDefenseValue1 | | |
 | Skill.IronDefenseValue2 | | |
 | Skill.LeadershipCheck | | |
-| Skill.LeadershipCheck | | |
-| Skill.LeadershipCheck | | |
 | Skill.MagicArrowProjectiles | | |
 | Skill.MagicArrowSplashDamage | | |
 | Skill.MagicArrowSplashDistance | | |
@@ -1331,13 +1317,7 @@
 | Skill.ManaShieldCastleSiegeLimit | | |
 | Skill.ManaShieldLimit | | |
 | Skill.MultiAttackCount | | |
-| Skill.MultiAttackCount | | |
-| Skill.MultiAttackCount | | |
 | Skill.MultiAttackNew | | |
-| Skill.MultiAttackNew | | |
-| Skill.MultiAttackNew | | |
-| Skill.MultiAttackTime | | |
-| Skill.MultiAttackTime | | |
 | Skill.MultiAttackTime | | |
 | Skill.ParalizeDebuffRate | | |
 | Skill.PlasmaBallAttackCount | | |
@@ -1357,8 +1337,6 @@
 | Skill.SleepLimit | | |
 | Skill.SleepLimitTime | | |
 | Skill.SleepReuseTime | | |
-| Skill.SplashDamagePercent | | |
-| Skill.SplashDamagePercent | | |
 | Skill.SplashDamagePercent | | |
 
 </p>
@@ -1440,11 +1418,7 @@
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
 | Trade.Enabled | | |
-| Trade.Enabled | | |
-| Trade.Enabled | | |
 | Trade.MaxWaitInterval | | |
-| Trade.MaxZen | | |
-| Trade.MaxZen | | |
 | Trade.MaxZen | | |
 
 </p>
