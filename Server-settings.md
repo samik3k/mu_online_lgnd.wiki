@@ -61,7 +61,7 @@
 | ArkaWar.MinGuilds | 0 | |
 | ArkaWar.RegisterMaxMembers | 0 | |
 | ArkaWar.RegisterMinMembers | 0 | |
-| ArkaWar.Server | 9999 | |
+| ArkaWar.Server | 9999 | ServerId for ArkaWar |
 
 </p>
 </details>
