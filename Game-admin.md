@@ -45,3 +45,15 @@ WHERE `char_id` = 'your_character_id';
 
 </p>
 </details>
+<details>
+<summary>Buff</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| up | .buff up #id #duration(min) #value | |
+| all | .buff all #id #duration(min) #value | |
+| to | .buff to #id #duration(min) #value | |
+
+</p>
+</details>
