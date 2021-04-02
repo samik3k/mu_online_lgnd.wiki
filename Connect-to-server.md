@@ -2,9 +2,9 @@
 You need to add rows in DB:
 ```sql
 INSERT INTO mu_online_game.settings VALUES
-(0, "GameServer.Active", 1), # turn on gameserver
-(0, "Account.ConnectCheckTime", 180), # time to login
-(0, "Network.MaxConnectionPerIP", 10); # max connections from ip
+(0, 'GameServer.Active', 1), # turn on gameserver
+(0, 'Account.ConnectCheckTime', 180), # time to login
+(0, 'Network.MaxConnectionPerIP', 10); # max connections from ip
 ```
 
 # Client side
@@ -20,8 +20,12 @@ Current game version and serial in db:\
 Dont change for now, it's pointless coz server unplayble.
 
 Gameserver part stored in games.settings:\
-`0,GameServer.Serial,jw45af7xf4wxj198`\
-`0,GameServer.Version,1.07.17`\
+
+```sql
+INSERT INTO mu_online_game.settings VALUES
+(0, 'GameServer.Serial', 'jw45af7xf4wxj198'),
+(0, 'GameServer.Version', '1.07.17');
+```
 _Without this part gs will crash_
 
 # EndDec encryption
