@@ -14,7 +14,7 @@ But i didnt run bjam.exe.\
 But you need to install **ATL** from **vs installer**.\
 And add libs + include to project Game.
 
-P.S. ATL path\
+ATL path for my system\
 include: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\include;\
 libs: C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\VC\Tools\MSVC\14.16.27023\atlmfc\lib\x86;\
 After, `you cant build porject`, you will be getting errors and warnings.\
