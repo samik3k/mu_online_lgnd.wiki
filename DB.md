@@ -21,12 +21,12 @@ I added some new columns in tables:
 Maybe i missed some additions, dont remember :D
 
 # Structure
-**characters** => this for players data, items, skill, guild and other player stuff\
+`mu_online_characters` => this for players data, items, skill, guild and other player stuff\
 So, if you change something with player or run event, all data get in this db.
 
-**game** => this have probably full data folder from webzen server (mostly static)\
-**log** => all logs\
-**login** => accounts, security and serverlist data
+`mu_online_game` => this have probably full data folder from webzen server (mostly static)\
+`mu_online_log` => all logs\
+`mu_online_login` => accounts, security and serverlist data
 
 # Queries
 ## Create account
@@ -35,9 +35,8 @@ So, if you change something with player or run event, all data get in this db.
 `VALUES ('user2', SHA2(CONCAT("user2", ":", "123456"), 256), 'user2@email.com', '12digitsphra', NOW(), 1500434821, 1);`
 
 ## Server signal
-https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reloads-examples.sql
-
-You can add lines in game.server_signal to ask server to do something, but it slow, faster to reload gameserver for now.\
+https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reloads-examples.sql\
+You can add lines in `mu_online_game.server_signal` to ask server to do something, but it slow, faster to reload gameserver for now.\
 Anyway didnt checked with admin commands.
 
 # Data in DB
