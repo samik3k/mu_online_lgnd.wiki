@@ -2,7 +2,7 @@
 So you need to add to 2 tables data:
 1. You need to add (your_new_server_id, world), for each world that would be on this server:
 ```sql
-INSERT INTO `mu_online_login`.`world_server` VALUES ('your_new_server_id', 'world');
+INSERT INTO mu_online_login.world_server VALUES ('your_new_server_id', 'world');
 ```
 2. You need to add row in server list:
 ```sql
