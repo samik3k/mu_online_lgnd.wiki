@@ -44,6 +44,6 @@ To copy monsters from one server to another (this is one query):\
 respawn_time_min, respawn_time_max, respawn_id, move_distance, npc_function, item_bag, script_name, elemental_attribute, disabled, quantity from mu_online_game.monster where 1 and 'your_awesome_where_expression';`
 
 # Step 6: server settings
-To copy all settings from some server:\
+To copy all settings from some server:
 ```insert into mu_online_game.settings\
-select your_new_server_id, `key`, `value` from mu_online_game.settings where server = 'server_id'```
+select your_new_server_id, key, value from mu_online_game.settings where server = 'server_id'```
