@@ -36,7 +36,7 @@ WHERE `char_id` = 'your_character_id';
 | --- | --- | --- |
 | normal | .item normal #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
 | add | .item add #count #type #index #lvl #dur #skill #luck #opt #exe #anc | |
-| show | | |
+| show | .item show | |
 | hide | .item hide #count #type #index #lvl #dur #skill #luck #opt #duration #looting | |
 | remove | .item remove #owner | |
 | pentagram | .item pentagram #type #index #level #sock1 #sock2 #sock3 #sock4 #sock5 #sockbonus | |
@@ -165,6 +165,17 @@ WHERE `char_id` = 'your_character_id';
 | regmember | .arcawar regmember &lt;member> | |
 | regsign | .arcawar regsign &lt;guild> #count | |
 | reload | .arcawar reload | |
+
+</p>
+</details>
+<details>
+<summary>Quest</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| state | .quest state &lt;name> #id #state | |
+| killcount | .quest killcount &lt;name> #id #slot #count | |
 
 </p>
 </details>
