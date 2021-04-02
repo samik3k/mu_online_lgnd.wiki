@@ -9,9 +9,9 @@ _display_in_client_?_ is 0 or 1\
 _default_world_of_this_server_ no need to set mostly, coz you always will be going to specified world\
 _x_ and _y_ simply 75
 _type_ is\
-> SERVER_TYPE_PVP = 0,
-> SERVER_TYPE_NO_PVP = 1,
-> SERVER_TYPE_GOLDEN_PVP = 2,
+> SERVER_TYPE_PVP = 0,\
+> SERVER_TYPE_NO_PVP = 1,\
+> SERVER_TYPE_GOLDEN_PVP = 2,\
 > SERVER_TYPE_GOLDEN_NO_PVP = 3
 
 PS: table `mu_online_login.world_server` no need any rows if you have 1 server
