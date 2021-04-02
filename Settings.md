@@ -1260,82 +1260,82 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Skill.AbsorbHPRate | | |
-| Skill.AbsorbSDRate | | |
-| Skill.ArchangelWillDamage | | |
-| Skill.ArchangelWillDuration | | |
-| Skill.ArchangelWillSkillDamage | | |
-| Skill.BastionRate | | |
-| Skill.BastionReduction | | |
-| Skill.BastionSD | | |
-| Skill.BlindAdd | | |
-| Skill.BlindDiv | | |
-| Skill.BlindTime | | |
-| Skill.BlindValue | | |
-| Skill.BloodHowlingDamage | | |
-| Skill.BloodHowlingDuration | | |
-| Skill.BloodHowlingRate | | |
-| Skill.BossDebuffBlow | | |
-| Skill.BurstRWDurationAdd | | |
-| Skill.BurstRWDurationDiv | | |
-| Skill.BurstRWEffect1Div | | |
-| Skill.BurstRWEffect2Div | | |
-| Skill.CircleShieldDuration | | |
-| Skill.CircleShieldReduceAG | | |
-| Skill.CircleShieldReduceAGRate | | |
-| Skill.CureBuffRate | | |
-| Skill.DarkPlasmaAttackDistance | | |
-| Skill.DarkPlasmaAttackSpeed | | |
-| Skill.DarkPlasmaTargetCount | | |
-| Skill.DetectionRange | | |
-| Skill.EarthPrisonStunRate | | |
-| Skill.ElementalBerserkerI | | |
-| Skill.ElementalBerserkerIDamage | | |
-| Skill.ElementalBerserkerIDefense | | |
-| Skill.ElementalImmuneI | | |
-| Skill.ElementalImmuneII | | |
-| Skill.EnergyCheck | | |
-| Skill.FireScreamExplosionRate | | |
-| Skill.FixPowersOnBuff | | |
-| Skill.HasteRWDurationAdd | | |
-| Skill.HasteRWDurationDiv | | |
-| Skill.HasteRWEffect1Div | | |
-| Skill.HasteRWEffect2Div | | |
-| Skill.IllusionDuration | | |
-| Skill.IronDefenseDuration | | |
-| Skill.IronDefenseValue1 | | |
-| Skill.IronDefenseValue2 | | |
-| Skill.LeadershipCheck | | |
-| Skill.MagicArrowProjectiles | | |
-| Skill.MagicArrowSplashDamage | | |
-| Skill.MagicArrowSplashDistance | | |
-| Skill.MagicArrowSplashTargets | | |
-| Skill.MagicPinExplosionDamage | | |
-| Skill.MagicPinExplosionRate | | |
-| Skill.ManaShieldCastleSiegeLimit | | |
-| Skill.ManaShieldLimit | | |
-| Skill.MultiAttackCount | | |
-| Skill.MultiAttackNew | | |
-| Skill.MultiAttackTime | | |
-| Skill.ParalizeDebuffRate | | |
-| Skill.PlasmaBallAttackCount | | |
-| Skill.PlasmaBallAttackDistance | | |
-| Skill.PlasmaBallAttackSpeed | | |
-| Skill.PlasmaBallMoveDistance | | |
-| Skill.PlasmaBallMoveSpeed | | |
-| Skill.PlasmaBallTargetCount | | |
-| Skill.PoisonArrowDebuffRate | | |
-| Skill.PunishFirstHit | | |
-| Skill.PunishFrequencyPVM | | |
-| Skill.PunishFrequencyPVP | | |
-| Skill.PunishMaxDamage | | |
-| Skill.PunishRatePVM | | |
-| Skill.PunishRatePVP | | |
-| Skill.ReflectLimit | | |
-| Skill.SleepLimit | | |
-| Skill.SleepLimitTime | | |
-| Skill.SleepReuseTime | | |
-| Skill.SplashDamagePercent | | |
+| Skill.AbsorbHPRate | 0 | |
+| Skill.AbsorbSDRate | 0 | |
+| Skill.ArchangelWillDamage | 0 | |
+| Skill.ArchangelWillDuration | 0 | |
+| Skill.ArchangelWillSkillDamage | 0| |
+| Skill.BastionRate | 0 | |
+| Skill.BastionReduction | 0 | |
+| Skill.BastionSD | 0 | |
+| Skill.BlindAdd | 0 | |
+| Skill.BlindDiv | 0 | |
+| Skill.BlindTime | 0 | |
+| Skill.BlindValue | 0 | |
+| Skill.BloodHowlingDamage | 0 | |
+| Skill.BloodHowlingDuration | 0 | |
+| Skill.BloodHowlingRate | 0 | |
+| Skill.BossDebuffBlow | 0 | |
+| Skill.BurstRWDurationAdd | 0 | |
+| Skill.BurstRWDurationDiv | 0 | |
+| Skill.BurstRWEffect1Div | 0 | |
+| Skill.BurstRWEffect2Div | 0 | |
+| Skill.CircleShieldDuration | 0 | |
+| Skill.CircleShieldReduceAG | 0 | |
+| Skill.CircleShieldReduceAGRate | 0 | |
+| Skill.CureBuffRate | 0 | |
+| Skill.DarkPlasmaAttackDistance | 8 | |
+| Skill.DarkPlasmaAttackSpeed | 5 | |
+| Skill.DarkPlasmaTargetCount | 5 | |
+| Skill.DetectionRange | 0 | |
+| Skill.EarthPrisonStunRate | 0 | |
+| Skill.ElementalBerserkerI | 0 | |
+| Skill.ElementalBerserkerIDamage | 0 | |
+| Skill.ElementalBerserkerIDefense | 0 | |
+| Skill.ElementalImmuneI | 0 | |
+| Skill.ElementalImmuneII | 0 | |
+| Skill.EnergyCheck | 1 | |
+| Skill.FireScreamExplosionRate | 0 | |
+| Skill.FixPowersOnBuff | 0 | |
+| Skill.HasteRWDurationAdd | 0 | |
+| Skill.HasteRWDurationDiv | 0 | |
+| Skill.HasteRWEffect1Div | 0 | |
+| Skill.HasteRWEffect2Div | 0 | |
+| Skill.IllusionDuration | 0 | |
+| Skill.IronDefenseDuration | 0 | |
+| Skill.IronDefenseValue1 | 0 | |
+| Skill.IronDefenseValue2 | 0 | |
+| Skill.LeadershipCheck | 1 | |
+| Skill.MagicArrowProjectiles | 0 | |
+| Skill.MagicArrowSplashDamage | 0 | |
+| Skill.MagicArrowSplashDistance | 0 | |
+| Skill.MagicArrowSplashTargets | 0 | |
+| Skill.MagicPinExplosionDamage | 0 | |
+| Skill.MagicPinExplosionRate | 0 | |
+| Skill.ManaShieldCastleSiegeLimit | 0 | |
+| Skill.ManaShieldLimit | 0 | |
+| Skill.MultiAttackCount | 40 | |
+| Skill.MultiAttackNew | 1 | |
+| Skill.MultiAttackTime | 100 | |
+| Skill.ParalizeDebuffRate | 0 | |
+| Skill.PlasmaBallAttackCount | 0 | |
+| Skill.PlasmaBallAttackDistance | 0 | |
+| Skill.PlasmaBallAttackSpeed | 0 | |
+| Skill.PlasmaBallMoveDistance | 0 | |
+| Skill.PlasmaBallMoveSpeed | 0 | |
+| Skill.PlasmaBallTargetCount | 0 | |
+| Skill.PoisonArrowDebuffRate | 0 | |
+| Skill.PunishFirstHit | 0 | |
+| Skill.PunishFrequencyPVM | 0 | |
+| Skill.PunishFrequencyPVP | 0 | |
+| Skill.PunishMaxDamage | 0 | |
+| Skill.PunishRatePVM | 0 | |
+| Skill.PunishRatePVP | 0 | |
+| Skill.ReflectLimit | 25 | |
+| Skill.SleepLimit | 70 | |
+| Skill.SleepLimitTime | 70 | |
+| Skill.SleepReuseTime | 1000 | |
+| Skill.SplashDamagePercent | 100 | |
 
 </p>
 </details>
@@ -1345,18 +1345,18 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| SkillTeleport.StateAttack0 | | |
-| SkillTeleport.StateAttack1 | | |
-| SkillTeleport.StateAttack2 | | |
-| SkillTeleport.StateAttack3 | | |
-| SkillTeleport.StateRemoveVP0 | | |
-| SkillTeleport.StateRemoveVP1 | | |
-| SkillTeleport.StateRemoveVP2 | | |
-| SkillTeleport.StateRemoveVP3 | | |
-| SkillTeleport.StateTime0 | | |
-| SkillTeleport.StateTime1 | | |
-| SkillTeleport.StateTime2 | | |
-| SkillTeleport.StateTime3 | | |
+| SkillTeleport.StateAttack0 | 0 | |
+| SkillTeleport.StateAttack1 | 0 | |
+| SkillTeleport.StateAttack2 | 0 | |
+| SkillTeleport.StateAttack3 | 0 | |
+| SkillTeleport.StateRemoveVP0 | 0 | |
+| SkillTeleport.StateRemoveVP1 | 0 | |
+| SkillTeleport.StateRemoveVP2 | 0 | |
+| SkillTeleport.StateRemoveVP3 | 0 | |
+| SkillTeleport.StateTime0 | 0 | |
+| SkillTeleport.StateTime1 | 0 | |
+| SkillTeleport.StateTime2 | 0 | |
+| SkillTeleport.StateTime3 | 0 | |
 
 </p>
 </details>
@@ -1366,8 +1366,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| SpecialMap.CharacterCount | | |
-| SpecialMap.PVP | | |
+| SpecialMap.CharacterCount | 0 | |
+| SpecialMap.PVP | 0 | |
 
 </p>
 </details>
@@ -1377,12 +1377,12 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| SwampOfDarkness.BattleTime | | |
-| SwampOfDarkness.BossAppearTime | | |
-| SwampOfDarkness.ClosedTimeMax | | |
-| SwampOfDarkness.ClosedTimeMin | | |
-| SwampOfDarkness.Enabled | | |
-| SwampOfDarkness.MaxPlayers | | |
+| SwampOfDarkness.BattleTime | 0 | |
+| SwampOfDarkness.BossAppearTime | 0 | |
+| SwampOfDarkness.ClosedTimeMax | 0 | |
+| SwampOfDarkness.ClosedTimeMin | 0 | |
+| SwampOfDarkness.Enabled | 0 | |
+| SwampOfDarkness.MaxPlayers | 0 | |
 
 </p>
 </details>
@@ -1392,9 +1392,9 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| TeleportCoordinateBuff | | |
-| TeleportFix | | |
-| TeleportRestrictBuff | | |
+| TeleportCoordinateBuff | 57 241 | |
+| TeleportFix | 1 | |
+| TeleportRestrictBuff | 61 72 146 147 | |
 
 </p>
 </details>
@@ -1404,8 +1404,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| TormentedSquare.Enabled | | |
-| TormentedSquareSurvival.Enabled | | |
+| TormentedSquare.Enabled | 0 | |
+| TormentedSquareSurvival.Enabled | 0 | |
 
 </p>
 </details>
@@ -1415,9 +1415,9 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Trade.Enabled | | |
+| Trade.Enabled | 1 | |
 | Trade.MaxWaitInterval | | |
-| Trade.MaxZen | | |
+| Trade.MaxZen | 999999999 | |
 
 </p>
 </details>
@@ -1427,8 +1427,8 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Transaction.DuplicatedSerialDelete | | |
-| Transaction.SharedDuplicatedSerialDelete | | |
+| Transaction.DuplicatedSerialDelete | 0 | |
+| Transaction.SharedDuplicatedSerialDelete | 0 | |
 
 </p>
 </details>
@@ -1438,9 +1438,9 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| Transfer.Enabled | | |
-| Transfer.PartyServer | | |
-| Transfer.Server | | |
+| Transfer.Enabled | 0| |
+| Transfer.PartyServer | -1 | |
+| Transfer.Server | -1 | |
 
 </p>
 </details>
@@ -1450,18 +1450,18 @@
 
 | Key | Default value | Desciprtion |
 | --- | --- | --- |
-| WorldBoss.AOERange | | |
-| WorldBoss.Enabled | | |
-| WorldBoss.GuildPK | | |
-| WorldBoss.IncreaseDamagePerPoint | | |
-| WorldBoss.ItemBag | | |
-| WorldBoss.MaxPKPoints | | |
-| WorldBoss.NormalRespawn | | |
-| WorldBoss.PKGAP | | |
-| WorldBoss.PKRange | | |
-| WorldBoss.RequiredPlayer | | |
-| WorldBoss.RequiredPointsToAttack | | |
-| WorldBoss.StartNotification | | |
+| WorldBoss.AOERange | 0 | |
+| WorldBoss.Enabled | 0 | |
+| WorldBoss.GuildPK | 0 | |
+| WorldBoss.IncreaseDamagePerPoint | 0 | |
+| WorldBoss.ItemBag | '' | |
+| WorldBoss.MaxPKPoints | 0 | |
+| WorldBoss.NormalRespawn | 0 | |
+| WorldBoss.PKGAP | 0 | |
+| WorldBoss.PKRange | 0 | |
+| WorldBoss.RequiredPlayer | 0 | |
+| WorldBoss.RequiredPointsToAttack | 0 | |
+| WorldBoss.StartNotification | 0 | |
 
 </p>
 </details>
