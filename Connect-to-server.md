@@ -35,4 +35,4 @@ Look in client source for:
 * `static const BYTE key_final`
 
 Find same (example `static const uint8 key_1`) in server source, replace.\
-You need to replace all 3 variables. **EncDec.h** file in both sources.
+You need to replace `all 3 variables`. **EncDec.h** file in both sources.
