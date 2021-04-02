@@ -29,20 +29,17 @@ So, if you change something with player or run event, all data get in this db.
 **login** => accounts, security and serverlist data
 
 # Queries
-Create account:
-
+Create account:\
 `INSERT INTO mu_online_login.accounts`
 `(account, password, email, security_code, register, golden_channel, secured)`
 `VALUES ('user2', SHA2(CONCAT("user2", ":", "123456"), 256), 'user2@email.com', '12digitsphra', NOW(), 1500434821, 1);`
 
-Server signal:
+Server signal:\
 https://github.com/huesoamz/Lgd-Server/blob/main/Databases/server-signals-reloads-examples.sql
 
-You can add lines in game.server_signal to ask server to do something, but it slow, faster to reload gameserver for now.
-
+You can add lines in game.server_signal to ask server to do something, but it slow, faster to reload gameserver for now.\
 Anyway didnt checked with admin commands.
 
 # Data in DB
-I didnt delete test account or test characters.
-
+I didnt delete test account or test characters.\
 Current test account: user 123456
