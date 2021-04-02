@@ -1,10 +1,14 @@
 # Step 1: add in db
 So you need to add to 2 tables data:
 1. You need to add (your_new_server_id, world), for each world that would be on this server:\
-`insert into mu_online_login.world_server values ('your_new_server_id', 'world');`
+```
+insert into mu_online_login.world_server values ('your_new_server_id', 'world');
+```
 2. You need to add row in server list:\
-`insert into mu_online_login.server_list values`\
-`('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display_in_client_?', 0, 'default_world_of_this_server', 'x', 'y', 'server_type');`
+```
+insert into mu_online_login.server_list values\
+('your_new_server_id', 'your_new_server_id', 'name', 'port', 'ip', 'display_in_client_?', 0, 'default_world_of_this_server', 'x', 'y', 'server_type');
+```
 3. For dummies:\
 _ip_ localhost ip '127.0.0.1'\
 _display_in_client_?_ is 0 or 1\
@@ -47,5 +51,5 @@ respawn_time_min, respawn_time_max, respawn_id, move_distance, npc_function, ite
 To copy all settings from some server:
 ```
 insert into mu_online_game.settings\
-select your_new_server_id, `key`, `value` from mu_online_game.settings where server = 'server_id'
+select `your_new_server_id`, `key`, `value` from mu_online_game.settings where server = 'server_id'
 ```
