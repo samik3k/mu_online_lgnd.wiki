@@ -48,7 +48,8 @@ To copy monsters from one server to another (this is one query):
 ```sql
 INSERT INTO mu_online_game.monster
 SELECT `your_new_server_id`, `id`, `type`, `name`, `world`, `x1`, `y1`, `x2`, `y2`, `direction`, `spawn_delay`, `spawn_distance`,
-`respawn_time_min`, `respawn_time_max`, `respawn_id`, `move_distance`, `npc_function`, `item_bag`, `script_name`, `elemental_attribute`, `disabled`, `quantity` FROM mu_online_game.monster WHERE 1 AND your_awesome_where_expression;
+`respawn_time_min`, `respawn_time_max`, `respawn_id`, `move_distance`, `npc_function`, `item_bag`, `script_name`, `elemental_attribute`, `disabled`, `quantity`
+FROM mu_online_game.monster WHERE 1 AND your_awesome_where_expression;
 ```
 your_awesome_where_expression - is like `type = 0 AND world = 1` to select needed rows to copy or update
 
