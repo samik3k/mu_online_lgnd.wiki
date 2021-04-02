@@ -3,11 +3,11 @@
 2. Run bootstrap.bat
 3. Run b2.exe\
 You can read [b2 options](https://boostorg.github.io/build/manual/master/index.html) and
-set only needed options, anyway builded it have 2gb space
+set only needed options, anyway compiled it have 2gb space
 4. Run bjam.exe
 5. In the visual studio right click in your project(example MainUpdated) and go to Properties
 6. In the left panel go to C/C++ directories and in the Additional Include directories add\
-the C:\Boost folder and in Additinal Library Directories add the C:\Boost\Stage\Lib (under Linker)
+the C:\Boost folder and in Additional Library Directories add the C:\Boost\Stage\Lib (under Linker)
 7. Now you can compile the project
 
 # vs2019 + boost 1.75
@@ -25,4 +25,4 @@ They easy to fix, but you can check my commit:\
 https://github.com/samik3k/mu_online_lgnd/commit/b5ba65fb0572b74850ef88e6582869e93d567b8c
 
 ## Common.lib
-If you have error on compilation, just buiild Common first, then other 4 project
+If you have error on compilation, just build Common first, then other 4 project
