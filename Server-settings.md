@@ -11,7 +11,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Account</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Account.ConnectCheckResetOnAction | 0 | |
 | Account.ConnectCheckTime | 180 | Timeout before discconect (in seconds) |
@@ -34,7 +34,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>AntiHack</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | AntiHack.CoordinateAttackCheck | 0 | |
 | AntiHack.CoordinateVerify | 0 | |
@@ -63,7 +63,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>ArkaWar</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | ArkaWar.DamageReductionAlly | 0 | |
 | ArkaWar.DamageReductionEnemy | 0 | |
@@ -78,7 +78,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Barracks</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Barracks.MoveCost | 0 | |
 | Barracks.MoveEnabled | 1 | |
@@ -91,7 +91,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>BloodCastle</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | BloodCastle.DeliverWeaponTime | 0 | |
 | BloodCastle.Enabled | 0 | |
@@ -104,7 +104,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>CashShop</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | CashShop.BannerDir | '000.2015.002' | |
 | CashShop.BannerDirTest | '' | |
@@ -133,7 +133,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>CastleDeep</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | CastleDeep.Enabled | 0 | |
 </p>
@@ -142,7 +142,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>CastleSiege</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | CastleSiege.CrownTime | 0 | |
 | CastleSiege.Enabled | 0 | |
@@ -162,7 +162,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>ChaosCastle</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | ChaosCastle.Enabled | 0 | |
 | ChaosCastle.SurvivalMaxPerPC | 0 | |
@@ -174,7 +174,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Character</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Character.AGAutorecuperationCount | 0 | |
 | Character.AGAutorecuperationCountRest | 0 | |
@@ -290,7 +290,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>CheatScan</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | CheatScan.Ban | 0 | |
 | CheatScan.Count | 0 | |
@@ -304,7 +304,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>ComboCheck</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | ComboCheck.Count | 0 | |
 | ComboCheck.DatabaseLog | 0 | |
@@ -319,7 +319,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Command</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Command.AddStat.Cost | 0 | |
 | Command.AddStat.Enabled | 0 | |
@@ -343,7 +343,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Common</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Common.FenrirRepairRate | 0 | |
 | Common.ItemDrop.ExeMaxOption | 2 | |
@@ -386,7 +386,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Crywolf</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Crywolf.AIChange.Time | 0 | |
 | Crywolf.Altar.ContractValidationTime | 0 | |
@@ -410,7 +410,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>CustomBoss</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | CustomBoss.SummonCount | 0 | |
 | CustomBoss.SummonDespawnTime | 0 | |
@@ -422,7 +422,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>DevilSquare</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | DevilSquare.Enabled | 0 | |
 
@@ -432,7 +432,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Doppelganger</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Doppelganger.Enabled | 0 | |
 | Doppelganger.MonsterSpeed | 0 | |
@@ -445,7 +445,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Duel</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Duel.BuffDisabled | 0 | |
 | Duel.Classic | 0 | |
@@ -467,7 +467,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Dungeon</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Dungeon.Duration | 0 | |
 | Dungeon.Enabled | 0 | |
@@ -486,7 +486,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>DungeonRace</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | DungeonRace.Enabled | 999 | |
 | DungeonRace.Reward | '' | |
@@ -497,7 +497,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Event</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Event.KillRankingEnabled | 0 | |
 | Event.TimeRankingEnabled | 0 | |
@@ -509,7 +509,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Evomon</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Evomon.Enabled | 0 | |
 | Evomon.PartyReward | 0 | |
@@ -522,7 +522,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Friend</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Friend.AddMinLevel | 0 | |
 | Friend.Enabled | 0 | |
@@ -536,7 +536,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>GameServer</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | GameServer.Active | 0 | |
 | GameServer.AdministratorAuthorization | 0 | |
@@ -695,7 +695,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Gen</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Gen.ChangeFamilyTime | 0 | |
 | Gen.JoinMinLevel | 0 | |
@@ -709,7 +709,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>GoblinPoint</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | GoblinPoint.Enabled | 0 | |
 | GoblinPoint.KillTime | 0 | |
@@ -722,7 +722,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Guild</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Guild.Alliance.CastleSiegeCheck | 0 | |
 | Guild.Alliance.Gens | 0 | |
@@ -762,7 +762,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>HappyHour</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | HappyHour.DropAdd | 0 | |
 | HappyHour.ExperienceAdd | 0 | |
@@ -773,7 +773,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Harmony</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Harmony.Enabled | 0 | |
 | Harmony.OnAncient | 0 | |
@@ -790,7 +790,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Helper</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Helper.AutoLootEnabled | 0 | |
 | Helper.BuffItemUseCheck | 0 | |
@@ -804,7 +804,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>ImperialFortress</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | ImperialFortress.Day | -1 | |
 | ImperialFortress.Enabled | 0 | |
@@ -828,7 +828,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>ItemUpgrade</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | ItemUpgrade.SuccessRate10 | 60 | |
 | ItemUpgrade.SuccessRate11 | 60 | |
@@ -843,7 +843,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>JewelBingo</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | JewelBingo.Enabled | 0 | |
 | JewelBingo.RequiredTicket | 0 | |
@@ -861,7 +861,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Kanturu</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Kanturu.Enabled | 0 | |
 | Kanturu.MaxPlayers | 0 | |
@@ -874,7 +874,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Kick</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Kick.Enabled | 0 | |
 | Kick.Type | 0 | |
@@ -885,7 +885,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Kundun</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Kundun.RefillHp | 0 | |
 | Kundun.RefillHpSec | 0 | |
@@ -897,7 +897,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>LabyrinthOfDimensions</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | LabyrinthOfDimensions.DayFirstScore | 0 | |
 | LabyrinthOfDimensions.GoblinScore | 0 | |
@@ -920,7 +920,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>LastManStanding</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | LastManStanding.Classic | 0 | |
 | LastManStanding.DamageReduction | 0 | |
@@ -939,7 +939,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Log</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Log.DamagePVP | 0 | |
 | Log.DamagePVPToDB | 0 | |
@@ -950,7 +950,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>LosttowerRace</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | LosttowerRace.Enabled | 999 | |
 | LosttowerRace.Reward | '' | |
@@ -961,7 +961,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>LuckyItem</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | LuckyItem.Fix | 0 | |
 | LuckyItem.FixCount | 0 | |
@@ -972,7 +972,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Majestic</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | MajesticAddDamageNormal | 1 | |
 | MajesticSkillDamageNormal | 1 | |
@@ -983,7 +983,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>MiniBomb</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | MiniBomb.ClearScore | 0 | |
 | MiniBomb.Enabled | 0 | |
@@ -1000,7 +1000,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Mix</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Mix.GreaterSpellStonePriceDivision | 50000 | |
 | Mix.GreaterSpellStoneRate | 0 | |
@@ -1026,7 +1026,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>MonsterSoul</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | MonsterSoul.DurationTime | 0 | |
 | MonsterSoul.PurchaseAmount | 0 | |
@@ -1037,7 +1037,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>MossMerchant</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | MossMerchant.Enabled | 1 | |
 | MossMerchant.ItemBag.Bow | '' | |
@@ -1052,7 +1052,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>MuRoomy</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | MuRoomy.Enabled | 0 | |
 | MuRoomy.RewardMoneyAmount | 0 | |
@@ -1065,7 +1065,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Muun</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Muun.Attack.Delay | 0 | |
 | Muun.Attack.Enabled | 0 | |
@@ -1082,7 +1082,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Network</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Network.BindIP | 0.0.0.0 | |
 | Network.MaxConnectionPerIP | 10 | |
@@ -1093,7 +1093,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>NixiesLake</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | NixiesLake.BattleTime | 0 | |
 | NixiesLake.BossRecoveryPercent | 0 | |
@@ -1115,7 +1115,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>NumericBaseball</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | NumericBaseball.Enabled | 0 | |
 | NumericBaseball.RequiredTicket | 0 | |
@@ -1134,7 +1134,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Option380</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Option380.Enabled | 0 | |
 | Option380.Price | 0 | |
@@ -1148,7 +1148,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Party</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Party.AllowDifGens | 0 | |
 | Party.AllowPK | 0 | |
@@ -1177,7 +1177,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>PersonalStore</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | PersonalStore.Disconnect | 0 | |
 | PersonalStore.Enabled | 0 | |
@@ -1193,7 +1193,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Radiance</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Radiance.BindingDuration | 5 | |
 | Radiance.BleedingDuration | 10 | |
@@ -1209,7 +1209,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Raklion</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Raklion.Enabled | 0 | |
 | Raklion.FailTimeMax | 0 | |
@@ -1223,7 +1223,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Refuge</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Refuge.MoveCost | 0 | |
 | Refuge.MoveEnabled | 1 | |
@@ -1236,7 +1236,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>SantaVillage</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | SantaVillage.CheckSeason | 0 | |
 | SantaVillage.Enabled | 0 | |
@@ -1251,7 +1251,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Scramble</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Scramble.Enabled | 999 | |
 | Scramble.RepeatWordCount | 0 | |
@@ -1264,7 +1264,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>SecretShop</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | SecretShop.List | '' | |
 | SecretShop.WarpTime | 0 | |
@@ -1275,7 +1275,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Skill</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Skill.AbsorbHPRate | 0 | |
 | Skill.AbsorbSDRate | 0 | |
@@ -1360,7 +1360,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>SkillTeleport</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | SkillTeleport.StateAttack0 | 0 | |
 | SkillTeleport.StateAttack1 | 0 | |
@@ -1381,7 +1381,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>SpecialMap</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | SpecialMap.CharacterCount | 0 | |
 | SpecialMap.PVP | 0 | |
@@ -1392,7 +1392,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>SwampOfDarkness</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | SwampOfDarkness.BattleTime | 0 | |
 | SwampOfDarkness.BossAppearTime | 0 | |
@@ -1407,7 +1407,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Teleport</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | TeleportCoordinateBuff | 57 241 | |
 | TeleportFix | 1 | |
@@ -1419,7 +1419,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>SpecialMap</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | TormentedSquare.Enabled | 0 | |
 | TormentedSquareSurvival.Enabled | 0 | |
@@ -1430,7 +1430,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Trade</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Trade.Enabled | 1 | |
 | Trade.MaxWaitInterval | 0 | |
@@ -1442,7 +1442,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Transaction</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Transaction.DuplicatedSerialDelete | 0 | |
 | Transaction.SharedDuplicatedSerialDelete | 0 | |
@@ -1453,7 +1453,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Transfer</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | Transfer.Enabled | 0| |
 | Transfer.PartyServer | -1 | |
@@ -1465,7 +1465,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>WorldBoss</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | WorldBoss.AOERange | 0 | |
 | WorldBoss.Enabled | 0 | |
@@ -1486,7 +1486,7 @@ INSERT INTO mu_online_game.settings VALUES ('serverId', 'key', 'value');
 <summary>Misc</summary>
 <p>
 
-| Key | Default value | Desciprtion |
+| Key | Default value | Description |
 | --- | --- | --- |
 | AttackRangeTolerance | 0 | |
 | AttackTime.NullKick | 0 | |
