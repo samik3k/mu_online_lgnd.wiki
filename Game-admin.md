@@ -179,3 +179,48 @@ WHERE `char_id` = 'your_character_id';
 
 </p>
 </details>
+<details>
+<summary>Other commands</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| kick | .kick &lt;name> #time(min) | |
+| event | .event #id #invasion #time #notify_time | |
+| stopevent | .stopevent #id #invasion | |
+| mute | .mute &lt;name> #time | |
+| restrict | .restrict &lt;player> #restriction #time | |
+| online | .online | |
+| shutdown | .shutdown #time(sec) | |
+| action | .action #id | |
+| firework | .firework | |
+| challenge | .challenge #size | |
+| setpk | .setpk &lt;name> #pk_level | |
+| clear | .clear | |
+| summon | .summon #id #move #time #type | |
+| season | .season #id | |
+| duelreset | .duelreset #room | |
+| transfer | .transfer #server_id | |
+| closeps | .closeps &lt;name> #operation | |
+| postreset | .postreset | |
+| globalmute | .globalmute | |
+| macmute | .macmute &lt;name> #operation | |
+| macrestrict | .macrestrict &lt;name> #operation #restriction #time | |
+| iteminfo | .iteminfo #type #slot/#id> | |
+| acckick | .acckick #account_id | |
+| ipget | .ipget #account_id | |
+| ipkick | .ipkick #account_id | |
+| trace | .trace &lt;name> | |
+| trans | .trans &lt;name> | |
+| gate| .gate &lt;name> #gate | |
+| move | .move &lt;name> #world #x #y | |
+| follow | .follow #id | |
+| updatestat | .updatestat &lt;name> | |
+| active | .active 1/0 | |
+| cmd | .cmd #type | |
+| track | .track  | |
+| spot | .spot #count | |
+| attrchange | .attrchange #x #y #attr #apply | |
+
+</p>
+</details>
