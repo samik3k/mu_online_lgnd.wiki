@@ -5,7 +5,7 @@ Update serverlist.bmd in client, add line with serverId = 0.\
 Coz first server in serverlist form server have id = 0.
 
 # EndDec encryption
-If you downloaded (or git clone) server sources from memosa's git you need to add enc/dec from client to server.\
+If you downloaded (or git clone) server sources from mesosa's git you need to add enc/dec from client to server.\
 Look in client source for:
 * `static const BYTE key_1`
 * `static const BYTE key_2`
