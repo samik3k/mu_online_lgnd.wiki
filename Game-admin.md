@@ -149,9 +149,22 @@ WHERE `char_id` = 'your_character_id';
 | incmark | .siege incmark &lt;guild> #count | |
 | decmark | .siege decmark &lt;guild> #count | |
 | kill | .siege kill &lt;name> #ammount | |
-| npcload | | |
-| fix | | |
+| npcload | .siege npcload | |
+| fix | .siege fix | |
 | fixgate | .siege fixgate #id | |
+
+</p>
+</details>
+<details>
+<summary>ArkaWar</summary>
+<p>
+
+| Command | Usage | Description |
+| --- | --- | --- |
+| regmaster | .arcawar regmaster &lt;guild> | |
+| regmember | .arcawar regmember &lt;member> | |
+| regsign | .arcawar regsign &lt;guild> #count | |
+| reload | .arcawar reload | |
 
 </p>
 </details>
