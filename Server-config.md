@@ -4,7 +4,7 @@ Dont change 127.0.0.1 in server configs, if only you have separate VPS or any ot
 Need for connect gs to other servers.
 
 # Server settings
-Full list of [server settings](https://github.com/samik3k/mu_online_lgnd/wiki/Server-settings)
+Full list of [server settings](wiki/Server-settings)
 
 # DB
 Just edit in all config files your DB creditionals.\
