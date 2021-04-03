@@ -1,6 +1,6 @@
 # Index
-* [Home](https://github.com/samik3k/mu_online_lgnd/wiki)
-* [Repo structure](https://github.com/samik3k/mu_online_lgnd/wiki/Repo-structure)
+* [Home](wiki)
+* [Repo structure](wiki/Repo-structure)
 * [Compilation](https://github.com/samik3k/mu_online_lgnd/wiki/Compilation)
 * [DB](https://github.com/samik3k/mu_online_lgnd/wiki/DB)
 * [Server config](https://github.com/samik3k/mu_online_lgnd/wiki/Server-config)
