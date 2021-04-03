@@ -2,7 +2,7 @@
 * [Home](https://github.com/samik3k/mu_online_lgnd/wiki)
 * [Repo structure](wiki/Repo-structure)
 * [Compilation](wiki/Compilation)
-* [DB](wiki/DB)
+* [DB](https://github.com/samik3k/mu_online_lgnd/wiki/DB)
 * [Server config](wiki/Server-config)
 * [Server settings](wiki/Server-settings)
 * [Connect to server](wiki/Connect-to-server)
