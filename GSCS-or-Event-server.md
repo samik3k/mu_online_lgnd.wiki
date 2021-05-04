@@ -11,7 +11,7 @@ INSERT INTO mu_online_login.server_list VALUES
 ```
 3. For dummies:\
 _ip_ localhost ip '127.0.0.1'\
-_display_in_client_?_ is 0 or 1\
+_display_in_client_? is 0 or 1\
 _default_world_of_this_server_ no need to set, mostly, coz you always will be going to specified world\
 _x_ and _y_ simply 75\
 _server_type_ is:
