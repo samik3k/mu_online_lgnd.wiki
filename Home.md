@@ -4,7 +4,7 @@ Original server source: https://github.com/DimensionGamers/Lgd-Server
 Original client source: https://github.com/DimensionGamers/Lgd-Client
 
 # Contributors
-DB contributors on community discord https://discord.gg/Anxh2MAW
+DB contributors on community discord https://discord.gg/upqdMYwk
 
 # Authors
 Mu Legend (and working server on this emulator) https://www.mulgd.com
